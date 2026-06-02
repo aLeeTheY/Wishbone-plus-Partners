@@ -1,0 +1,39 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink"
+  height="1000"
+  version="1.1"
+  width="1000">
+  <metadata>
+    <rdf:RDF
+      xmlns:dc="http://purl.org/dc/elements/1.1/"
+      xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+      <rdf:Description>
+        <dc:creator>RealFaviconGenerator</dc:creator>
+        <dc:source>https://realfavicongenerator.net</dc:source>
+      </rdf:Description>
+    </rdf:RDF>
+  </metadata>
+  <g clip-path="url(#SvgjsClipPath1253)">
+    <rect fill="#ece7e4" height="1000" width="1000" />
+    <g transform="matrix(43.75,0,0,43.75,150,150)">
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="bi bi-briefcase-fill"
+        fill="#1b1a1a"
+        height="16"
+        viewBox="0 0 16 16"
+        width="16">
+        <path
+          d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v1.384l7.614 2.03a1.5 1.5 0 0 0 .772 0L16 5.884V4.5A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5" />
+        <path
+          d="M0 12.5A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5V6.85L8.129 8.947a.5.5 0 0 1-.258 0L0 6.85z" />
+      </svg>
+    </g>
+  </g>
+  <defs>
+    <clipPath id="SvgjsClipPath1253">
+      <rect height="1000" rx="0" ry="0" width="1000" x="0" y="0" />
+    </clipPath>
+  </defs>
+</svg>
