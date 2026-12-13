@@ -35,66 +35,20 @@
     // padding: 11px 20px;
 
     cursor: pointer;
-    will-change: transform;
-    transform: translateZ(0);
-    transition: transform 300ms ease-in-out;
 
-    // ? --- TABLET ---
-    // ? --------------
-    @media (max-width: 768px) {
-        transition: transform 100ms ease-out;
-    }
+    will-change: transform;
+    transition: transform 300ms ease-out;
 
     backface-visibility: hidden;
+
     text-wrap-mode: nowrap;
     text-align: center;
     -webkit-tap-highlight-color: rgb(0 0 0 / 0%);
     -webkit-tap-highlight-color: transparent;
 
-    // transform-origin: 50% 50%;
-
-    // backface-visibility: hidden;
-    // transform-style: preserve-3d;
-    // transform: translateZ(0);
-    // transform: perspective(1px);
-
-    &--i18n {
-        background-color: transparent;
-        color: #1b1a1a;
-
-        outline: 2px solid #1b1a1a;
-        outline-offset: -2px;
-
-        border-radius: 0;
-    }
-
-    // &--ru {
-    //     letter-spacing: -0.005em;
-    // }
-
-    &--mobile {
-        max-width: none;
-        width: 100%;
-
-        @mixin ru-mobile-font {
-            // @include fluid-font(14px, calc(0.012 * 100vw + 9.044px), 18px);
-            font-size: clamp(16px, 0.0058 * 100vw + 13.5219px, 18px);
-        }
-
-        // ? --- TABLET ---
-        // ? --------------
-        @media (max-width: 768px) {
-            @include ru-mobile-font;
-        }
-
-        // ? --- TABLET (860px) --- RUS
-        // ? --------------------------
-        @media (max-width: 860px) {
-            .page--ru & {
-                // Sass скомпилирует это в: .page--ru .button-link--mobile
-                @include ru-mobile-font;
-            }
-        }
+    &:focus-visible {
+        outline: #1b1a1a dashed 3px;
+        outline-offset: 3px;
     }
 
     @media (hover: hover) {
@@ -104,7 +58,7 @@
     }
 
     &:active {
-        transform: scale(1.0125);
+        transform: scale(0.975);
     }
 
     &--hero {
@@ -116,25 +70,19 @@
 
         padding: 0.6875em 1.25em;
 
-        // padding: 11px 20px;
-
+        border: 3px solid transparent;
         border-radius: 0;
-        border: solid transparent 0.25em;
-
-        // border: solid transparent 4px;
 
         background-color: transparent;
         color: #1b1a1a;
-        transition:
-            transform 300ms ease-in-out,
-            border-color 300ms ease-in-out;
 
-        // ? --- TABLET ---
-        // ? --------------
-        @media (max-width: 768px) {
-            transition:
-                transform 100ms ease-out,
-                border-color 100ms ease-out;
+        transition:
+            transform 300ms ease-out,
+            border-color 300ms ease-out;
+
+        &:focus-visible {
+            outline: #1b1a1a dashed 3px;
+            outline-offset: -3px;
         }
 
         @media (hover: hover) {
@@ -142,22 +90,56 @@
                 transform: scale(1.025);
                 border-color: #1b1a1a;
             }
-
-            &:active {
-                transform: scale(1.025);
-            }
         }
 
-        @media (hover: none) {
-            &:active {
-                transform: scale(1.025);
-                border-color: #1b1a1a;
-            }
+        &:active {
+            transform: scale(0.975);
         }
     }
 
-    // &--card {
+    &--i18n {
+        background-color: transparent;
+        color: #1b1a1a;
+
+        padding: 9px 18px;
+        border: 2px solid #1b1a1a;
+        border-radius: 0;
+    }
+
+    // &--ru-RU {
+    //     letter-spacing: -0.005em;
     // }
+
+    // &--card {
+    //     transition: opacity 300ms ease-out;
+    //     opacity: 0;
+    // }
+
+    &--mobile {
+        max-width: none;
+        width: 100%;
+
+        /* stylelint-disable-next-line scss/at-mixin-pattern */
+        @mixin ru-RU-mobile-font {
+            // @include fluid-font(14px, calc(0.012 * 100vw + 9.044px), 18px);
+            font-size: clamp(16px, 0.0058 * 100vw + 13.5219px, 18px);
+        }
+
+        // ? --- TABLET ---
+        // ? --------------
+        @media (max-width: 768px) {
+            @include ru-RU-mobile-font;
+        }
+
+        // ? --- TABLET (860px) --- RUS
+        // ? --------------------------
+        @media (max-width: 860px) {
+            .page--ru-RU & {
+                // Sass скомпилирует это в: .page--ru-RU .button-link--mobile
+                @include ru-RU-mobile-font;
+            }
+        }
+    }
 }
 
 // //? --- LAPTOP ---

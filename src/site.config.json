@@ -2,7 +2,7 @@
     "domain": "http://localhost:3000",
     "siteFolder": "/",
     "domainProduction": "https://your.domain.com/",
-    "siteFolderProduction": "/www/",
+    "siteFolderProduction": "/",
     "domainGitHubPages": "https://aleethey.github.io/",
     "siteFolderGitHubPages": "/Wishbone-plus-Partners/"
 }

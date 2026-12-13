@@ -1,10 +1,10 @@
 /* eslint-disable no-console */
 import gulp from 'gulp'
-import through2 from 'through2'
 import browserSync from 'browser-sync'
 
 import { env } from '../../../config/env.js'
 import { path } from '../../../config/path.js'
+import { build } from '../../../config/build.js'
 import {
     notify,
     plumberWithErrorHandler,
@@ -19,12 +19,15 @@ import svgoConfig from '../../../../svgo.config.mjs'
 // * ------------------------------------------
 export async function icons() {
     // Проверяем, есть ли уже sprite.svg (или sprite-*.svg) в выходной папке
-    const outDir = path.build.icons
+    const outDir = build.icons
     if (env.isVerbose) {
         console.log(`[icons] checking sprite in ${outDir}`)
     }
 
-    const spriteExists = await assetExists(outDir, 'sprite', '.svg') // ищет sprite.svg или sprite-<hash>.svg
+    // const spriteExists = await assetExists(outDir, 'sprite', '.svg') // ищет sprite.svg или sprite-<hash>.svg
+
+    const iconsSrcPath = path.src.icons
+    const spriteExists = assetExists(outDir, 'sprite', '.svg', iconsSrcPath)
 
     if (spriteExists) {
         if (env.isVerbose) {
@@ -42,11 +45,7 @@ export async function icons() {
     return (
         gulp
             .src(path.src.icons)
-            .pipe(
-                env.buildMode.isDev
-                    ? plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.ICONS)
-                    : through2.obj(), // passthrough
-            )
+            .pipe(plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.ICONS))
             // ! use svgmin OR internal svgsprite transform, not both.
             // .pipe(svgmin())
             .pipe(
@@ -77,7 +76,7 @@ export async function icons() {
                     },
                 }),
             )
-            .pipe(gulp.dest(path.build.icons))
+            .pipe(gulp.dest(build.icons))
             .on('end', () => {
                 if (env.isVerbose) {
                     console.log('[icons] sprite generated successfully')

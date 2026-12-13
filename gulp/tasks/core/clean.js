@@ -1,60 +1,80 @@
-import fs from 'fs'
 import gulp from 'gulp'
 import { deleteAsync } from 'del'
 
 import { env } from '../../config/env.js'
 import { path } from '../../config/path.js'
+import { build } from '../../config/build.js'
 
-// const SCSS_FONTS_PATH = 'src/scss/base/_fonts.scss'
-const SCSS_FONTS_PATH = `${path.src.styles.base}/base/_fonts.scss`
-const OFFLINE_MARKER = '// ! --- OFFLINE FONTS\n// ! -----------------'
+// * Вспомогательная функция для приведения Windows-путей (C:\...) к POSIX-формату (C:/...)
+const toPosix = (p) => (p ? String(p).replace(/\\/g, '/') : '')
 
 // * --- EXPORT GULP TASK CLEAN BUILD DIRECTORY (KEEPING ASSETS)
 // * -----------------------------------------------------------
 export async function clean() {
-    if (env.isForceClean) {
-        // Полное удаление всей папки dist
-        await deleteAsync([path.zip, path.build.base])
+    // ! debug-папка от criticalCss — сносим всегда
+    await deleteAsync(['./debug__critical_css__screenshots'], { force: true })
 
-        // Очистка только офлайн-части _fonts.scss (всё после двухстрочного маркера)
-        if (fs.existsSync(SCSS_FONTS_PATH)) {
-            let content = fs.readFileSync(SCSS_FONTS_PATH, 'utf-8')
-            const markerIndex = content.indexOf(OFFLINE_MARKER)
+    // ! --- DJANGO BUILD BEHAVIOUR
+    // ! --------------------------
+    if (env.isDjangoBuild) {
+        const djangoStatic = toPosix(`${path.djangoBuild.base}/static/${path.djangoAppName}`)
+        const djangoTemplates = toPosix(`${path.djangoBuild.base}/templates/${path.djangoAppName}`)
+        const djangoMetaTemplates = toPosix(`${path.djangoBuild.base}/templates/meta`)
 
-            if (markerIndex !== -1) {
-                // Оставляем всё до конца маркера включительно
-                const keepEnd = markerIndex + OFFLINE_MARKER.length
-                content = content.substring(0, keepEnd).trimEnd() + '\n'
-                fs.writeFileSync(SCSS_FONTS_PATH, content)
-            }
+        if (env.isForceClean) {
+            // ! Полный снос собранных артефактов (сохраняем только .gitkeep файлы)
+            await deleteAsync(
+                [
+                    `${djangoStatic}/**/*`,
+                    `!${djangoStatic}/**/.gitkeep`,
+
+                    `${djangoTemplates}/**/*`,
+                    `!${djangoTemplates}/**/.gitkeep`,
+
+                    `${djangoMetaTemplates}/**/*`,
+                    `!${djangoMetaTemplates}/**/.gitkeep`,
+                ],
+                { force: true, dryRun: false },
+            )
+        } else {
+            // ! Обычная очистка — удаляем по путям из конфига (с нормализацией путей)
+            const cleanPaths = Array.isArray(path.djangoClean)
+                ? path.djangoClean.map(toPosix)
+                : [toPosix(path.djangoClean)]
+
+            await deleteAsync(cleanPaths, { force: true })
         }
-    } else {
-        await deleteAsync([
-            // * select all files in dist/ folder first
-            `${path.build.base}/**`,
-            // * select archive folder
-            path.zip,
-            // ! keep folders dist/, assets/** и libs/**
-            // * keep dist/ folder
-            `!${path.build.base}`,
-
-            // * keep assets/ folder
-            `!${path.build.base}/assets`,
-            // * keep any folder inside assets/ folder
-            `!${path.build.base}/assets/**`,
-
-            // * keep libs/ folder
-            `!${path.build.base}/libs`,
-            // * keep any folder inside libs/ folder
-            `!${path.build.base}/libs/**`,
-
-            // ! keep rev-manifest.json
-            `!${path.build.base}/rev-manifest.json`,
-        ])
+        return
     }
 
-    // * It's okay
-    Promise.resolve()
+    // ! --- DEFAULT BEHAVIOUR
+    // ! ---------------------
+    const buildBase = toPosix(build.base)
+    const zipPath = toPosix(path.zip)
+
+    if (env.isForceClean) {
+        // * Полное удаление всей папки dist и архива
+        await deleteAsync([zipPath, buildBase].filter(Boolean), { force: true })
+    } else {
+        await deleteAsync(
+            [
+                // * все файлы и подпапки в dist/
+                `${buildBase}/**`,
+
+                // * архив
+                zipPath,
+
+                // ! сохраняем директории и их содержимое
+                `!${buildBase}`,
+                `!${buildBase}/assets`,
+                `!${buildBase}/assets/**`,
+                `!${buildBase}/libs`,
+                `!${buildBase}/libs/**`,
+                `!${buildBase}/rev-manifest.json`,
+            ].filter(Boolean),
+            { force: true },
+        )
+    }
 }
 
 // * --- REGISTER GULP TASK

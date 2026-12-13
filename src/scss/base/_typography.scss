@@ -1,14 +1,8 @@
 @use '../abstracts' as *;
-// @use '../abstracts/mixins' as *;
+@use '../base/fonts' as *;
 
 // ? --- TYPOGRAPHY
 // ? --------------
-
-@mixin poppins {
-    font-family: Poppins, sans-serif;
-    font-weight: $regular;
-    font-style: normal;
-}
 
 @mixin poppins--14px {
     @include poppins;

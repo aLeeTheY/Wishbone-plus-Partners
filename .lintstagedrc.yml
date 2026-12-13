@@ -1,10 +1,11 @@
 {
-    '*.{js,mjs,cjs,ts,mts,cts}':
+    'src/**/*.{js,mjs,cjs,ts,mts,cts}':
         [
-            'eslint --no-error-on-unmatched-pattern --no-warn-ignored --max-warnings=0 --fix',
-            'prettier --write',
+            'npx eslint --no-error-on-unmatched-pattern --no-warn-ignored --max-warnings=0 --fix',
+            'npx prettier --write',
         ],
-    '*.scss': ['stylelint --allow-empty-input --max-warnings=0 --fix', 'prettier --write'],
-    '*.md': ['prettier --write', 'npx tsx cli/transform-md.ts encode'],
-    '!(*.{js,mjs,cjs,ts,mts,cts}|*.scss|*.md)': 'prettier --ignore-unknown --write',
+    'src/**/*.{scss,css}':
+        ['npx stylelint --allow-empty-input --max-warnings=0 --fix', 'npx prettier --write'],
+    '*.md': ['npx prettier --write', 'npx tsx docs/utils/transform-md.ts encode'],
+    '!(*.{js,mjs,cjs,ts,mts,cts}|*.{scss,css}|*.md)': 'npx prettier --ignore-unknown --write',
 }

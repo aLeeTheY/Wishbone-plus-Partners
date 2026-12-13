@@ -1,4 +1,17 @@
 {
-    "default_locale": "en",
-    "available_locales": ["en", "ru"]
+    "default_locale": "en_US",
+    "available_locales": {
+        "en_US": {
+            "url": "",
+            "htmlLang": "en-US",
+            "hreflang": "en",
+            "ogLocale": "en_US"
+        },
+        "ru_RU": {
+            "url": "ru",
+            "htmlLang": "ru-RU",
+            "hreflang": "ru",
+            "ogLocale": "ru_RU"
+        }
+    }
 }

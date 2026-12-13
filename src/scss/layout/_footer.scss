@@ -4,13 +4,13 @@
     background-color: #f7f7f7;
 
     &__text-block {
+        @include poppins--14px;
+
         display: flex;
         flex-direction: column;
 
         // row-gap: 20px;
         row-gap: calc(20 / 14 * 1em);
-
-        @include poppins--14px;
 
         line-height: calc(20 / 14 * 1em);
         letter-spacing: 0;
@@ -18,24 +18,23 @@
     }
 
     &__link {
+        will-change: transform;
+        transition: transform 300ms ease-out;
+
         color: inherit;
         text-decoration: none;
 
         -webkit-tap-highlight-color: rgb(0 0 0 / 0%);
         -webkit-tap-highlight-color: transparent;
 
+        &:focus-visible {
+            outline: #1b1a1a dashed 3px;
+            outline-offset: 3px;
+        }
+
         @media (hover: hover) {
             &:hover {
                 text-decoration: underline;
-            }
-        }
-
-        @media (hover: none) {
-            &:active {
-                display: inline-block;
-                transform: scale(1.025);
-                will-change: transform;
-                transition: transform 100ms ease-out;
             }
         }
 
@@ -52,39 +51,25 @@
         column-gap: 20px; // stylelint-disable-line
     }
 
-    // &__copyright-block {
-    //     // * NOTHING
-    // }
-
-    // &__pg {
-    //     // * NOTHING
-    // }
-
     &__icon {
         aspect-ratio: 1 / 1;
-        transition: transform 300ms ease-in-out;
 
         min-width: 24px;
         height: auto;
 
-        // ? --- TABLET ---
-        // ? --------------
-        @media (max-width: 768px) {
-            transition: transform 100ms ease-out;
-        }
-
         will-change: transform;
-        transform: translateZ(0);
+        transition: transform 300ms ease-out;
+
         backface-visibility: hidden;
 
         @media (hover: hover) {
             &:hover {
-                transform: scale(1.1);
+                transform: scale(1.15);
             }
         }
 
         &:active {
-            transform: scale(1.05);
+            transform: scale(0.975);
         }
     }
 }
@@ -93,6 +78,10 @@
 // ? --------------
 @media (max-width: 768px) {
     .footer {
+        &__text-block {
+            align-items: center;
+        }
+
         &__pg {
             text-align: center;
         }

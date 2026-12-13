@@ -1,8 +1,9 @@
 {
     "common": {
         "head": {
-            "title": "Wishbone + Partners",
-            "description": "A desktop-focused single-page website built with HTML and Sass, using Alpine.js for collapsible sections and AOS for scroll animations. Features custom CSS transitions and is not optimized for mobile."
+            "title": "The home of beautiful architecture | Wishbone + Partners",
+            "description": "Wishbone + Partners is an architecture firm focused on beautiful, functional design. Explore our featured projects, design process, and expert team.",
+            "keywords": "architecture firm, beautiful architecture, functional design, architecture studio, architectural design, residential architecture, commercial architecture, modern architecture, architecture projects, architecture portfolio, sustainable architecture, building design, architectural services, Wishbone Partners, architecture company, design and build, custom architecture, architectural planning, interior architecture, urban design"
         },
         "header": {
             "aria": {
@@ -156,15 +157,18 @@
             "project": {
                 "one": {
                     "city": "Los Angeles",
-                    "title": "Vanguard Plaza"
+                    "title": "Vanguard Plaza",
+                    "alt": "Vanguard Plaza (Los Angeles)"
                 },
                 "two": {
                     "city": "New York",
-                    "title": "Big Road Brewery"
+                    "title": "Big Road Brewery",
+                    "alt": "Big Road Brewery (New York)"
                 },
                 "three": {
                     "city": "Seattle",
-                    "title": "Reeding House"
+                    "title": "Reeding House",
+                    "alt": "Reeding House (Seattle)"
                 }
             },
             "button": {

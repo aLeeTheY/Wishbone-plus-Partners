@@ -48,7 +48,8 @@ const argv = yargs(hideBin(process.argv))
         alias: ['c'],
         type: 'boolean',
         default: false,
-        description: 'Triggers a hard sweep of the compiled `dist/` workspace directory',
+        description:
+            'Triggers a hard clean of build files (wipes `dist/` or generated Django static & templates)',
     })
     // * Флаг local
     .option('local', {
@@ -58,12 +59,29 @@ const argv = yargs(hideBin(process.argv))
         description:
             'Switches paths to strict relative links, satisfying standalone execution via `file:///`',
     })
-    // * Флаг internationalization
-    .option('internationalization', {
-        alias: ['i18n', 'I'],
-        type: 'boolean',
-        default: false,
-        description: 'Activates localized multi-lingual document compilation',
+    // // * Флаг internationalization
+    // .option('internationalization', {
+    //     alias: ['i18n', 'I'],
+    //     type: 'boolean',
+    //     default: false,
+    //     description: 'Activates localized multi-lingual document compilation',
+    // })
+    // * Флаг css-mode
+    .option('css-mode', {
+        alias: ['cm'],
+        type: 'string',
+        default: 'scss',
+        choices: ['tailwind', 'scss'],
+        description: 'Set styles processing mode: Tailwind CSS or Sass/SCSS compilation',
+    })
+    // * Флаг js-mode
+    .option('js-mode', {
+        alias: ['jm'],
+        type: 'string',
+        default: 'ts',
+        choices: ['js', 'ts'],
+        description:
+            'Set scripts processing mode: standard JavaScript or TypeScript (via `esbuild`)',
     })
     // * Флаг inline-sprite
     .option('inline-sprite', {
@@ -94,6 +112,13 @@ const argv = yargs(hideBin(process.argv))
         default: false,
         description:
             'Toggles the build layout pipeline. Sets PostCSS media query sorting to `mobile-first` and configures the HTML picture transformer to generate `min-width` source tags instead of `max-width`',
+    })
+    // * Флаг django-build
+    .option('django-build', {
+        alias: ['django', 'dj', 'D'],
+        type: 'boolean',
+        default: false,
+        description: 'Activates template compilation rules for Django integration',
     })
     // * Флаг obfuscation
     .option('obfuscation', {
@@ -137,7 +162,7 @@ const argv = yargs(hideBin(process.argv))
     })
     // * Флаг gh-pages
     .option('gh-pages', {
-        alias: ['demo', 'gh', 'g'],
+        alias: ['demo', 'github', 'gh', 'g'],
         type: 'boolean',
         default: false,
         description:
@@ -298,7 +323,10 @@ export const env = {
     isVerbose: argv.verbose,
     isForceClean: argv.forceClean,
     isLocal: isLocalFileMode,
-    isI18N: argv.internationalization,
+    // isI18N: argv.internationalization,
+
+    cssMode: argv.cssMode,
+    jsMode: argv.jsMode,
 
     isInlineSprite: argv.inlineSprite || isLocalFileMode, // local подразумевает инлайн-спрайт
     isInlineCSS: argv.inlineCss,
@@ -316,6 +344,12 @@ export const env = {
 
     isProdServer: argv.prodServer,
     isHttps: argv.secure,
+
+    // ! прокидываем состояние, если текущая сборка - сборка для Github Pages
+    isGithubPagesBuild: isGitHubPages,
+
+    // ! сборка под django | нужно учитывать в nunjucks-темплейтах
+    isDjangoBuild: argv.djangoBuild,
 
     // placeholders: {
     //     webpInCssPolyfillScript: fs.readFileSync('node_modules/webp-in-css/polyfill.js', 'utf-8'),

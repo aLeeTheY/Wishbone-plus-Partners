@@ -148,6 +148,31 @@
     }
 }
 
+// ? --- BOOTSTRAP SMALL ---
+// ? -----------------------
+@media (max-width: 576px) {
+    .wrapper {
+        &--our-firm {
+            padding: clamp(40px, 6.944vw, 100px) clamp(16px, 0.1333 * 100vw - 40.6667px, 36px);
+        }
+
+        &--get-in-touch {
+            flex-direction: column;
+            align-items: center;
+        }
+    }
+}
+
+// ? --- BOOTSTRAP SMALL ---
+// ? -----------------------
+@media (max-width: 576px) {
+    .hero {
+        &__text {
+            padding-left: clamp(0px, 0.1333 * 100vw - 56.6667px, 20px);
+        }
+    }
+}
+
 // ? --- MOBILE ---
 // ? --------------
 @media (max-width: 425px) {
@@ -155,25 +180,9 @@
         &__text {
             width: 100%;
 
-            // max-width: 100%;
-            // min-width: 0;
-
             padding: clamp(40px, 4.166vw, 60px) clamp(16px, 3.472vw, 50px)
-                clamp(20px, 2.777vw, 40px) clamp(16px, 2.777vw, 40px);
-
-            // @include fluid-padding-top(40px, 4.166vw, 60px);
-            // @include fluid-padding-right(16px, 3.472vw, 50px);
-            // @include fluid-padding-bottom(20px, 2.777vw, 40px);
-            // @include fluid-padding-left(16px, 2.777vw, 40px);
-
-            // padding: clamp(40px, 4.166vw, 60px) clamp(16px, 3.472vw, 50px) clamp(20px, 2.777vw, 40px) clamp(8px, 2.777vw, 40px);
+                clamp(20px, 2.777vw, 40px);
         }
-
-        // &__pg {
-        // }
-
-        // &__button-link {
-        // }
 
         &__img-wrapper {
             width: 100%;

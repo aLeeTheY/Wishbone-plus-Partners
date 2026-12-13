@@ -33,7 +33,7 @@
         // align-items: center;
 
         // * --- SAFE
-        padding: 0 0 0 clamp(16px, 4.166vw, 60px);
+        padding: 0 0 0 clamp(16px, 0.0434 * 100vw - 2.4418px, 60px);
         // padding: 0;
 
         // @include fluid-padding-left(16px, 4.166vw, 60px);
@@ -45,16 +45,17 @@
     &--our-firm {
         max-width: 768px;
         display: flex;
-        justify-content: center;
+
+        justify-content: space-between;
         align-items: stretch;
 
-        column-gap: clamp(28px, 9.166vw, 132px);
+        // column-gap: clamp(28px, 9.166vw, 132px);
         // @include fluid-column-gap(28px, 9.166vw, 132px);
 
         // gap: clamp(28px, 9.166vw, 132px);
 
         // * --- SAFE
-        padding: clamp(40px, 6.944vw, 100px) 0;
+        padding: clamp(40px, 6.944vw, 100px) clamp(0px, -0.0785 * 100vw + 113.0125px, 52.6973px);
         // padding: 0;
 
         // @include fluid-padding-top(40px, 6.944vw, 100px);
@@ -221,22 +222,23 @@
 // ? --------------
 @media (max-width: 1024px) {
     .wrapper {
-        &--our-firm {
-            flex-direction: column;
+        // &--our-firm {
+        //     // flex-direction: column;
 
-            // justify-content: stretch;
-            align-items: start;
+        //     // justify-content: stretch;
+        //     // align-items: start;
+        //     // justify-self: center;
 
-            row-gap: clamp(12px, 2.734vw, 28px);
-            // @include fluid-row-gap(12px, 2.734vw, 28px);
+        //     // row-gap: clamp(12px, 2.734vw, 28px);
+        //     // @include fluid-row-gap(12px, 2.734vw, 28px);
 
-            padding: clamp(40px, 6.944vw, 100px) clamp(36px, 6.943vw, 100px);
-            // @include fluid-padding-vertical(40px, 6.944vw, 100px);
-            // @include fluid-padding-horizontal(36px, 6.943vw, 100px);
+        //     // padding: clamp(40px, 6.944vw, 100px) clamp(36px, 6.943vw, 100px);
+        //     // @include fluid-padding-vertical(40px, 6.944vw, 100px);
+        //     // @include fluid-padding-horizontal(36px, 6.943vw, 100px);
 
-            // max-width: 100%;
-            // padding: clamp(16px, 4vw, 100px) clamp(16px, 4vw, 80px);
-        }
+        //     // max-width: 100%;
+        //     // padding: clamp(16px, 4vw, 100px) clamp(16px, 4vw, 80px);
+        // }
 
         &--prior-clients {
             flex-direction: column;
@@ -262,6 +264,16 @@
 // ? --------------
 @media (max-width: 768px) {
     .wrapper {
+        &--our-firm {
+            flex-direction: column;
+
+            align-items: start;
+            justify-self: center;
+
+            row-gap: clamp(12px, 2.734vw, 28px);
+            padding: clamp(40px, 6.944vw, 100px) clamp(36px, 6.943vw, 100px);
+        }
+
         &--our-process {
             // row-gap: 40px;
 
@@ -316,6 +328,10 @@
 // ? -----------------------
 @media (max-width: 576px) {
     .wrapper {
+        &--our-firm {
+            padding: clamp(40px, 6.944vw, 100px) clamp(16px, 0.1333 * 100vw - 40.6667px, 36px);
+        }
+
         &--get-in-touch {
             flex-direction: column;
             align-items: center;

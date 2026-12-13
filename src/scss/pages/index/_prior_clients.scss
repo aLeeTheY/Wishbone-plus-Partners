@@ -12,45 +12,30 @@
     }
 
     &__icons-block {
-        // max-width: 432px;
-
         display: grid;
         grid-template-columns: repeat(2, minmax(128px, 1fr));
 
-        // grid-auto-rows: minmax(500px, auto);
-        // grid-auto-columns: minmax(100px, auto);
-
-        // gap: 96px;
-        // gap: clamp(48px, 0.14 * 100vw - 11.475px, 96px);
-
         gap: clamp(48px, 0.188 * 100vw - 96px, 96px);
-        // @include fluid-gap(48px, calc(0.188 * 100vw - 96px), 96px);
     }
 
     &__img-link {
         -webkit-tap-highlight-color: rgb(0 0 0 / 0%);
         -webkit-tap-highlight-color: transparent;
 
-        text-decoration: none;
-
         display: flex;
         justify-content: center;
         align-items: center;
 
-        // width: 100%;
-        // height: 100%;
-
+        will-change: transform;
         transition: transform 300ms ease-in-out;
 
-        // ? --- TABLET ---
-        // ? --------------
-        @media (max-width: 768px) {
-            transition: transform 100ms ease-out;
-        }
-
-        will-change: transform;
-        transform: translateZ(0);
         backface-visibility: hidden;
+        text-decoration: none;
+
+        &:focus-visible {
+            outline: #ece7e4 dashed 3px;
+            outline-offset: 7px;
+        }
 
         @media (hover: hover) {
             &:hover {
@@ -59,16 +44,13 @@
         }
 
         &:active {
-            transform: scale(1.025);
+            transform: scale(0.975);
         }
     }
 
-    // &__img {
-    //     min-width: 128px;
-    //     height: auto;
-
-    //     color: #fff;
-    // }
+    &__img {
+        color: #ece7e4;
+    }
 
     &__pg {
         @include poppins--16px;
@@ -85,26 +67,10 @@
     .prior-clients {
         &__text-block {
             max-width: 100%;
-
-            // row-gap: clamp(16px, 2.734vw, 28px);
-            // row-gap: 40px;
-            // display: flex;
-            // flex-direction: column;
-
-            // row-gap: 14px;
         }
 
         &__icons-block {
-            // max-width: 432px;
-
-            // display: grid;
             grid-template-columns: repeat(4, minmax(128px, 1fr));
-
-            // grid-auto-rows: minmax(500px, auto);
-            // grid-auto-columns: minmax(100px, auto);
-
-            // gap: 96px;
-            // gap: clamp(48px, 0.14 * 100vw - 11.475px, 96px);
         }
 
         &__pg {
@@ -121,7 +87,6 @@
             grid-template-columns: repeat(2, minmax(128px, 1fr));
 
             gap: clamp(48px, 0.14 * 100vw - 11.475px, 96px);
-            // @include fluid-gap(48px, calc(0.14 * 100vw - 11.475px), 96px);
         }
     }
 }
@@ -131,16 +96,7 @@
 @media (max-width: 425px) {
     .prior-clients {
         &__icons-block {
-            // max-width: 432px;
-
-            // display: grid;
             grid-template-columns: repeat(2, minmax(96px, 1fr));
-
-            // grid-auto-rows: minmax(500px, auto);
-            // grid-auto-columns: minmax(100px, auto);
-
-            // gap: 96px;
-            // gap: clamp(48px, 0.14 * 100vw - 11.475px, 96px);
         }
     }
 }

@@ -1,14 +1,16 @@
-{% from "utils/macro__i18n_button__2_langs.njk" import i18n_button__2_langs %}
+{% from "macros/macro__i18n_button__2_langs.njk" import i18n_button__2_langs with context %}
 
-<header id="header" class="header" data-aos="fade-down">
+<header id="header" class="header" data-beasties-container>
     <div class="wrapper wrapper--header">
-        <a class="logo" href="#header">
-            <svg class="logo__img" width="220" height="19" aria-label="{{ common.header.aria.logo }}">
-                <use href="@icons/common/logo.svg"></use>
-            </svg>
-        </a>
-        <nav class="navigation {{ 'navigation--' + (locale | lower) }}">
-            <div class="navigation__desktop">
+        <div class="logo-wrapper" data-aos="fade-down">
+            <a class="logo" href="#back-to-top" aria-label="{{ common.header.aria.logo }}">
+                <svg class="logo__img" width="220" height="19" aria-hidden="true">
+                    <use href="@icons/common/logo.svg"></use>
+                </svg>
+            </a>
+        </div>
+        <nav class="navigation {{ 'navigation--' + i18n.current.htmlLang }}">
+            <div class="navigation__desktop" data-aos="fade-down">
                 <ul class="navigation__menu">
                     <li class="navigation__menu-item">
                         <a href="#!" class="navigation__menu-link">{{ common.header.navigation.link.projects }}</a>
@@ -31,37 +33,41 @@
 
                     <div class="navigation__separator"></div>
 
-                    <!-- ! GENERATE I18N BUTTON --- ONLY FOR 2 LANGS !!! --->
-                    {% if locale and defaultLocale and siteUrl %}
-                        {{
-                            i18n_button__2_langs(
-                                current_locale = locale,
-                                default_locale = defaultLocale,
-                                alternate_locale = 'ru',
-                                site_url = siteUrl,
-                                class = 'navigation__button-link button-link button-link--i18n',
-                                button_text = common.header.navigation.button.i18n.short
-                            )
-                        }}
-                    {% endif %}
+                    <!-- ! GENERATE I18N BUTTON !!! --->
+                    {{
+                        i18n_button__2_langs(
+                            current_page__page_name,
+                            'navigation__button-link button-link button-link--i18n button-link--mobile',
+                            common.header.navigation.button.i18n.short
+                        )
+                    }}
                 </div>
             </div>
             <div class="navigation__mobile">
-                <input type="checkbox" id="menu-toggle" hidden />
-                <label for="menu-toggle" class="hamburger-menu-btn">
-                    <svg class="hamburger-menu-btn__img" width="30" height="30" aria-label="{{ common.header.aria.menu.hamburger }}">
+                <input type="checkbox" id="menu-toggle" class="sr-only" />
+                <label
+                    for="menu-toggle"
+                    class="navigation__mobile-menu-btn hamburger-menu-btn"
+                    aria-label="{{ common.header.aria.menu.hamburger }}"
+                    data-aos="fade-down">
+                    <svg class="hamburger-menu-btn__img" width="30" height="30" aria-hidden="true">
                         <use href="@icons/header/hamburger.svg"></use>
                     </svg>
                 </label>
+
+                <div class="navigation__mobile-menu-fade"></div>
                 <div class="navigation__mobile-menu-container" id="mobile-navigation">
                     <div class="navigation__mobile-menu-header">
-                        <a class="logo" href="#header">
-                            <svg class="logo__img" width="160" height="14" aria-label="{{ common.header.aria.logo }}">
+                        <a class="logo" href="#back-to-top" aria-label="{{ common.header.aria.logo }}">
+                            <svg class="logo__img" width="160" height="14" aria-hidden="true">
                                 <use href="@icons/common/logo.svg"></use>
                             </svg>
                         </a>
-                        <label for="menu-toggle" class="close-menu-btn">
-                            <svg class="close-menu-btn__img" width="30" height="30" aria-label="{{ common.header.aria.menu.close }}">
+                        <label
+                            for="menu-toggle"
+                            class="navigation__mobile-menu-btn close-menu-btn"
+                            aria-label="{{ common.header.aria.menu.close }}">
+                            <svg class="close-menu-btn__img" width="30" height="30" aria-hidden="true">
                                 <use href="@icons/header/close.svg"></use>
                             </svg>
                         </label>
@@ -93,19 +99,14 @@
                                 {{ common.header.navigation.button.get_template }}
                             </a>
 
-                            <!-- ! GENERATE I18N BUTTON --- ONLY FOR 2 LANGS !!! --->
-                            {% if locale and defaultLocale and siteUrl %}
-                                {{
-                                    i18n_button__2_langs(
-                                        current_locale = locale,
-                                        default_locale = defaultLocale,
-                                        alternate_locale = 'ru',
-                                        site_url = siteUrl,
-                                        class = 'navigation__button-link button-link button-link--i18n button-link--mobile',
-                                        button_text = common.header.navigation.button.i18n.long
-                                    )
-                                }}
-                            {% endif %}
+                            <!-- ! GENERATE I18N BUTTON (MOBILE) !!! --->
+                            {{
+                                i18n_button__2_langs(
+                                    current_page__page_name,
+                                    'navigation__button-link button-link button-link--i18n button-link--mobile',
+                                    common.header.navigation.button.i18n.long
+                                )
+                            }}
                         </div>
                     </div>
                 </div>

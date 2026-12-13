@@ -1,6 +1,13 @@
 @use '../abstracts/mixins' as *;
 
+.logo-wrapper {
+    display: flex;
+    place-items: center;
+}
+
 .logo {
+    will-change: transform;
+
     display: flex;
     align-items: center;
 
@@ -11,43 +18,40 @@
 
     // padding: 16px;
 
-    transition: transform 300ms ease-in-out;
-
-    transform: translateZ(0);
-    will-change: transform;
+    transition: transform 300ms ease-out;
     backface-visibility: hidden;
-
-    // ? --- TABLET ---
-    // ? --------------
-    @media (max-width: 768px) {
-        transition: transform 100ms ease-out;
-    }
 
     &__img {
         aspect-ratio: 220 / 19;
 
         // * --- SAFE
         width: clamp(160px, 18vw, 220px);
-        // @include fluid-width(160px, 18vw, 220px);
 
         height: auto;
         min-width: 160px;
 
-        // width: auto;
-        // height: auto;
+        color: #1b1a1a;
+    }
+
+    &:focus-visible {
+        outline: #1b1a1a dashed 3px;
+        outline-offset: 7px;
     }
 
     @media (hover: hover) {
         &:hover {
-            transform: scale(1.025);
+            transform: scale(1.05);
         }
     }
 
     &:active {
-        transform: scale(1.0125);
+        transform: scale(0.975);
     }
 
     &--footer {
+        /* stylelint-disable-next-line plugin/no-unsupported-browser-features */
+        max-width: max-content;
+
         padding: 0;
 
         .logo__img {

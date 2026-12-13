@@ -7,27 +7,36 @@
     justify-content: flex-start;
     align-items: center;
 
-    // column-gap: 30px;
     column-gap: clamp(15px, 2.083vw, 30px);
-    // @include fluid-column-gap(15px, 2.083vw, 30px);
 
-    cursor: pointer;
+    /* stylelint-disable-next-line plugin/no-unsupported-browser-features */
+    max-width: max-content;
 
     will-change: transform;
-    transform: translateZ(0);
-    transform-origin: 0 0;
+    transform-origin: center left;
     transition: transform 300ms ease-in-out;
 
     -webkit-tap-highlight-color: rgb(0 0 0 / 0%);
     -webkit-tap-highlight-color: transparent;
 
-    // ? --- TABLET ---
-    // ? --------------
-    @media (max-width: 768px) {
-        transition: transform 100ms ease-out;
+    text-decoration: none;
+    cursor: pointer;
+
+    &__img {
+        aspect-ratio: 1 / 1;
+
+        width: 84px;
+        height: auto;
+
+        object-fit: cover;
     }
 
     backface-visibility: hidden;
+
+    &:focus-visible {
+        outline: #1b1a1a dashed 3px;
+        outline-offset: 3px;
+    }
 
     @media (hover: hover) {
         &:hover {
@@ -36,7 +45,7 @@
     }
 
     &:active {
-        transform: scale(1.0125);
+        transform: scale(0.975);
     }
 
     &__content {
@@ -63,7 +72,7 @@
     }
 
     &--meet-our-team {
-        transform-origin: 50% 50%;
+        transform-origin: center center;
     }
 }
 
@@ -72,10 +81,8 @@
 @media (max-width: 1024px) {
     .team-member {
         column-gap: clamp(15px, 2.083vw, 30px);
-        // @include fluid-column-gap(15px, 2.083vw, 30px);
 
         &--meet-our-team {
-            // transform-origin: 50% 50%;
             justify-content: center;
         }
     }

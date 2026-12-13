@@ -14,10 +14,11 @@
     &__pg {
         @include poppins--16px;
 
-        // line-height: 24px;
         line-height: 1.5em;
         letter-spacing: 0;
+
         color: #403e3b;
+        max-width: 480px;
     }
 
     &__team-member-link {

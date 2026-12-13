@@ -1,9 +1,20 @@
 #the-swirling-staircase {
+    position: relative;
+    isolation: isolate;
+
     display: flex;
     align-items: center;
     height: 600px;
-    background-image: url('@images/the_swirling_staircase/background.png');
-    background-position: clamp(62%, -0.012 * 100vw + 67.025%, 50%) center;
-    background-repeat: no-repeat;
-    background-size: cover;
+
+    .section-background-img {
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+
+        width: 100%;
+        height: 100%;
+
+        object-position: clamp(62%, -0.012 * 100vw + 67.025%, 50%) center;
+        object-fit: cover;
+    }
 }

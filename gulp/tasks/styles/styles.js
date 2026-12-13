@@ -1,9 +1,10 @@
+// import nodePath from 'node:path'
+
 import gulp from 'gulp'
-import through2 from 'through2'
-// import gulpIf from 'gulp-if'
-// import gulpRev from 'gulp-rev'
+import gulpIf from 'gulp-if'
 import gulpRename from 'gulp-rename'
 import gulpReplace from 'gulp-replace'
+
 import browserSync from 'browser-sync'
 
 import * as dartSass from 'sass'
@@ -11,131 +12,164 @@ import gulpSass from 'gulp-sass'
 const sass = gulpSass(dartSass)
 
 import postcss from 'gulp-postcss'
-// import sourcemaps from 'gulp-sourcemaps'
+import postcssLoadConfig from 'postcss-load-config'
+import tailwindcss from '@tailwindcss/postcss'
+import sourcemaps from 'gulp-sourcemaps'
 // import purgecss from 'gulp-purgecss'
 
 // import webpcss from 'gulp-webpcss' // TODO: deprecated
 // import avifWebpCss from 'gulp-avif-css' // ! bug when render
 import webImagesCSS from 'gulp-web-images-css'
+// import * as pxToRemConverter from 'gulp-px2rem-converter' // ! using postcss-pxtorem
 
 import { env } from '../../config/env.js'
 import { path } from '../../config/path.js'
+import { build } from '../../config/build.js'
 import {
     plumberWithErrorHandler,
     NOTIFICATION_HANDLER_TITLES,
 } from '../../helpers/error-handler.js'
+import { replaceCssPaths } from '../../helpers/path-resolver.js'
 
-// TODO: избавится от пакета gulp-sourcemaps (не принёс разницы со встроенным функционалом gulp 5)
 // * --- EXPORT GULP TASK FOR SCSS/CSS FILES
 // * ---------------------------------------
 export function styles() {
-    const cssToAssets = env.isInlineCSS ? './assets/' : '../assets/'
+    // * Формируем путь в зависимости от флагов окружения
+    let cssToAssets = `${env.assetPrefix}assets/`
+
+    if (env.isLocal) {
+        // * В локальном режиме внешний CSS всегда лежит в dist/css/, поэтому до ассетов один шаг назад
+        cssToAssets = '../assets/'
+    }
 
     return (
         gulp
-            // * берем исходники
-            .src(path.src.styles.files, {
-                sourcemaps: env.buildMode.isDev || env.buildMode.isStaging,
-            })
+            // * берем исходники (убрали нативный sourcemaps из опций)
+            .src(path.src.getStyles(env.cssMode).files)
             // * подключаем plumber, чтобы gulp не падал при ошибке
-            // ! .pipe(plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.STYLES))
+            .pipe(plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.STYLES.DEFAULT))
+
+            // * Инициализируем sourcemaps (включается только в dev/staging)
+            .pipe(gulpIf(env.buildMode.isDev || env.buildMode.isStaging, sourcemaps.init()))
+
+            // * билдим css через sass | если включен режим SCSS
             .pipe(
-                env.buildMode.isDev
-                    ? plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.STYLES)
-                    : through2.obj(),
-            )
-            // * делаем sourcemaps в режимах dev и staging
-            // .pipe(gulpIf(isDev || isStaging, sourcemaps.init()))
-            // .pipe(
-            //     env.buildMode.isDev || env.buildMode.isStaging ? sourcemaps.init() : through2.obj(),
-            // )
-            // * билдим css через sass
-            .pipe(
-                sass({
-                    // * sass options
-                    // style: isProd || isStaging ? 'expanded' : 'expanded',
-                    // * expanded always, bugs with webImagesCSS when compressed
-                    style: 'expanded',
-                }),
+                gulpIf(
+                    env.cssMode === 'scss',
+                    sass({
+                        // * expanded always, bugs with webImagesCSS when compressed
+                        style: 'expanded',
+                        quietDeps: true,
+                        loadPaths: [path.src.node_modules],
+                    }),
+                ),
             )
 
-            // * заменяем пути на корректные для каждого ресурса
-
-            .pipe(gulpReplace(/@(scss|css)\//g, './'))
-
-            .pipe(gulpReplace(/@audio\//g, `${cssToAssets}audio/`))
-            .pipe(gulpReplace(/@fonts\//g, `${cssToAssets}fonts/`))
+            // ! фикс алиасов для Tailwind: @css/ -> ./
             .pipe(
-                gulpReplace(/@icons\/(.+?)\.svg/g, (match, p1) => {
-                    const id = p1.replace(/\//g, '--')
-                    return `${cssToAssets}icons/sprite.svg#${id}`
-                }),
+                gulpIf(
+                    env.cssMode === 'tailwind',
+                    gulpReplace(/@import\s+['"]@css\/(.*?)['"]/g, "@import './$1'"),
+                ),
             )
-            .pipe(gulpReplace(/@images\//g, `${cssToAssets}images/`))
-            .pipe(gulpReplace(/@videos\//g, `${cssToAssets}videos/`))
-            .pipe(gulpReplace(/@misc\//g, `${cssToAssets}misc/`))
 
-            // * удаляем неиспользуемые css классы
-            // .pipe(
-            //     gulpIf(
-            //         env.buildMode.isStaging || env.buildMode.isProd,
-            //         purgecss({
-            //             content: ['src/**/*.njk'],
-            //         }),
-            //     ),
-            // )
-            // ! STRONGLY AFTER PURGE CSS
-            // * генерируем классы .avif и .webp для background-image: url() из .png, .jpg и .jpeg
-            // .pipe(avifWebpCss())
+            // * прогоняем Tailwind если сборка под CSS (Tailwind)
             .pipe(
-                webImagesCSS({
-                    mode: 'all',
-                }),
+                gulpIf(
+                    env.cssMode === 'tailwind',
+                    postcss([
+                        tailwindcss({
+                            // Явно указываем базовую директорию для поиска исходников
+                            base: process.cwd(),
+                        }),
+                    ]),
+                ),
             )
-            // * далее обрабатываем полученный css с помощью postcss (dev mode by default)
-            .pipe(postcss(null, { config: { ctx: { isMobileFirst: env.isMobileFirst } } }))
-            // * добавляем webp вариант к картинкам jpg,jpeg,png в css файле
-            // ? на замену используется postcss/webp-in-css
-            // .pipe(
-            //     webpcss({
-            //         webpClass: '.webp',
-            //         noWebpClass: '.no-webp',
-            //     }),
-            // )
-            // // * добавляем к файлу ревизию для инвалидации кэша
-            // .pipe(gulpIf(env.buildMode.isStaging || env.buildMode.isProd, gulpRev()))
+
+            // * универсальная замена алиасов | @fonts, @images ... etc
+            .pipe(gulpIf(!env.isInlineCSS, replaceCssPaths(cssToAssets)))
+
+            // ! спрайты не работают в css !!!
+            .pipe(
+                gulpIf(
+                    !env.isInlineCSS,
+                    gulpReplace(/@icons\/(.+?)\.svg/g, (match, p1) => {
+                        const id = p1.replace(/\//g, '--')
+                        return `${cssToAssets}icons/sprite.svg#${id}`
+                    }),
+                ),
+            )
+
+            // * генерируем классы .avif и .webp для background-image
+            .pipe(
+                gulpIf(
+                    env.cssMode === 'scss',
+                    webImagesCSS({
+                        mode: 'all',
+                    }),
+                ),
+            )
+
             // * добавляем к имени суффикс .min
             .pipe(gulpRename({ suffix: '.min' }))
-            // * пишем sourcemaps
-            // .pipe(gulpIf(isDev || isStaging, sourcemaps.write('.')))
-            // .pipe(
-            //     env.buildMode.isDev || env.buildMode.isStaging
-            //         ? sourcemaps.write('.')
-            //         : through2.obj(),
-            // )
 
-            // * кладем результат в папку сборки
-            .pipe(
-                gulp.dest(path.build.styles, {
-                    sourcemaps: env.buildMode.isDev || env.buildMode.isStaging ? '.' : false,
-                }),
-            )
+            // * Записываем sourcemaps в файл .map (только в dev/staging)
+            .pipe(gulpIf(env.buildMode.isDev || env.buildMode.isStaging, sourcemaps.write('.')))
 
-            // // * делаем запись в rev-manifest.json
-            // .pipe(
-            //     gulpIf(
-            //         env.buildMode.isStaging || env.buildMode.isProd,
-            //         gulpRev.manifest('rev-manifest.json', { base: 'out/', merge: true }),
-            //     ),
-            // )
-            // // * созраняем rev-manifest.json
-            // .pipe(
-            //     gulpIf(env.buildMode.isStaging || env.buildMode.isProd, gulp.dest(path.build.base)),
-            // )
+            // * кладем результат в папку сборки (убрали нативный sourcemaps)
+            .pipe(gulp.dest(build.styles))
+
             .on('end', () => {
                 // * update dev server
                 browserSync.reload()
             })
+    )
+}
+
+export function optimizeStyles() {
+    return (
+        gulp
+            .src(`${build.styles}**/*.min.css`)
+            .pipe(plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.STYLES.OPTIMIZE))
+
+            // * Инициализируем sourcemaps и подгружаем существующие карты (если они есть)
+            .pipe(
+                gulpIf(
+                    env.buildMode.isDev || env.buildMode.isStaging,
+                    sourcemaps.init({ loadMaps: true }),
+                ),
+            )
+
+            // * обрабатываем полученный css с помощью postcss
+            .pipe(
+                postcss((file) =>
+                    postcssLoadConfig(
+                        {
+                            file,
+                            config: {
+                                ctx: {
+                                    cssMode: env.cssMode,
+                                    isMobileFirst: env.isMobileFirst,
+                                    purgePaths: [
+                                        `${build.html}**/*.html`,
+                                        `${build.libs}**/*.js`,
+                                        `${build.scripts}**/*.js`,
+                                    ],
+                                },
+                            },
+                        },
+                        // * Принудительно ищем конфиг в папке src/
+                        process.cwd(),
+                    ),
+                ),
+            )
+
+            // * Записываем обновленные sourcemaps
+            .pipe(gulpIf(env.buildMode.isDev || env.buildMode.isStaging, sourcemaps.write('.')))
+
+            // * перезаписываем существующий *.min.css файл
+            .pipe(gulp.dest(build.styles))
+            .on('end', () => browserSync.reload())
     )
 }
 

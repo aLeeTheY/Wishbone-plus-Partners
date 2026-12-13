@@ -1,3 +1,4 @@
+/* eslint-disable no-console */
 import fs from 'fs'
 
 import gulp from 'gulp'
@@ -5,7 +6,8 @@ import through2 from 'through2'
 import vinylFTP from 'vinyl-ftp'
 
 import { env } from '../../config/env.js'
-import { path } from '../../config/path.js'
+// import { path } from '../../config/path.js'
+import { build } from '../../config/build.js'
 import { configFTP } from '../../config/ftp.js'
 import {
     notify,
@@ -16,12 +18,16 @@ import {
 // * --- EXPORT GULP TASK FOR UPLOAD PROJECT BUILD TO REMOTE SERVER VIA FTP PROTOCOL
 // * -------------------------------------------------------------------------------
 export function ftp() {
+    // if (env.isDjangoBuild) {
+    //     console.error('\n\x1b[31m%s\x1b[0m\n', `❌ Error: FTP is not available for django builds.`)
+    //     process.exit(1)
+    // }
+
     // ! 1. КРИТИЧЕСКАЯ ПРОВЕРКА: Существует ли папка сборки и есть ли в ней файлы
-    if (!fs.existsSync(path.build.base) || fs.readdirSync(path.build.base).length === 0) {
-        // eslint-disable-next-line no-console
+    if (!fs.existsSync(build.base) || fs.readdirSync(build.base).length === 0) {
         console.error(
             '\n\x1b[31m%s\x1b[0m\n',
-            `❌ Error: Build directory "${path.build.base}" is missing or empty. Run "gulp prod" before deploying.`,
+            `❌ Error: Build directory "${build.base}" is missing or empty. Run "gulp prod" before deploying.`,
         )
         process.exit(1)
     }
@@ -46,12 +52,8 @@ export function ftp() {
     const remotePath = env.siteFolder ? `/${env.siteFolder}` : '/'
 
     return gulp
-        .src(`${path.build.base}/**/*.*`, {})
-        .pipe(
-            env.buildMode.isDev
-                ? plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.FTP)
-                : through2.obj(), // passthrough
-        )
+        .src(`${build.base}/**/*.*`, {})
+        .pipe(plumberWithErrorHandler(NOTIFICATION_HANDLER_TITLES.FTP))
         .pipe(ftpConnect.dest(remotePath))
 }
 

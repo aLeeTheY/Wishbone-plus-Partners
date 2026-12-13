@@ -14,7 +14,9 @@
 
     &__team-icons-block {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, auto);
+
+        justify-content: center;
 
         // row-gap: 36px;
         gap: clamp(16px, 0.048 * 100vw - 33.398px, 36px)
@@ -50,7 +52,8 @@
         // }
 
         &__team-icons-block {
-            grid-template-columns: 1fr;
+            grid-template-columns: auto;
+            justify-content: center;
         }
     }
 }
