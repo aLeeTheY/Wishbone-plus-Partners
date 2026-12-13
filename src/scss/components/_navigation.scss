@@ -169,6 +169,10 @@
                 text-decoration: underline;
             }
         }
+
+        &:active {
+            text-decoration: underline;
+        }
     }
 
     // &__button-link {
@@ -247,7 +251,7 @@
         }
 
         .navigation__menu-item {
-            @include poppins--20px;
+            @include poppins--18px;
         }
 
         .navigation__menu-item--dot {
@@ -290,7 +294,7 @@
         }
 
         .navigation__menu-item {
-            @include poppins--20px;
+            @include poppins--18px;
         }
 
         .navigation__menu-item--dot {
@@ -311,23 +315,8 @@
 // ? --------------
 // @media (max-width: 425px) {
 //     .navigation {
-//         // &__desktop {
-//         //     display: none;
-//         // }
-
-//         // &__mobile {
-//         //     display: flex;
-//         //     column-gap: 32px;
-
-//         //     align-items: center;
-//         // }
-
-//         // &__menu-item {
-//         //     @include typography.poppins--14px;
-//         // }
-
-//         // &__menu {
-//         //     column-gap: 28px;
-//         // }
+//         &__menu-item {
+//             @include poppins--14px;
+//         }
 //     }
 // }

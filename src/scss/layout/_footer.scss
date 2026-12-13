@@ -19,7 +19,9 @@
 
     &__link {
         will-change: transform;
-        transition: transform 300ms ease-out;
+        transition:
+            transform 300ms ease-out,
+            color 300ms ease-out;
 
         color: inherit;
         text-decoration: none;
@@ -36,6 +38,11 @@
             &:hover {
                 text-decoration: underline;
             }
+        }
+
+        &:not(.footer__link--icon):active {
+            text-decoration: underline;
+            color: #1b1a1a;
         }
 
         &--icon {
@@ -66,10 +73,16 @@
             &:hover {
                 transform: scale(1.15);
             }
+
+            &:active {
+                transform: scale(0.975);
+            }
         }
 
-        &:active {
-            transform: scale(0.975);
+        @media (hover: none) {
+            &:active {
+                transform: scale(0.925);
+            }
         }
     }
 }

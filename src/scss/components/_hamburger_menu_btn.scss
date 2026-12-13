@@ -7,26 +7,12 @@
     -webkit-tap-highlight-color: transparent;
 
     &__img {
-        color: #000;
+        color: #1b1a1a;
 
-        object-fit: contain;
+        object-fit: cover;
         object-position: center center;
+
         aspect-ratio: 1 / 1;
-
-        // * --- SAFE
-        width: clamp(30px, 7vw, 38px);
-
-        min-width: 30px;
-        max-width: 38px;
+        width: 31px;
     }
 }
-
-// //? --- MOBILE ---
-// //? --------------
-// @media (max-width: 425px) {
-//     .hamburger-menu {
-//         &__img {
-//             width: 30px;
-//         }
-//     }
-// }

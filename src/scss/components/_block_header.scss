@@ -53,17 +53,22 @@
     &--our-firm {
         @include poppins--32px;
 
-        // line-height: 38px;
+        display: inline;
+
+        height: auto;
+
         line-height: 1.1875em;
         letter-spacing: 0;
         color: #403e3b;
-        display: inline;
 
-        // * --- SAFE
-        min-width: auto;
-        min-width: fit-content; // stylelint-disable-line
+        max-width: 150px;
+        text-wrap: pretty;
 
-        height: auto;
+        // ? --- TABLET ---
+        // ? --------------
+        @media (max-width: 768px) {
+            max-width: unset;
+        }
     }
 
     &--house-and-staircase {
