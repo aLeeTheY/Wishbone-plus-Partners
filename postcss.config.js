@@ -156,11 +156,11 @@ export default (ctx) => {
             // * слияние идентичных селекторов (убираем дубликаты)
             // 'postcss-combine-duplicated-selectors': { removeDuplicatedValues: false },
 
-            // ! отключено | иногда ломает специфичность модификаторов !!!
+            // ! отключено | ЧАСТО ломает специфичность модификаторов !!!
             // * группировка медиазапросов в конец CSS файла
-            'postcss-sort-media-queries': {
-                sort: isMobileFirst ? 'mobile-first' : 'desktop-first',
-            },
+            // 'postcss-sort-media-queries': {
+            //     sort: isMobileFirst ? 'mobile-first' : 'desktop-first',
+            // },
 
             // TODO: доделать webp-in-css и протестить
             // 'webp-in-css/plugin': {
