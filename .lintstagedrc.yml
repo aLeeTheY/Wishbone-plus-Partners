@@ -1,5 +1,5 @@
 {
-    'src/**/*.{js,mjs,cjs,ts,mts,cts}':
+    '*.{js,mjs,cjs,ts,mts,cts}':
         [
             'npx eslint --no-error-on-unmatched-pattern --no-warn-ignored --max-warnings=0 --fix',
             'npx prettier --write',

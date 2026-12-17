@@ -1,450 +1,466 @@
 <!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
 
-<a id="readme-top"></a>
+<span id="readme-top"></span>
 
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
-
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
+<!-- ! --- REPO SHIELDS --->
+<!-- ! ---------------- --->
 
 <div align="center">
 
-[![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![MIT License][license-shield]][license-url]
+[![Contributors][contributors-shield]][contributors-url] [![Forks][forks-shield]][forks-url] [![Stargazers][stars-shield]][stars-url] [![Issues][issues-shield]][issues-url] [![License][license-shield]][license-url]
 
 ![GitHub Last Commit][last-commit-shield] ![GitHub Repo Size][repo-size-shield]
 
+[![English](https://img.shields.io/badge/English-indigo?style=for-the-badge)](README.md) [![Русский](https://img.shields.io/badge/Русский-purple?style=for-the-badge)](README.ru.md)
+
 </div>
 
-<!-- PROJECT LOGO -->
+<!-- ! --- REPO HEADER --->
+<!-- ! --------------- --->
+
 <br />
 <div align="center">
   <h1 align="center">Wishbone + Partners</h1>
 
   <p align="center">
-    💼 Корпоративный лендинг архитектурного бюро Wishbone + Partners с локализацией и fluid адаптивностью.
+    💼 Corporate landing page for an architectural bureau with a build system based on Gulp 5 and internationalization.
     <br />
     <br />
-    <a href="https://verstaem.online/projects/wishbone/">Дизайн (Figma)</a>
+    <img src="docs/assets/00__repo_cover.png" alt="Repository Cover" width="100%" />
+    <hr />
+    <b><a href="https://aleethey.github.io/Wishbone-plus-Partners/">Live Demo</a></b>
     &middot;
-    <a href="https://aleethey.github.io/Wishbone-plus-Partners/">Демо</a>
-    &middot;
-    <a href="https://github.com/aLeeTheY/Wishbone-plus-Partners/issues/new?labels=bug&template=bug-report---.md">Сообщить об ошибке</a>
+    <b><a href="https://github.com/aLeeTheY/Wishbone-plus-Partners/issues/new?labels=bug">Report Bug</a></b>
+    <hr />
   </p>
-
-[![Русский](https://img.shields.io/badge/Русский-blue)](README.md) [![English](https://img.shields.io/badge/English-blue)](README.EN.md)
-
 </div>
 
-<!-- TABLE OF CONTENTS -->
-<br />
+<!-- ! --- TABLE OF CONTENTS --->
+<!-- ! --------------------- --->
+
 <details>
-  <summary>📦 Содержание</summary>
+  <summary>📦 Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-the-project">ℹ️ О проекте</a>
+      <a href="#about-the-project">ℹ️ About the Project</a>
       <ul>
-        <li><a href="#design">🎨 Дизайн</a></li>
+        <li><a href="#design">🎨 Design</a></li>
         <li>
-          <a href="#preview">👁️ Предпросмотр</a>
+          <a href="#showcase">🎬 Showcase</a>
           <ul>
-            <li><a href="#interface-preview">🖥️📱 Демонстрация интерфейса (Desktop + Mobile)</a></li>
-            <li><a href="#fluid-preview">💧 Демонстрация fluid-адаптива (DevTools Stretch Test)</a></li>
+            <li><a href="#website-walkthrough">🖥️📱 Website Walkthrough (Desktop + Mobile)</a></li>
+            <li><a href="#fluid-design-demo">💧 Fluid Design Demo (DevTools Stretch Test)</a></li>
+            <li><a href="#i18n-demo">🌍 Internationalization Demo</a></li>
           </ul>
         </li>
-        <li>
-          <a href="#key-features">✨ Ключевые особенности</a>
-          <ul>
-            <li><a href="#google-lighthouse-benchmark">⚡ Google Lighthouse Benchmark</a></li>
-          </ul>
-        </li>
-        <li><a href="#built-with">🛠️ Используемые технологии</a></li>
-        <li><a href="#project-structure">📂 Структура проекта</a></li>
-        <li><a href="#supported-browsers">🌐 Поддерживаемые браузеры</a></li>
+        <li><a href="#key-features">✨ Key Features</a></li>
+        <li><a href="#built-with">🧰 Built With</a></li>
+        <li><a href="#project-structure">📂 Project Structure</a></li>
+        <li><a href="#supported-browsers">🌐 Supported Browsers</a></li>
       </ul>
     </li>
     <li>
-      <a href="#quick-start">🚀 Начало работы</a>
+      <a href="#quick-start">🚀 Quick Start</a>
       <ul>
-        <li><a href="#prerequisites">📋 Предварительные требования</a></li>
-        <li><a href="#installation">📥 Установка зависимостей</a></li>
-        <li><a href="#deployment-path-config">🌐 Конфигурация путей развёртывания (опционально)</a></li>
-        <li><a href="#build-launch">⚙️ Сборка и запуск</a></li>
+        <li><a href="#prerequisites">📋 Prerequisites</a></li>
+        <li><a href="#installation">📥 Installation</a></li>
+        <li><a href="#deployment-path-config">🌐 Deployment Path Configuration (Optional)</a></li>
+        <li><a href="#build-launch">⚙️ Build & Launch</a></li>
       </ul>
     </li>
     <li>
-    <a href="#usage">💡 Использование</a>
+      <a href="#usage">💡 Usage</a>
       <ul>
-        <li>
-        <a href="#configuration">🔧 Конфигурация</a>
-          <ul>
-            <li><a href="#examples">📖 Примеры переопределения параметров через NPM-скрипты</a></li>
-            <li><a href="#npm-scripts">🏃 NPM скрипты</a></li>
-          </ul>
-        </li>
+        <li><a href="#build-pipeline">🔄 Build Pipeline</a></li>
+        <li><a href="#html-markers">🏷️ HTML Build Markers and Attributes</a></li>
+        <li><a href="#cli-options">🎛️ CLI Options</a></li>
+        <li><a href="#examples">📖 Examples of Parameter Overrides via NPM Scripts</a></li>
+        <li><a href="#npm-scripts">🏃 NPM Scripts</a></li>
       </ul>
     </li>
-    <li><a href="#development-challenges">🧠 Сложности при разработке</a></li>
-    <li><a href="#key-skills">📈 Полученные навыки</a></li>
-    <li><a href="#roadmap">🗺️ Дорожная карта</a></li>
-    <li><a href="#license">📄 Лицензия</a></li>
-    <li><a href="#contact">🤝 Контакты</a></li>
-    <li><a href="#acknowledgments">💖 Благодарности</a></li>
+    <li><a href="#development-challenges">🧠 Development Challenges</a></li>
+    <li><a href="#key-skills">📈 Key Skills</a></li>
+    <li><a href="#license">📄 License</a></li>
+    <li><a href="#contact">🤝 Contact</a></li>
+    <li><a href="#acknowledgments">💖 Acknowledgments</a></li>
   </ol>
 </details>
-<!-- ABOUT THE PROJECT -->
 
-## ℹ️ О проекте <a id="about-the-project"></a>
+<!-- ! --- ABOUT THE PROJECT --->
+<!-- ! --------------------- --->
 
-Основная цель проекта — разработка адаптивного корпоративного лендинга с фокусом на полную автоматизацию сборки, мультиязычность и достижение максимальных показателей производительности.
+## ℹ️ About the Project <span id="about-the-project"></span>
 
-Проект построен как модульный инженерный каркас на базе Gulp 5: шаблонизатор Nunjucks собирает HTML с поддержкой локализации (i18n), SCSS обрабатывается по методологии BEM с многоступенчатым PostCSS-пайплайном, а клиентская логика (при необходимости) пишется на TypeScript и компилируется в оптимизированный бандл. Все медиа‑ассеты проходят через специализированные утилиты для сжатия и оптимизации загрузки страниц, а управление параметрами сборки вынесено в CLI‑интерфейс с поддержкой режимов <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code> и <code encoded-by-transform-md="true">production</code>.
+The goal of this project is to develop a corporate landing page for the Wishbone + Partners architectural bureau, focusing on mastering Gulp 5 as a build system for static websites.
 
-### 🎨 Дизайн <a id="design"></a>
+> [!NOTE]
+> The build system is located in this same repository. Its capabilities are detailed in the [Key Features](#key-features) section.
 
-Визуальная составляющая базируется на макете [**Wishbone + Partners**](https://verstaem.online/projects/wishbone/) от платформы [**верстаем.онлайн**](https://verstaem.online/). <br /> Ключевой задачей было воссоздание интерфейса с применением принципов Pixel Perfect и Fluid Design, с последующей адаптацией под различные разрешения экранов с сохранением целостности дизайн-системы.
+> [!IMPORTANT]
+> This same build system (earlier versions) is used in other projects — see its practical application there:
+>
+> - [**PolimerBeton**](https://github.com/aLeeTheY/PolimerBeton) — Django build example: client-side 3D graphics, deployment via Docker.
+> - [**MNTN-Landing-Page**](https://github.com/aLeeTheY/MNTN-Landing-Page) — static landing page example: Tailwind CSS, multi-layer parallax, scroll-driven animations.
+> - [**Simple-Tailwind**](https://github.com/aLeeTheY/Simple-Tailwind) — static landing page example: Tailwind CSS, Fluid Design.
 
-### 👁️ Предпросмотр <a id="preview"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Ниже представлена **интерактивная демонстрация** проекта (_нажмите на любое изображение для перехода к live&#8209;демо_):
+<!-- ! --- DESIGN --->
+<!-- ! ---------- --->
+
+### 🎨 Design <a id="design"></a>
+
+The visual part is based on the [**Wishbone**](https://verstaem.online/layouts/wishbone) layout from the [**verstaem.online**](https://verstaem.online/) platform.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- ! --- DEMO / SHOWCASE --->
+<!-- ! ------------------- --->
+
+### 🎬 Showcase <span id="showcase"></span>
+
+A video demonstration of the project is presented below _(click any image to open the live demo)_:
 
 <div align="center">
 
-#### 🖥️📱 Демонстрация интерфейса (Desktop + Mobile) <a id="interface-preview"></a>
+#### 🖥️📱 Website Walkthrough (Desktop + Mobile) <span id="website-walkthrough"></span>
 
-[![Демонстрация интерфейса][interface-preview-gif]](https://aleethey.github.io/Wishbone-plus-Partners/)
+[![Website Walkthrough][01-website-walkthrough]](https://aleethey.github.io/Wishbone-plus-Partners/)
 
-<br />
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-#### 💧 Демонстрация fluid-адаптива (DevTools Stretch Test) <a id="fluid-preview"></a>
+#### 💧 Fluid Design Demo (DevTools Stretch Test) <span id="fluid-design-demo"></span>
 
-[![Демонстрация fluid-адаптива][fluid-preview-gif]](https://aleethey.github.io/Wishbone-plus-Partners/)
+[![Fluid Design Demo][02-fluid-design-demo]](https://aleethey.github.io/Wishbone-plus-Partners/)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+#### 🌍 Internationalization Demo <span id="i18n-demo"></span>
+
+[![Internationalization Demo][03-i18n-demo]](https://aleethey.github.io/Wishbone-plus-Partners/)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 </div>
 
-### ✨ Ключевые особенности <a id="key-features"></a>
+<!-- ! --- KEY FEATURES --->
+<!-- ! ---------------- --->
 
-_Для удобства вся информация разбита по категориям._
+### ✨ Key Features <span id="key-features"></span>
 
-<details>
-  <summary>📐 Верстка, архитектура и UI/UX</summary>
-
-- **Static & Modular Architecture:** Чистый статический фронтенд без CMS и SSR overhead. HTML-код декомпозирован на изолированные, переиспользуемые компоненты с помощью шаблонизатора **Nunjucks**.
-- **Internationalization (i18n):** Полноценная поддержка мультиязычности. Пайплайн динамически компилирует страницы на основе JSON-словарей (<code encoded-by-transform-md="true">ru.json</code>, <code encoded-by-transform-md="true">en.json</code>), генерируя раздельные языковые версии со своими роутами. Активируется CLI-флагом <code encoded-by-transform-md="true">&#8209;I, &#8209;&#8209;i18n</code>.
-- **Fluid & Responsive Design:** Полностью гибкая адаптивность (Desktop, Tablet, Mobile). Построена на современных CSS-функциях <code encoded-by-transform-md="true">clamp()</code>, <code encoded-by-transform-md="true">min()</code> и <code encoded-by-transform-md="true">max()</code> в связке с каскадными медиа-запросами.
-- **Bi-directional Layout Pipeline (--mobile-first):** Уникальный флаг <code encoded-by-transform-md="true">&#8209;M, &#8209;&#8209;mobile&#8209;first</code> позволяет на лету переключать стратегию сборки: он перенастраивает PostCSS на сортировку медиа-запросов по <code encoded-by-transform-md="true">min&#8209;width</code> и заставляет кастомный <code encoded-by-transform-md="true">&lt;picture&gt;</code>-трансформер инвертировать логику генерации адаптивных тегов в режим Mobile-First вместо стандартного Desktop-First (<code encoded-by-transform-md="true">max&#8209;width</code>).
-- **Pixel Perfect Fidelity:** Высокоточное воссоздание макета из Figma с жестким соблюдением отступов и оригинальной дизайн-системы.
-- **BEM Methodology:** Именование классов по методологии БЭМ, гарантирующее полную изоляцию стилей и простоту поддержки.
-- **Advanced UI/UX & Micro-interactions:** Интеграция плавных анимаций скролла (AOS.js) и декларативного управления состоянием на клиенте (Alpine.js). Эффект дополнен кастомными CSS-переходами (transitions) с аппаратным ускорением для интерактивных элементов.
-
-</details>
-
-<details>
-  <summary>⚙️ Автоматизация и управление сборкой (CLI & Workflow)</summary>
-
-- **Gulp 5 Core & Node Environments:** Автоматизация построена на Gulp 5. Режимы запуска разграничены через <code encoded-by-transform-md="true">cross&#8209;env</code>. При этом конфигурация <code encoded-by-transform-md="true">staging</code> активируется через выделенный CLI-флаг <code encoded-by-transform-md="true">&#8209;s, &#8209;&#8209;staging</code> внутри правил продакшен-сборки.
-- **Smart Path Aliasing:** Сквозная поддержка алиасов (<code encoded-by-transform-md="true">@scss</code>, <code encoded-by-transform-md="true">@ts</code>, <code encoded-by-transform-md="true">@images</code>, <code encoded-by-transform-md="true">@audio</code>, <code encoded-by-transform-md="true">@libs</code> и др.) с автодополнением в VS Code. При сборке Gulp-пайплайны автоматически заменяют их во всех исходниках.
-- **Offline Autonomous Mode:** Флаг <code encoded-by-transform-md="true">&#8209;l, &#8209;&#8209;local</code> принудительно переводит пути в относительный формат и автоматически инлайнит SVG-спрайт, позволяя запускать сайт напрямую с локального диска по протоколу <code encoded-by-transform-md="true">file:///</code>.
-- **Advanced CLI Management (Yargs):** Настройка параметров сборки «на лету»: управление логированием (<code encoded-by-transform-md="true">&#8209;V, &#8209;&#8209;verbose</code>), конфигурация домена деплоя (<code encoded-by-transform-md="true">&#8209;d, &#8209;&#8209;domain</code>), имени целевой папки (<code encoded-by-transform-md="true">&#8209;F, &#8209;&#8209;site&#8209;folder</code>) и запуск сервера продакшена (<code encoded-by-transform-md="true">&#8209;P, &#8209;&#8209;prod&#8209;server</code>). Полная справка доступна по команде <code encoded-by-transform-md="true">gulp &#8209;i</code>.
-- **Strict CLI Conflict Validation:** Автоматическое прерывание сборки с информативной ошибкой при вызове несовместимых флагов. Например, CLI заблокирует запуск экспериментальной обфускации <code encoded-by-transform-md="true">&#8209;o, &#8209;&#8209;obfuscation</code> совместно с флагами инлайнинга (<code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code>, <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;js</code>, <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;sprite</code>).
-- **Smart Cache-Safe Clean:** Задача очистки папки <code encoded-by-transform-md="true">dist/</code> по умолчанию (флаг <code encoded-by-transform-md="true">&#8209;c, &#8209;&#8209;force&#8209;clean</code> отключен) не трогает тяжелые медиаресурсы (видео, аудио, шрифты, картинки). Для принудительной полной очистки рабочей директории передается флаг <code encoded-by-transform-md="true">&#8209;c</code>.
-- **Fast Dev Workflow:** В режиме разработки тяжелые оптимизации отключаются, а локальный сервер (**BrowserSync**) мгновенно отражает изменения благодаря оптимизированному <code encoded-by-transform-md="true">gulp&#8209;watch</code>. Поддерживается протокол HTTPS через флаг <code encoded-by-transform-md="true">&#8209;H, &#8209;&#8209;secure</code>.
-- **Deployment & Archiving:** Интегрированы автоматизированные таски отправки дистрибутива на удаленный сервер по FTP (<code encoded-by-transform-md="true">vinyl&#8209;ftp</code>) и упаковки готового проекта в ZIP-архив. Флаг <code encoded-by-transform-md="true">&#8209;g, &#8209;&#8209;gh&#8209;pages</code> автоматически адаптирует пути под хостинг GitHub Pages.
-
-</details>
-
-<details>
-  <summary>🧩 Самописные трансформеры и умные хелперы (Custom Gulp Helpers)</summary>
-
-- **Incremental Asset Validation (<code encoded-by-transform-md="true">asset&#8209;exists.js</code>):** Кастомные хелперы отслеживают актуальность медиафайлов с учётом хешей ревизий, чтобы тяжёлые фоновые задачи (FFmpeg, Sharp, конвертация шрифтов) не запускались повторно без необходимости.
-- **Automated <code encoded-by-transform-md="true">&lt;picture&gt;</code> Transformer (<code encoded-by-transform-md="true">html&#8209;img2picture&#8209;transformer.js</code>):** Кастомный HTML-парсер на базе <code encoded-by-transform-md="true">htmlparser2</code>, интегрированный прямо в поток <code encoded-by-transform-md="true">html.js</code>. Он выступает в роли «DOM-архитектора»: анализирует исходники через <code encoded-by-transform-md="true">sharp</code> для считывания пропорций оригинала, после чего динамически перестраивает дерево тегов, оборачивая <code encoded-by-transform-md="true">&lt;img&gt;</code> в структуры <code encoded-by-transform-md="true">&lt;picture&gt;</code> с точной картой медиа-запросов. Пайплайн полностью изолирован от тяжелой графики (не вызывает race conditions) и аппаратно решает задачи Core Web Vitals: предотвращает CLS (инжектирует <code encoded-by-transform-md="true">width</code>/<code encoded-by-transform-md="true">height</code>) и оптимизирует LCP (вырезает <code encoded-by-transform-md="true">lazy loading</code> при наличии <code encoded-by-transform-md="true">fetchpriority="high"</code> и форсирует <code encoded-by-transform-md="true">decoding="async"</code>).
-- **Flexible Inline Helper (<code encoded-by-transform-md="true">inline&#8209;assets.js</code>):** Управляемая через метки в HTML инъекция финального CSS, JS и SVG-спрайта. Исключает лишние HTTP-запросы и поддерживает автономный режим (<code encoded-by-transform-md="true">&#8209;l, &#8209;&#8209;local</code>).
-- **Advanced Inline Bundling:** Выделенные флаги <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code> and <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;js</code> встраивают финальные скомпилированные бандлы стилей и скриптов прямо в HTML-код, полностью исключая внешние сетевые запросы на клиенте.
-- **Experimental Code Obfuscation:** Флаг <code encoded-by-transform-md="true">&#8209;o, &#8209;&#8209;obfuscation</code> запускает переименование CSS-классов в случайные короткие хэши во всех HTML, CSS и JS файлах сборки для экстремального снижения веса и защиты структуры кода от прямого копирования.
-- **Native CLI Binary Integration:** Пайплайн управляет внешними системными утилитами (<code encoded-by-transform-md="true">ffmpeg</code>, Python <code encoded-by-transform-md="true">ftcli</code>) через асинхронный <code encoded-by-transform-md="true">spawn</code> с упреждающей проверкой их доступности в ОС. Реализована атомарная запись результатов и защита от блокировки <code encoded-by-transform-md="true">Event Loop</code>.
-
-</details>
-
-<details>
-  <summary>⚡ Оптимизация и производительность (Performance)</summary>
-
-- **Google Lighthouse Metrics:** Стабильные **100/100** баллов в категории **Performance** и **90+** по остальным метрикам (Accessibility, Best Practices, SEO).
-- **Blazing Fast Script Compilation (ESBuild):** Сверхбыстрая транспиляция TypeScript/JavaScript компилятором <code encoded-by-transform-md="true">esbuild</code> в стандарт ES2018, глубокая минификация и эффективный Tree Shaking.
-- **Critical CSS Extraction (Penthouse):** Автоматическая генерация и инлайнинг критических стилей для мгновенной отрисовки первого экрана (автоматически отключается при полном инлайнинге стилей через <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code>).
-- **Responsive Images Permutations Matrix (<code encoded-by-transform-md="true">images.js</code>):** Вычислительный пайплайн на базе чистого <code encoded-by-transform-md="true">sharp</code> для генерации адаптивной сетки графики. Извлекает метаданные оригиналов и формирует матрицу комбинаций <code encoded-by-transform-md="true">[Брейкпоинты × 3 Формата (Исходный, WebP, AVIF)]</code>. Скрипт защищен от апскейла (пропускает брейкпоинты, превышающие физическое разрешение исходника) и гибко адаптируется под окружение: в <code encoded-by-transform-md="true">dev</code> оптимизирует скорость (минимальный <code encoded-by-transform-md="true">effort</code>, качество 100%), а в <code encoded-by-transform-md="true">prod</code> включает максимальное сжатие (<code encoded-by-transform-md="true">mozjpeg</code>, оптимизация палитры PNG, глубокие проходы <code encoded-by-transform-md="true">effort</code>). Интегрирован с хелпером <code encoded-by-transform-md="true">asset&#8209;exists.js</code> для инкрементального пропуска уже скомпилированных пачек файлов.
-- **SVG Optimization (SVGO & Sprites):** Векторные иконки автоматически очищаются утилитой SVGO от технического мусора и упаковываются в единый <code encoded-by-transform-md="true">sprite.svg</code>. Принудительный инлайнинг в DOM-дерево доступен через флаг <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;sprite</code> (автоматически активируется в <code encoded-by-transform-md="true">&#8209;l, &#8209;&#8209;local</code>).
-- **Media Optimization (FFmpeg & WOFF2):** Шрифты пережимаются в максимально эффективные форматы WOFF/WOFF2 через Python FoundryTools CLI. Аудио- и видеоресурсы конвертируются в медиаконтейнеры <code encoded-by-transform-md="true">.webm</code> с помощью пресетов FFmpeg.
-- **Asset Revisioning (Cache Busting):** Хеширование имён файлов (<code encoded-by-transform-md="true">gulp&#8209;rev</code>) в режимах <code encoded-by-transform-md="true">staging</code> (флаг <code encoded-by-transform-md="true">&#8209;s</code>) и <code encoded-by-transform-md="true">prod</code> для гарантированного сброса кэша на стороне пользователей после деплоя.
-- **SEO & Production Metadata:** Автоматическое включение в финальную сборку всех сопутствующих метафайлов (<code encoded-by-transform-md="true">favicon.ico</code>, <code encoded-by-transform-md="true">robots.txt</code>, <code encoded-by-transform-md="true">sitemap.xml</code>).
-
-</details>
-
-<details>
-  <summary>🛡️ Линтинг, форматирование и качество кода (Code Quality)</summary>
-
-- **Cross-browser Compatibility (.browserslistrc):** PostCSS <code encoded-by-transform-md="true">autoprefixer</code> в составе <code encoded-by-transform-md="true">postcss&#8209;preset&#8209;env</code> ориентируется на глобальный охват >95% активных браузеров для продакшена. В <code encoded-by-transform-md="true">dev</code>-режиме компиляция ускорена за счет фокуса на последних версиях ПО.
-- **Advanced PostCSS Pipeline:** Многоступенчатая обработка стилей: <code encoded-by-transform-md="true">postcss&#8209;preset&#8209;env</code>, минификация имён CSS-переменных, округление субпикселей, фолбеки для <code encoded-by-transform-md="true">font&#8209;variant</code> и <code encoded-by-transform-md="true">will&#8209;change</code>, автоматический <code encoded-by-transform-md="true">font&#8209;display: swap</code>, удаление неиспользуемых селекторов (<code encoded-by-transform-md="true">purgecss</code>), группировка медиа-запросов и финальное сжатие через <code encoded-by-transform-md="true">cssnano</code>.
-- **Strict Linting Standards (ESLint):** Современная Flat-конфигурация ESLint с поддержкой <code encoded-by-transform-md="true">typescript&#8209;eslint</code> и <code encoded-by-transform-md="true">@stylistic</code>. Включена строгая проверка типов и предупреждения для потенциально опасного кода.
-- **Stylelint Architecture:** Контроль синтаксиса SCSS с плагином <code encoded-by-transform-md="true">stylelint&#8209;no&#8209;unsupported&#8209;browser&#8209;features</code>, автоматически сверяющим используемые CSS-свойства со спецификацией <code encoded-by-transform-md="true">.browserslistrc</code>.
-- **Automated Formatting (Prettier):** Автоматическое форматирование кода «на лету» с поддержкой синтаксиса Nunjucks (<code encoded-by-transform-md="true">prettier&#8209;plugin&#8209;jinja&#8209;template</code>). Отступы синхронизированы с конфигурацией <code encoded-by-transform-md="true">.editorconfig</code>.
-- **Git Hooks Automation (Husky & Commitlint):** Связка <code encoded-by-transform-md="true">lint&#8209;staged</code> изолированно проверяет измененные файлы линтерами и форматирует их перед коммитом. <code encoded-by-transform-md="true">commitlint</code> строго следит за соответствием стандарту Conventional Commits (с поддержкой типа <code encoded-by-transform-md="true">wip</code>).
-- **Automated Markdown Processing (transform-md.ts):** Автоматическая адаптация и подготовка разметки README-файлов к публикации. Скрипт <code encoded-by-transform-md="true">cli/transform&#8209;md.ts</code> изолирует и фиксирует верстку и типографику документации перед отправкой в репозиторий, а затем прозрачно восстанавливает стандартный Markdown-вид для удобного локального редактирования. Подробная техническая информация доступна при запуске утилиты с флагом <code encoded-by-transform-md="true">&#8209;&#8209;help</code>.
-
-</details>
-
-<details>
-  <summary>📋 Готовность к масштабированию (Template Versatility)</summary>
-
-- **Production-Ready Boilerplate:** Проект имеет строгую модульную структуру, что позволяет использовать его как универсальный стартовый шаблон для развертки аналогичных статических сайтов любой сложности.
-- **Pure Static Output & Hosting Independence:** Сборка генерирует чистые статические файлы, которые не требуют Node.js на стороне сервера. Итоговый результат можно бесплатно запустить на GitHub Pages, залить на любой копеечный хостинг или открыть локально прямо из папки.
-- **Decoupled Architecture:** Логика сборщика полностью отделена от контентной части — конфигурационные файлы позволяют быстро перенастроить пайплайны под новые типы ассетов без переписывания ядра на Gulp.
-
-</details>
+- 🧱 **Component-based HTML Assembly:** pages are composed from reusable blocks via Nunjucks — header, footer, and sections are defined once. Both plain HTML and Django templates are supported (Django directives are wrapped in <code encoded-by-transform-md="true">{% raw %}</code>).
+- 🎨 **SCSS or Tailwind CSS:** the styling mode is toggled via the <code encoded-by-transform-md="true">&#8209;&#8209;css&#8209;mode</code> flag. In both cases, styles are processed through PostCSS: Autoprefixer adds vendor prefixes for older browsers, and fallbacks for modern CSS properties are injected; in <code encoded-by-transform-md="true">prod</code> and <code encoded-by-transform-md="true">staging</code> builds, <code encoded-by-transform-md="true">cssnano</code> minifies files, and in SCSS mode PurgeCSS also removes unused selectors.
+- ⚡ **Critical CSS:** the Beasties library analyzes HTML and CSS at build time, extracts above-the-fold styles (target containers are marked with the <code encoded-by-transform-md="true">data&#8209;beasties&#8209;container</code> attribute), and inlines them into <code encoded-by-transform-md="true">&lt;head&gt;</code>; the remaining CSS is loaded separately. Content renders immediately without waiting for all styles to load, improving Lighthouse performance scores.
+- 📜 **TypeScript or JavaScript:** the scripting language is toggled via <code encoded-by-transform-md="true">&#8209;&#8209;js&#8209;mode</code>. Modules from <code encoded-by-transform-md="true">src/ts/modules</code> (<code encoded-by-transform-md="true">src/js/modules</code>) are bundled via <code encoded-by-transform-md="true">esbuild</code> into separate bundles: <code encoded-by-transform-md="true">preload.min.js</code> (linked in <code encoded-by-transform-md="true">&lt;head&gt;</code> or right after the opening <code encoded-by-transform-md="true">&lt;body&gt;</code> tag) and <code encoded-by-transform-md="true">postload.min.js</code> (before <code encoded-by-transform-md="true">&lt;/body&gt;</code>). Code is minified and tree-shaken — resulting in compact bundles instead of numerous separate files.
+- 🧩 **SVG Sprite:** SVGO cleans icons from redundant code and packs them into a single <code encoded-by-transform-md="true">sprite.svg</code> file. One cacheable file instead of a dozen requests.
+- 🖼️ **Responsive Images:** a custom [posthtml-eleventy-img.js](gulp/plugins/posthtml-eleventy-img.js) plugin built on top of <code encoded-by-transform-md="true">@11ty/eleventy&#8209;img</code> (powered internally by <code encoded-by-transform-md="true">sharp</code>) converts <code encoded-by-transform-md="true">&lt;img&gt;</code> tags into <code encoded-by-transform-md="true">&lt;picture&gt;</code> + <code encoded-by-transform-md="true">&lt;source&gt;</code>. It generates an AVIF → WebP → PNG fallback chain with <code encoded-by-transform-md="true">w</code> descriptors so the browser selects the optimal size and format for the viewport width and device DPR; <code encoded-by-transform-md="true">width</code>/<code encoded-by-transform-md="true">height</code> attributes are populated automatically (or manually if needed) to prevent layout shifts on load. Custom <code encoded-by-transform-md="true">data&#8209;my&#8209;*</code> attributes are optional, and their purpose is documented in the plugin source code.
+- 🎞️ **Audio, Video, and Fonts:** FFmpeg transcodes video into MP4 and WebM, and audio into MP3 and WebM; both formats are generated immediately so they can be used in <code encoded-by-transform-md="true">&lt;video&gt;</code>/<code encoded-by-transform-md="true">&lt;audio&gt;</code> tags as a fallback chain similar to <code encoded-by-transform-md="true">&lt;picture&gt;</code> (only <code encoded-by-transform-md="true">&lt;source&gt;</code> tags for them are written manually in Nunjucks; automatic generation is not supported). TTF/OTF fonts are converted to WOFF and WOFF2 via FoundryTools CLI.
+- 🏷️ **Filename Hashing:** in production and staging builds, CSS and JS filenames receive a hash via <code encoded-by-transform-md="true">gulp&#8209;rev</code>, and images via <code encoded-by-transform-md="true">eleventy&#8209;img</code> (10-character hash). After deployment, browsers are guaranteed to load the new file version instead of a stale cached one.
+- 🌍 **Internationalization (i18n):** language settings are defined in <code encoded-by-transform-md="true">src/i18n/languages.json</code> (default language, URL prefixes, <code encoded-by-transform-md="true">hreflang</code>, <code encoded-by-transform-md="true">og:locale</code>). For each locale, a separate set of pages is generated from JSON dictionaries (<code encoded-by-transform-md="true">en_US.json</code>, <code encoded-by-transform-md="true">ru_RU.json</code>): the default language is placed at the root, while others go into subdirectories (<code encoded-by-transform-md="true">/ru/</code>, <code encoded-by-transform-md="true">/en/</code>, etc.). Translations are stored and edited in JSON files (not required if only one language is used).
+- 🧪 **Manual Layout Testing:** a single command opens the site in Chromium (Chrome), Gecko (Firefox), and WebKit (Safari) engines via Playwright to visually verify the layout across three browsers without manual installation.
+- 🖥️ **Build Modes and Dev Server:** <code encoded-by-transform-md="true">dev</code> and <code encoded-by-transform-md="true">prod</code> are distinct build pipelines. In <code encoded-by-transform-md="true">dev</code>, heavy optimizations are disabled, file watching and BrowserSync (auto-reload on changes) are active; in <code encoded-by-transform-md="true">prod</code>, minification, hashing, and other production optimizations are enabled.
+- 🗺️ **Deployment Path Presets (<code encoded-by-transform-md="true">src/site.config.json</code>):** <code encoded-by-transform-md="true">URL</code> prefix values differ for <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">prod</code>, and <code encoded-by-transform-md="true">gh&#8209;pages</code> builds and are injected into HTML at build time — ensuring CSS, JS, and assets resolve correctly when running on a local server, a custom domain, or a GitHub Pages subpath.
+- 🎛️ **CLI Build Control (<code encoded-by-transform-md="true">yargs</code>):** build parameters and modes are configured via command-line flags; incompatible flag combinations are blocked with a console error. Basic npm commands using these flags are listed in <code encoded-by-transform-md="true">package.json</code>.
+- 🛡️ **Code Quality Control:** ESLint (JS/TS) and Stylelint (SCSS/CSS) catch errors; Stylelint checks CSS properties against <code encoded-by-transform-md="true">.browserslistrc</code> using the <code encoded-by-transform-md="true">stylelint&#8209;no&#8209;unsupported&#8209;browser&#8209;features</code> plugin (warning the developer when an unsupported property is found); Prettier and EditorConfig maintain formatting; Husky and <code encoded-by-transform-md="true">lint&#8209;staged</code> run these linters and formatters before commits (the commit is blocked if linters report errors or warnings); Commitlint validates commit messages against Conventional Commits. This helps catch a portion of errors before production.
+- 📦 **Optional Tasks:** packaging the site into a ZIP archive (<code encoded-by-transform-md="true">gulp zip</code>) and uploading via FTP (<code encoded-by-transform-md="true">gulp ftp</code>) — standalone gulp tasks not included in <code encoded-by-transform-md="true">dev</code> and <code encoded-by-transform-md="true">prod</code> pipelines.
 
 #### ⚡ Google Lighthouse Benchmark <a id="google-lighthouse-benchmark"></a>
 
-В качестве подтверждения высокой оптимизации сайта ниже представлены результаты тестирования производительности в бенчмарке **Google Lighthouse** для десктопной и мобильной версий:
+Below are the **Google Lighthouse** benchmark results for the desktop and mobile versions:
 
 <div align="center">
 
-|                       🖥️ Desktop Version                       |                      📱 Mobile Version                       |
-| :------------------------------------------------------------: | :----------------------------------------------------------: |
-| ![Lighthouse Desktop](docs/benchmark/lighthouse__desktop.avif) | ![Lighthouse Mobile](docs/benchmark/lighthouse__mobile.avif) |
+|                                  🖥️ Desktop Version                                   |                                 📱 Mobile Version                                 |
+| :-----------------------------------------------------------------------------------: | :-------------------------------------------------------------------------------: |
+| ![Lighthouse Desktop: 100/100/100/100](docs/assets/benchmark/lighthouse__desktop.png) | ![Lighthouse Mobile: 99/96/100/100](docs/assets/benchmark/lighthouse__mobile.png) |
 
 </div>
 
-### 🛠️ Используемые технологии <a id="built-with"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-_Для удобства вся информация разбита по категориям._
+<!-- ! --- BUILT WITH --->
+<!-- ! -------------- --->
+
+### 🧰 Built With <span id="built-with"></span>
+
+_For convenience, all information is divided into categories._
+
+<!-- <details>
+<summary>🧩 Architecture & Patterns</summary>
+
+- [![MVVM][MVVM-logo]][MVVM-url] <sup>— architectural pattern for separating UI and logic (Model-View-ViewModel)</sup>
+- [![MVVM Command Pattern][MVVMCommandPattern-logo]][MVVMCommandPattern-url] <sup>— behavioral pattern for encapsulating application actions into commands</sup>
+
+</details> -->
 
 <details>
-<summary>🌐 Языки, препроцессоры и шаблонизация</summary>
+<summary>🎨 Frontend</summary>
 
-- [![HTML5][HTML-logo]][HTML-url] <sup>— семантическая разметка и структура страниц</sup>
-- [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— компонентный шаблонизатор для модульной сборки HTML-страниц</sup>
-- [![Sass][Sass-logo]][Sass-url] <sup>— препроцессор для масштабируемой архитектуры CSS-стилей (BEM)</sup>
-- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— строго типизированный язык для разработки клиентской логики</sup>
-- [![JavaScript][JavaScript-logo]][JavaScript-url] <sup>— написание конфигурационных скриптов и сценариев автоматизации</sup>
+- [![Nunjucks][Nunjucks-logo]][Nunjucks-url] <sup>— component-based templating engine for modular HTML page assembly</sup>
+- [![Sass][Sass-logo]][Sass-url] <sup>— CSS preprocessor for styles</sup>
+- [![TypeScript][TypeScript-logo]][TypeScript-url] <sup>— strictly typed language for client-side logic development</sup>
+
+</details>
+
+<!-- <details>
+<summary>⚙️ Backend (business logic)</summary>
+
+- [![C#][C#-logo]][C#-url] <sup>— primary application development language</sup>
+- [![.NET Framework 4.8][DNF48-logo]][DNF48-url] <sup>— application runtime platform</sup>
+- [![Entity Framework][EntityFramework-logo]][EntityFramework-url] <sup>— ORM for database access via C# objects</sup>
+- [![NLog][NLog-logo]][NLog-url] <sup>— logging library for application events</sup>
 
 </details>
 
 <details>
-<summary>⚙️ Окружение и автоматизация сборки (Gulp Ecosystem)</summary>
+<summary>💾 Database</summary>
 
-- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime-окружение</sup>
-  - [![Npm][Npm-logo]][Npm-url] <sup>— менеджер пакетов и управление зависимостями</sup>
-- [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— таск-раннер для автоматизации и оркестрации процессов</sup>
-  - **Интегрированные Gulp-таски (Node.js API):**
-    - [![Esbuild][Esbuild-logo]][Esbuild-url] <sup>— сверхбыстрый бандлинг и компиляция TS/JS кода внутри сборки</sup>
-    - [![PostCSS][PostCSS-logo]][PostCSS-url] <sup>— многоступенчатая постобработка, автопрефиксирование и оптимизация стилей</sup>
-    - [![Sharp][sharp-logo]][sharp-url] <sup>— автоматическая обработка растровых изображений и генерация AVIF/WebP в процессе сборки</sup>
-    - [![SVGO][SVGO-logo]][SVGO-url] <sup>— автоматическая очистка и минификация SVG-иконок</sup>
-  - **Внешние CLI-инструменты (автоматический вызов через Gulp Spawn):**
-    - [![FFmpeg][ffmpeg-logo]][ffmpeg-url] <sup>— конвертация аудио- и видеоассетов в формат <code encoded-by-transform-md="true">.webm</code> с поддержкой GPU-ускорения NVENC</sup>
-    - [![Foundry Tools CLI][FoundryToolsCLI-logo]][FoundryToolsCLI-url] <sup>— Python-утилита для конвертации клиентских шрифтов OTF/TTF в форматы WOFF и WOFF2</sup>
-- [![Browserslist][Browserslist-logo]][Browserslist-url] <sup>— управление конфигурацией целевых браузеров</sup>
+- [![SQLite][SQLite-logo]][SQLite-url] <sup>— lightweight embedded relational database</sup>
+
+</details> -->
+
+<details>
+<summary>📦 Build</summary>
+
+- [![Node.js][NodeJS-logo]][NodeJS-url] <sup>— runtime environment for JavaScript</sup>
+  - [![npm][npm-logo]][npm-url] <sup>— JavaScript package manager and dependency management</sup>
+- [![Gulp 5][Gulp-logo]][Gulp-url] <sup>— task runner and build pipeline orchestrator</sup>
+  - **Packages integrated into Gulp:**
+    - [![PostHTML][PostHTML-logo]][PostHTML-url] <sup>— HTML post-processing and optimization</sup>
+    - [![PostCSS][PostCSS-logo]][PostCSS-url] <sup>— CSS post-processing and optimization</sup>
+    - [![esbuild][esbuild-logo]][esbuild-url] <sup>— JS/TS bundling and minification</sup>
+    - [![SVGO][SVGO-logo]][SVGO-url] <sup>— vector image processing and SVG sprite generation</sup>
+    - [![eleventy-img][eleventy-img-logo]][eleventy-img-url] <sup>— 11ty package for generating <code encoded-by-transform-md="true">&lt;picture&gt;</code>/<code encoded-by-transform-md="true">&lt;source&gt;</code> tags with width descriptors and fallback formats (avif -> webp -> png)</sup>
+    - [![Sharp][sharp-logo]][sharp-url] <sup>— raster image processing and compression, AVIF and WebP generation (works under the hood of <code encoded-by-transform-md="true">@11ty/eleventy&#8209;img</code>)</sup>
+    - [![Beasties][Beasties-logo]][Beasties-url] <sup>— Critical CSS extraction and inlining</sup>
+  - **External CLI tools (automatically invoked via Gulp):**
+    - [![FFmpeg][ffmpeg-logo]][ffmpeg-url] <sup>— audio and video asset processing, WebM format generation during the build</sup>
+    - [![Foundry Tools CLI][FoundryToolsCLI-logo]][FoundryToolsCLI-url] <sup>— conversion of source OTF/TTF fonts to WOFF and WOFF2 formats</sup>
 
 </details>
 
 <details>
-<summary>🛡️ Контроль качества кода (Code Quality & Git Hooks)</summary>
+<summary>🧪 Testing</summary>
 
-- [![EditorConfig][EditorConfig-logo]][EditorConfig-url] <sup>— синхронизация базовых настроек форматирования для IDE</sup>
-- [![Stylelint][Stylelint-logo]][Stylelint-url] <sup>— линтинг стилей (SCSS/CSS) с жестким контролем совместимости свойств</sup>
-- [![ESLint][ESLint-logo]][ESLint-url] <sup>— глубокий статический анализ и линтинг TypeScript/JavaScript кода</sup>
-- [![Prettier][Prettier-logo]][Prettier-url] <sup>— автоматическое форматирование кода во всех типах файлов (включая Nunjucks)</sup>
-- [![Husky][Husky-logo]][Husky-url] <sup>— управление автоматическими Git-хуками на стороне клиента</sup>
-  - [![Lint-staged][LintStaged-logo]][LintStaged-url] <sup>— линтинг и форматирование файлов перед коммитом (<code encoded-by-transform-md="true">pre&#8209;commit</code>)</sup>
-  - [![Commitlint][CommitLint-logo]][CommitLint-url] <sup>— строгая валидация сообщений по спецификации Conventional Commits (с кастомными типами <code encoded-by-transform-md="true">wip</code> и <code encoded-by-transform-md="true">deploy</code>)</sup>
+- [![Playwright][Playwright-logo]][Playwright-url] <sup>— manual layout testing across browser engines: <code encoded-by-transform-md="true">Chromium</code> (Google Chrome), <code encoded-by-transform-md="true">Gecko</code> (Mozilla Firefox), and <code encoded-by-transform-md="true">WebKit</code> (Safari)</sup>
 
 </details>
 
 <details>
-<summary>🚀 Контроль версий и инфраструктура</summary>
+<summary>📝 Code Style & Formatting</summary>
 
-- [![Git][Git-logo]][Git-url] <sup>— распределенная система контроля версий</sup>
-- [![GitHub Pages][GithubPages-logo]][GithubPages-url] <sup>— статический хостинг для автоматического деплоя демонстрационной версии сайта</sup>
+- [![Husky][Husky-logo]][Husky-url] <sup>— client-side automatic Git hooks management (scripts triggered before commit)</sup>
+  - [![lint-staged][LintStaged-logo]][LintStaged-url] <sup>— running linters and formatters on files before committing (<code encoded-by-transform-md="true">pre&#8209;commit</code>)</sup>
+  - [![Commitlint][Commitlint-logo]][Commitlint-url] <sup>— validation of Git messages according to the Conventional Commits specification</sup>
+- [![Browserslist][Browserslist-logo]][Browserslist-url] <sup>— declaring the list of target browsers and their minimum versions</sup>
+- [![EditorConfig][EditorConfig-logo]][EditorConfig-url] <sup>— code style applied to the IDE by default</sup>
+- [![ESLint][ESLint-logo]][ESLint-url] <sup>— linter for TypeScript and JavaScript sources</sup>
+- [![Stylelint][Stylelint-logo]][Stylelint-url] <sup>— linter for CSS and SCSS sources</sup>
+- [![Prettier][Prettier-logo]][Prettier-url] <sup>— automatic code formatting</sup>
 
 </details>
 
 <details>
-<summary>🧰 Программное окружение и дизайн</summary>
+<summary>🌿 Version Control & Repository Hosting</summary>
 
-- [![Figma][Figma-logo]][Figma-url] <sup>— работа с дизайн-макетами, экспорт графики и параметров</sup>
-- [![Visual Studio Code][VisualStudioCode-logo]][VisualStudioCode-url] <sup>— основная рабочая среда разработки (IDE)</sup>
+- [![Git][Git-logo]][Git-url] <sup>— distributed version control system</sup>
+- [![GitHub][GitHub-logo]][GitHub-url] <sup>— platform for hosting source code and publishing releases</sup>
+- [![GitHub Pages][GithubPages-logo]][GithubPages-url] <sup>— static hosting for the live demo version of the website</sup>
 
 </details>
 
-### 📂 Структура проекта <a id="project-structure"></a>
+<details>
+<summary>🖥️ Development Tools</summary>
+
+- [![Figma][Figma-logo]][Figma-url] <sup>— UI/UX layout design tool</sup>
+- [![Visual Studio Code][VSCode-logo]][VSCode-url] <sup>— code editor</sup>
+
+</details>
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- ! --- PROJECT STRUCTURE --->
+<!-- ! --------------------- --->
+
+### 📂 Project Structure <span id="project-structure"></span>
+
+Main directories and project files:
 
 ```text
 Wishbone-plus-Partners/
 │
-├── .husky/                          # Локальные Git-хуки
-├── .vscode/                         # Файлы для VSCode
+├── .husky/                                                       # Git hooks
+├── .vscode/                                                      # VSCode settings
 │
-├── cli/                             # Скрипты автоматизации и CLI-утилиты
-│   ├── transform-md.ts              # Утилита экранирования инлайн-кода и дефисов в Markdown
-│   └── tsconfig.json
-│
-├── dist/                            # Папка сборки (генерируется автоматически)
-│
-├── docs/                            # Проектная документация
-│   ├── benchmark/
-│   │   ├── lighthouse__desktop.avif
-│   │   └── lighthouse__mobile.avif
+├── docs/                                                         # Documentation and README assets
+│   ├── assets/                                                   # Repo cover, GIF demos, Lighthouse screenshots
+│   │   ├── benchmark/
+│   │   │   ├── lighthouse__desktop.png
+│   │   │   └── lighthouse__mobile.png
+│   │   │
+│   │   ├── 00__repo_cover.png
+│   │   ├── 01__website_walkthrough.gif
+│   │   ├── 02__fluid_design_demo.gif
+│   │   └── 03__i18n_demo.gif
 │   │
-│   └── preview/
-│       ├── preview__fluid_design.gif
-│       └── preview__interface.gif
+│   └── utils/
+│       ├── transform-md.ts                                       # README preparation for publishing (encode/decode)
+│       └── tsconfig.json
 │
-├── gulp/                            # Скрипты сборщика Gulp
-│   ├── config/                      # Конфигурационные файлы среды, путей и FTP
-│   │   ├── env.js
-│   │   ├── ftp.js
-│   │   └── path.js
+├── gulp/                                                         # Build system (Gulp 5)
+│   ├── config/
+│   │   ├── build.js                                              # Path switcher: dist/ (regular site) or Django project
+│   │   ├── env.js                                                # Build system configuration + CLI options (yargs)
+│   │   ├── ftp.js                                                # FTP configuration
+│   │   └── path.js                                               # All paths definition: src, build, watch, django
 │   │
-│   ├── helpers/                     # Утилиты-хелперы (обработка ошибок, парсинг HTML-тегов)
-│   │   ├── asset-exists.js
-│   │   ├── error-handler.js
-│   │   ├── html-img2picture-transformer.js
-│   │   └── inline-assets.js
+│   ├── helpers/
+│   │   ├── asset-exists.js                                       # Media asset freshness check (mtime + revision hashes)
+│   │   ├── django-domain.js                                      # Domain injection in Django templates ({{ site_config.domain }})
+│   │   ├── error-handler.js                                      # Plumber error handling and notifications
+│   │   ├── inline-assets.js                                      # Inline CSS/JS/SVG sprite into HTML
+│   │   └── path-resolver.js                                      # Path and alias replacement (@scss, @ts, @images, @fonts, etc. in HTML/CSS + Django {% static %})
 │   │
-│   └── tasks/                       # Основные таски Gulp
-│       ├── assets/                  # Обработка шрифтов, графики, аудио и пр.
+│   ├── plugins/
+│   │   └── posthtml-eleventy-img.js                              # <img> → <picture> via eleventy-img
+│   │
+│   └── tasks/
+│       ├── assets/
 │       │   ├── fonts/
-│       │   │   └── fonts.js
+│       │   │   └── fonts.js                                      # TTF/OTF → WOFF/WOFF2 (via FoundryTools CLI)
 │       │   │
 │       │   ├── media/
-│       │   │   ├── audio.js
-│       │   │   └── videos.js
+│       │   │   ├── audio.js                                      # Audio → MP3/WebM (via FFmpeg)
+│       │   │   └── videos.js                                     # Video → MP4/WebM (via FFmpeg)
 │       │   │
 │       │   ├── pictures/
-│       │   │   ├── icons.js
-│       │   │   └── images.js
+│       │   │   └── icons.js                                      # SVG → SVG sprite (via SVGO)
 │       │   │
 │       │   └── misc.js
 │       │
-│       ├── core/                    # Core-скрипты сборщика (dev-сервер, watchers, очистка директорий)
+│       ├── core/
 │       │   ├── dev/
-│       │   │   ├── server.js
-│       │   │   └── watch.js
+│       │   │   ├── server.js                                     # BrowserSync
+│       │   │   └── watch.js                                      # File watching
 │       │   │
-│       │   ├── clean.js
-│       │   └── main-tasks.js
+│       │   ├── clean.js                                          # Clean dist/ and Django directories
+│       │   └── main-tasks.js                                     # dev and prod pipelines (series/parallel)
 │       │
-│       ├── html/                    # Компиляция HTML
-│       │   └── html.js
+│       ├── html/
+│       │   ├── nunjucks/
+│       │   │   └── clean-file-system-nunjucks-loader.js          # Nunjucks comment fixer (---> → -->)
+│       │   │
+│       │   ├── djangoize-html.js                                 # HTML adaptation for Django ({% load static %}, {% url %}, {% static %}, domain)
+│       │   └── html.js                                           # HTML assembly: Nunjucks + PostHTML, aliases, inline, minification (per locale)
 │       │
-│       ├── meta/                    # Обработка SEO-файлов
-│       │   └── meta.js
+│       ├── meta/
+│       │   └── meta.js                                           # favicon, robots.txt, sitemap.xml
 │       │
-│       ├── scripts/                 # Компиляция JS
-│       │   ├── libs.js
-│       │   └── scripts.js
+│       ├── scripts/
+│       │   ├── libs.js                                           # Copying src/libs → dist/libs
+│       │   └── scripts.js                                        # esbuild: entry-point bundles (preload/postload) + chunks
 │       │
-│       ├── styles/                  # Компиляция CSS и Critical CSS
-│       │   ├── critical-css.js
-│       │   └── styles.js
+│       ├── styles/
+│       │   ├── critical-css.js                                   # Beasties Critical CSS
+│       │   ├── obfuscate-selectors.js                            # CSS class obfuscation (--obfuscation)
+│       │   └── styles.js                                         # Sass/Tailwind compilation and separate optimizeStyles pass (PostCSS)
 │       │
-│       └── utils/                   # Вспомогательные таски (деплой по FTP, архивация, ревизии)
-│           ├── ftp.js
-│           ├── revision.js
-│           └── zip.js
+│       └── utils/
+│           ├── ftp.js                                            # FTP deployment of dist/
+│           ├── revision.js                                       # gulp-rev: hashing + rev-manifest + link rewriting
+│           └── zip.js                                            # ZIP archive dist/ → archive/
 │
-├── src/
-│   ├── assets/                      # Статические ассеты (шрифты, графика, аудио и др.)
-│   │   ├── audio/
-│   │   ├── fonts/
-│   │   ├── icons/
-│   │   ├── images/
-│   │   ├── misc/
-│   │   └── videos/
+├── src/                                                          # Site source files
+│   ├── assets/
+│   │   ├── audio/                                                # MP3/WebM
+│   │   ├── fonts/                                                # TTF/OTF/WOFF/WOFF2
+│   │   ├── icons/                                                # SVG icons (SVGO → sprite.svg)
+│   │   ├── images/                                               # Raster images (JPG, PNG, WEBP, AVIF, GIF)
+│   │   ├── misc/                                                 # Miscellaneous files (copied as-is)
+│   │   └── videos/                                               # MP4/WebM
 │   │
-│   ├── i18n/                        # Файлы локализации
-│   │   ├── en.json
-│   │   ├── languages.json
-│   │   └── ru.json
+│   ├── html/
+│   │   ├── base/                                                 # Base template
+│   │   ├── common/                                               # Header, footer
+│   │   ├── components/                                           # Reusable components
+│   │   ├── macros/                                               # Nunjucks macros (i18n, hreflang, ...)
+│   │   ├── service/                                              # head, preload, postload
+│   │   └── index.njk                                             # Main page content
 │   │
-│   ├── libs/                        # Сторонние локальные JS/TS-библиотеки
-│   ├── meta/                        # Исходники SEO-файлов (favicons, robots.txt, sitemap и др.)
+│   ├── i18n/
+│   │   ├── en_US.json                                            # English content dictionary
+│   │   ├── languages.json                                        # Available locales list (and their URL prefixes)
+│   │   └── ru_RU.json                                            # Russian content dictionary
 │   │
-│   ├── scss/                        # Исходники стилей (организованы по методологии 7-1 Pattern)
-│   │   ├── abstracts/
-│   │   │
-│   │   ├── base/
-│   │   │   ├── globals/
-│   │   │   │
-│   │   │   ├── _fonts.scss
-│   │   │   ├── _index.scss
-│   │   │   ├── _reset.scss
-│   │   │   ├── _root.scss
-│   │   │   └── _typography.scss
-│   │   │
-│   │   ├── components/
-│   │   ├── layout/
-│   │   ├── pages/
-│   │   ├── themes/
-│   │   ├── utils/
-│   │   ├── vendors/
-│   │   │
-│   │   └── main.scss
+│   ├── libs/                                                     # Third-party JS libraries
 │   │
-│   ├── templates/                   # Nunjucks-шаблоны
-│   │   ├── utils/
-│   │   │   ├── macro__hreflang_tags.njk
-│   │   │   └── macro__inline_script.njk
-│   │   │
-│   │   ├── footer.njk
-│   │   ├── head.njk
-│   │   └── header.njk
+│   ├── meta/
+│   │   ├── favicon/                                              # favicon.ico, apple-touch-icon, webmanifest
+│   │   ├── humans.txt
+│   │   ├── robots.txt
+│   │   └── sitemap.xml
 │   │
-│   ├── ts/                          # Исходники скриптов
+│   ├── scss/                                                     # Styles (7-1 pattern)
+│   │   ├── abstracts/                                            # Sass abstractions: variables, mixins, functions
+│   │   ├── base/                                                 # Reset, typography, fonts
+│   │   ├── components/                                           # Component styles
+│   │   ├── layout/                                               # Header, footer, grid
+│   │   ├── pages/                                                # Page styles
+│   │   ├── themes/                                               # Themes
+│   │   ├── utils/                                                # Utility classes
+│   │   ├── vendors/                                              # Vendor styles
+│   │   └── main.scss                                             # Entry point
+│   │
+│   ├── ts/
 │   │   ├── modules/
-│   │   └── main.ts
+│   │   │   ├── postload/                                         # Modules for postload bundle
+│   │   │   ├── preload/                                          # Modules for preload bundle
+│   │   │   └── types/                                            # Types (.d.ts)
+│   │   │
+│   │   ├── postload.ts                                           # Entry point (postload.ts → postload.min.js)
+│   │   └── preload.ts                                            # Entry point (preload.ts → preload.min.js)
 │   │
-│   ├── index.njk
-│   └── site.config.json             # Конфигуратор URL-адресов сайта (для HTML-пайплайна Gulp)
+│   └── site.config.json                                          # dev/prod/gh-pages path presets
 │
-├── tests/                           # Здесь могут быть тесты
+├── tests/
+│   └── playwright/
+│       ├── example.spec.ts
+│       └── start_manual_website_test_in_playwright_browsers.ts   # Manual launch of Chromium/Gecko/WebKit
 │
-├── .browserslistrc                  # Целевые браузеры
-├── .editorconfig                    # Настройки отступов редактора
+├── .browserslistrc                                               # Target browsers (Autoprefixer + stylelint-no-unsupported-browser-features)
+├── .editorconfig                                                 # Consistent coding style across editors
 ├── .editorconfig-checker.json
-├── .gitattributes                   # Нормализация окончаний строк
+├── .gitattributes
 ├── .gitignore
-├── .lintstagedrc.yml                # Сценарии проверки перед коммитом
+├── .lintstagedrc.yml                                             # lint-staged checks before commit
+├── .npmrc
 ├── .prettierignore
 ├── .stylelintignore
-├── commitlint.config.ts             # Конфигурация Commitlint
-├── eslint.config.ts                 # Конфигурация ESLint
-├── gulpfile.js                      # Инициализация и оркестрация тасков Gulp 5
+├── commitlint.config.ts                                          # commitlint config (Conventional Commits)
+├── eslint.config.ts                                              # ESLint config
+├── gulpfile.js                                                   # Gulp entry point (dev/prod/zip/ftp)
 ├── LICENSE
 ├── package-lock.json
-├── package.json
-├── postcss.config.js                # Конфигурация PostCSS
-├── prettier.config.mts              # Конфигурация Prettier
-├── README.ENG.md
+├── package.json                                                  # Dependencies and npm scripts
+├── playwright.config.ts                                          # Playwright config
+├── postcss.config.js                                             # PostCSS plugins
+├── posthtml.config.js                                            # PostHTML plugins
+├── prettier.config.mts                                           # Prettier config
 ├── README.md
-├── stylelint.config.ts              # Конфигурация Stylelint
-├── svgo.config.mjs                  # Конфигурация SVGO
-└── tsconfig.json
+├── README.ru.md
+├── stylelint.config.ts                                           # Stylelint config
+├── svgo.config.mjs                                               # SVGO settings
+└── tsconfig.json                                                 # TypeScript settings
 ```
 
-### 🌐 Поддерживаемые браузеры <a id="supported-browsers"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Проект проверен на корректность отображения и стабильность работы скриптов в актуальных версиях следующих браузеров:
+<!-- ! --- SUPPORTED BROWSERS --->
+<!-- ! ---------------------- --->
+
+### 🌐 Supported Browsers <a id="supported-browsers"></a>
+
+The website has been tested for correct rendering in the following browsers:
 
 - [![Google Chrome][GoogleChrome-logo]][GoogleChrome-url]
 - [![Microsoft Edge][MicrosoftEdge-logo]][MicrosoftEdge-url]
@@ -453,318 +469,410 @@ Wishbone-plus-Partners/
 - [![Opera][Opera-logo]][Opera-url]
 
 > [!IMPORTANT]
-> Информация актуальна для версии **[2.0.0](https://github.com/aLeeTheY/Wishbone-plus-Partners/releases/tag/2.0.0)**. На момент проверки проект корректно отображался в последних стабильных версиях всех [указанных браузеров](#supported-browsers).
+> Verified in the latest stable versions of the browsers listed above at the time of release **[3.0.0](https://github.com/aLeeTheY/Wishbone-plus-Partners/releases/tag/3.0.0)**.
 >
-> **Дата последней проверки: 3 июня 2026**
+> **Last verified: December 19, 2026**
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<!-- GETTING STARTED -->
+<!-- ! --- QUICK START --->
+<!-- ! --------------- --->
 
-## 🚀 Начало работы <a id="quick-start"></a>
+## 🚀 Quick Start <span id="quick-start"></span>
 
-_Следуйте приведённым ниже инструкциям для сборки и запуска проекта на локальном сервере._
+_Follow the instructions below to build and run the project on a local server._
 
-### 📋 Предварительные требования <a id="prerequisites"></a>
+### 📋 Prerequisites <a id="prerequisites"></a>
 
-1. Установите [Node.js][NodeJS-url], [FFmpeg][FFmpeg-url], [Python][Python-url] и [FoundryTools-CLI][FoundryToolsCLI-url].
+1. Install [Node.js][NodeJS-url], [FFmpeg][FFmpeg-url], [Python][Python-url], and [FoundryTools-CLI][FoundryToolsCLI-url].
 
-2. Скачайте данный репозиторий в виде ZIP-архива или клонируйте его с помощью [Git][Git-url]:
+2. Download this repository as a ZIP archive or clone it using [Git][Git-url] and navigate to the project directory:
 
-```sh
+```powershell
 git clone https://github.com/aLeeTheY/Wishbone-plus-Partners
+cd Wishbone-plus-Partners/
 ```
 
-### 📥 Установка зависимостей <a id="installation"></a>
+### 📥 Installation <a id="installation"></a>
 
-3. Перейдите в каталог проекта и установите все необходимые зависимости:
+While in the project directory, install all the necessary dependencies:
 
 ```sh
 npm install
 ```
 
-### 🌐 Конфигурация путей развёртывания (опционально) <a id="deployment-path-config"></a>
+### 🌐 Deployment Path Configuration (Optional) <a id="deployment-path-config"></a>
 
-Перед запуском сборки вы можете изменить базовые домены и пути для различных сред в конфигурационном файле <code encoded-by-transform-md="true">src/site.config.json</code>:
+Before running the build, you can modify the base domains and paths for different environments in <code encoded-by-transform-md="true">src/site.config.json</code>:
 
 ```json
 {
   "domain": "http://localhost:3000",
   "siteFolder": "/",
   "domainProduction": "https://your.domain.com/",
-  "siteFolderProduction": "/www/",
+  "siteFolderProduction": "/",
   "domainGitHubPages": "https://aleethey.github.io/",
   "siteFolderGitHubPages": "/Wishbone-plus-Partners/"
 }
 ```
 
-Вы можете настроить эти параметры под свои нужды. Сборщик автоматически подставит нужные значения: базовые поля (<code encoded-by-transform-md="true">domain</code> и <code encoded-by-transform-md="true">siteFolder</code>) используются для сценариев <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">prod &#8209;&#8209;staging</code> и <code encoded-by-transform-md="true">prod &#8209;&#8209;prod&#8209;server</code>, в то время как ключи с суффиксами соответствуют сценариям <code encoded-by-transform-md="true">prod</code> и <code encoded-by-transform-md="true">prod &#8209;&#8209;gh&#8209;pages</code> соответственно.
+Base fields (<code encoded-by-transform-md="true">domain</code> and <code encoded-by-transform-md="true">siteFolder</code>) are used for <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">prod &#8209;&#8209;staging</code>, and <code encoded-by-transform-md="true">prod &#8209;&#8209;prod&#8209;server</code> scenarios. Fields with suffixes are used for <code encoded-by-transform-md="true">prod</code> and <code encoded-by-transform-md="true">prod &#8209;&#8209;gh&#8209;pages</code>.
 
 > [!TIP]
-> **Альтернатива через CLI**
+> **CLI Alternative**
 >
-> Если вам нужно переопределить конфигурацию «на лету» без изменения файла, можно использовать следующие флаги командной строки:
+> If you need to override deployment paths without modifying <code encoded-by-transform-md="true">src/site.config.json</code>, use the following command-line flags:
 >
-> - <code encoded-by-transform-md="true">&#8209;&#8209;domain</code> (<code encoded-by-transform-md="true">&#8209;d</code>) — для переопределения целевого URL
-> - <code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;folder</code> (<code encoded-by-transform-md="true">&#8209;F</code>) — для переопределения пути к подкаталогу
+> - <code encoded-by-transform-md="true">&#8209;&#8209;domain</code> (<code encoded-by-transform-md="true">&#8209;d</code>) — target URL
+> - <code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;folder</code> (<code encoded-by-transform-md="true">&#8209;F</code>) — subdirectory path
 
 > [!NOTE]
-> **Умная нормализация (защита от ошибок)**
+> **Slash Normalization**
 >
-> В сборщик встроена автоматическая обработка слэшей. Вы можете указывать их в любом формате (в конце, в начале или вовсе опускать):
+> Slashes can be specified in any format: trailing, leading, or omitted entirely:
 >
-> - <code encoded-by-transform-md="true">https\://site.com</code> or <code encoded-by-transform-md="true">https\://site.com/</code>
+> - <code encoded-by-transform-md="true">https://site.com</code> or <code encoded-by-transform-md="true">https://site.com/</code>
 > - <code encoded-by-transform-md="true">/www/</code> or <code encoded-by-transform-md="true">www</code>
 >
-> Текущая Gulp-сборка автоматически нормализует строки, предотвращая поломку путей к ресурсам.
+> The build normalizes strings automatically to prevent broken asset paths.
 
-### ⚙️ Сборка и запуск <a id="build-launch"></a>
+> [!NOTE]
+> **Django Build Path** is defined not in <code encoded-by-transform-md="true">site.config.json</code>, but in <code encoded-by-transform-md="true">gulp/config/path.js</code> (<code encoded-by-transform-md="true">djangoApp = '../backend/apps/MainApp'</code>). With <code encoded-by-transform-md="true">&#8209;&#8209;django&#8209;build</code>, output is placed into <code encoded-by-transform-md="true">templates/MainApp</code>, <code encoded-by-transform-md="true">templates/meta</code>, and <code encoded-by-transform-md="true">static/MainApp</code>, and <code encoded-by-transform-md="true">&#8209;&#8209;force&#8209;clean</code> targets these exact directories (preserving <code encoded-by-transform-md="true">.gitkeep</code>).
 
-4. Для сборки и запуска проекта, выполните одну из следующих команд (_с учётом предпочтительного режима сборки_):
+### ⚙️ Build & Launch <a id="build-launch"></a>
 
-<div align="center">
+You can build the project by running one of the following commands:
 
-| Режим сборки  |                       Прямой вызов (CLI)                       | Альтернатива (NPM) |
-| :-----------: | :------------------------------------------------------------: | :----------------: |
-| <code encoded-by-transform-md="true">development</code> |        <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=development gulp dev &#8209;&#8209;i18n</code>        |   <code encoded-by-transform-md="true">npm run dev</code>    |
-|   <code encoded-by-transform-md="true">staging</code>   |   <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;staging &#8209;&#8209;i18n</code>   | <code encoded-by-transform-md="true">npm run staging</code>  |
-| <code encoded-by-transform-md="true">production</code>  | <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;prod&#8209;server</code> |   <code encoded-by-transform-md="true">npm run prod</code>   |
+```sh
+# build in development environment with a local server launch
+npm run dev
 
-</div>
+# build in production environment with a local server launch
+npm run prod
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+# build in production environment for your domain (without a local server launch)
+npm run build
 
-## 💡 Использование <a id="usage"></a>
+# build in production environment for GitHub Pages (without a local server launch)
+npm run gh-pages
+```
 
-_Вы можете управлять конфигурацией сборки Gulp с помощью **аргументов командной строки** (argv)._
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Для получения полного списка опций введите:
+<!-- ! --- USAGE --->
+<!-- ! --------- --->
+
+## 💡 Usage <span id="usage"></span>
+
+After completing the "[**Quick Start**](#quick-start)" step, the website will be available at <code encoded-by-transform-md="true">http://localhost:3000/</code>, and the built files will be located in the <code encoded-by-transform-md="true">dist/</code> directory (or Django directories with <code encoded-by-transform-md="true">&#8209;&#8209;django&#8209;build</code>, see the note in Quick Start).
+
+The build is controlled via command-line arguments. A full list of options is available via:
 
 ```sh
 gulp --info
 ```
 
-### 🔧 Конфигурация <a id="configuration"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-Полный список опций дополнительно продублирован ниже:
+### 🔄 Build Pipeline <a id="build-pipeline"></a>
+
+The diagrams read top-to-bottom. The <code encoded-by-transform-md="true">mainTasks</code> subgraph is a composite step: first, the <code encoded-by-transform-md="true">meta</code>, <code encoded-by-transform-md="true">styles</code>, <code encoded-by-transform-md="true">scripts</code>, <code encoded-by-transform-md="true">libs</code>, <code encoded-by-transform-md="true">misc</code>, and <code encoded-by-transform-md="true">assets</code> group runs in parallel, followed by <code encoded-by-transform-md="true">html</code>. In Gulp terms, this corresponds to <code encoded-by-transform-md="true">series</code> and <code encoded-by-transform-md="true">parallel</code>. Dashed nodes denote conditional steps.
+
+---
+
+**<code encoded-by-transform-md="true">dev</code> (<code encoded-by-transform-md="true">npm run dev</code>):**
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 1000}}}%%
+flowchart TD
+    subgraph MT["mainTasks"]
+        direction TB
+        subgraph PAR["parallel"]
+            direction LR
+            M["meta"] ~~~ S["styles"] ~~~ SC["scripts"] ~~~ L["libs"] ~~~ MI["misc"] ~~~ A["assets (audio, fonts, icons, videos)"]
+        end
+        PAR --> H["html"]
+    end
+
+    MT --> OS["optimizeStyles"]
+
+    subgraph WSRV["parallel"]
+        direction LR
+        W["watch"] ~~~ SRV["server (BrowserSync)"]
+    end
+
+    OS --> WSRV
+```
+
+> [!NOTE]
+> <code encoded-by-transform-md="true">dist/</code> cleanup is not performed in the <code encoded-by-transform-md="true">dev</code> pipeline.
+
+---
+
+**<code encoded-by-transform-md="true">prod</code> (<code encoded-by-transform-md="true">npm run prod</code> / <code encoded-by-transform-md="true">build</code> / <code encoded-by-transform-md="true">staging</code> / <code encoded-by-transform-md="true">gh&#8209;pages</code> / <code encoded-by-transform-md="true">django</code>):**
+
+```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 1000}}}%%
+flowchart TD
+    CL["clean (isForceClean = true: wipes dist/ or Django directories)"] --> MT
+
+    subgraph MT["mainTasks"]
+        direction TB
+        subgraph PAR["parallel"]
+            direction LR
+            M["meta"] ~~~ S["styles"] ~~~ SC["scripts"] ~~~ L["libs"] ~~~ MI["misc"] ~~~ A["assets (audio, fonts, icons, videos)"]
+        end
+        PAR --> H["html"]
+    end
+
+    MT --> OS["optimizeStyles"]
+    OS --> CC["criticalCss (Beasties Critical CSS)"]
+    CC --> REV["revise (gulp-rev; skipped on --django-build)"]
+    REV --> OBF["obfuscateSelectors (only with --obfuscation)"]
+    OBF --> DJ["djangoizeHtml (only with --django-build; paths replaced with {% static %})"]
+    DJ --> SRV["server (BrowserSync; only with --staging or --prod-server)"]
+
+    classDef optional stroke-dasharray: 5 5
+    class REV,OBF,DJ,SRV optional
+```
+
+---
+
+You can modify the task order and pipeline composition in <code encoded-by-transform-md="true">gulp/tasks/core/main&#8209;tasks.js</code>.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### 🏷️ HTML Build Markers and Attributes <a id="html-markers"></a>
+
+Nunjucks templates contain service HTML comment markers. Some of them are used as injection points for regex replacement, while others serve as warnings for the developer: code inside such markers must not be removed.
+
+**Regex injection markers (<code encoded-by-transform-md="true">inline&#8209;assets.js</code>):**
+
+- <code encoded-by-transform-md="true">&lt;!&#8209;&#8209; ! DO NOT REMOVE THIS COMMENT !!! | INLINE CSS START | DISABLED BY DEFAULT &#8209;&#8209;&#8209;&gt;</code> / <code encoded-by-transform-md="true">&lt;!&#8209;&#8209; ! DO NOT REMOVE THIS COMMENT !!! | INLINE CSS END &#8209;&#8209;&#8209;&gt;</code> — the region in <code encoded-by-transform-md="true">head.njk</code> around <code encoded-by-transform-md="true">&lt;link rel="stylesheet"&gt;</code>. When <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code> is used, it is replaced with <code encoded-by-transform-md="true">&lt;style&gt;</code>.
+- <code encoded-by-transform-md="true">&lt;!&#8209;&#8209; ! DO NOT REMOVE THIS COMMENT !!! | INLINE JS START | DISABLED BY DEFAULT &#8209;&#8209;&#8209;&gt;</code> / <code encoded-by-transform-md="true">&lt;!&#8209;&#8209; ! DO NOT REMOVE THIS COMMENT !!! | INLINE JS END &#8209;&#8209;&#8209;&gt;</code> — regions in the service script templates (<code encoded-by-transform-md="true">service/scripts__preload.njk</code>, <code encoded-by-transform-md="true">service/scripts__postload.njk</code>). When <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;js</code> is used, they are replaced with <code encoded-by-transform-md="true">&lt;script&gt;</code>.
+
+**Protected Nunjucks code marker:**
+
+- <code encoded-by-transform-md="true">&lt;!&#8209;&#8209; ! DO NOT REMOVE | REQUIRED FOR NUNJUCKS !!! &#8209;&#8209;&#8209;&gt;</code> — a visual warning for the developer: inside this block there is Nunjucks code without which rendering will break. The build does not parse this comment; during minification in <code encoded-by-transform-md="true">prod</code>/<code encoded-by-transform-md="true">staging</code>, it is removed along with all other comments.
+
+**Custom attributes relied upon by the build:**
+
+- <code encoded-by-transform-md="true">data&#8209;my&#8209;widths</code> — overrides the list of widths for <code encoded-by-transform-md="true">posthtml&#8209;eleventy&#8209;img.js</code> (a comma-separated string, e.g. <code encoded-by-transform-md="true">84,168,252,336</code>; <code encoded-by-transform-md="true">auto</code> is allowed). Without the attribute, <code encoded-by-transform-md="true">defaultWidths</code> are used: <code encoded-by-transform-md="true">['auto', 375, 640, 1024, 1366, 1920, 2560]</code>.
+- <code encoded-by-transform-md="true">data&#8209;my&#8209;preload="true"</code> — enables generation of <code encoded-by-transform-md="true">&lt;link rel="preload"&gt;</code> for the image in <code encoded-by-transform-md="true">&lt;head&gt;</code> (inserted after <code encoded-by-transform-md="true">meta viewport</code>). The value must be exactly the string <code encoded-by-transform-md="true">"true"</code>.
+- <code encoded-by-transform-md="true">data&#8209;my&#8209;picture&#8209;class</code> — sets the <code encoded-by-transform-md="true">class</code> for the generated <code encoded-by-transform-md="true">&lt;picture&gt;</code> tag; the <code encoded-by-transform-md="true">class</code> attribute on the <code encoded-by-transform-md="true">&lt;img&gt;</code> itself is preserved.
+
+All <code encoded-by-transform-md="true">data&#8209;my&#8209;*</code> attributes are service attributes: the plugin reads them and removes them from the final HTML during the build.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### 🎛️ CLI Options <a id="cli-options"></a>
+
+Full list of options:
 
 <div align="center">
 
-|                         Опция                          |    Тип    |  Значение по-умолчанию   |                                                                         Описание                                                                          |
-| :----------------------------------------------------: | :-------: | :----------------------: | :-------------------------------------------------------------------------------------------------------------------------------------------------------: |
-|      <code encoded-by-transform-md="true">&#8209;W</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;workspace&#8209;version</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;wv</code>       | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                              Показать текущую версию проекта                                                              |
-|                   <code encoded-by-transform-md="true">&#8209;i</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;info</code>                   | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                            Показать справку и доступные опции                                                             |
-|                 <code encoded-by-transform-md="true">&#8209;V</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;verbose</code>                  | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                               Расширенный вывод логов при выполнении некоторых Gulp-тасков                                                |
-|                 <code encoded-by-transform-md="true">&#8209;s</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;staging</code>                  | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                       Включить конфигурацию <code encoded-by-transform-md="true">staging</code>-окружения на базе правил <code encoded-by-transform-md="true">production</code>-сборки                                        |
-|               <code encoded-by-transform-md="true">&#8209;c</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;force&#8209;clean</code>                | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                               Полная очистка папки <code encoded-by-transform-md="true">dist/</code>                                                                |
-|                  <code encoded-by-transform-md="true">&#8209;l</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;local</code>                   | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                       Сборка с относительными путями для <code encoded-by-transform-md="true">file:///</code>                                                       |
-|    <code encoded-by-transform-md="true">&#8209;I</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;internationalization</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;i18n</code>    | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                               Включить мультиязычную сборку                                                               |
-|             <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;sprite</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;is</code>              | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                             Встроить SVG-спрайт в HTML (включен автоматически при <code encoded-by-transform-md="true">&#8209;&#8209;local</code>)                                              |
-|               <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ic</code>               | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                                 Встроить CSS-стили в HTML                                                                 |
-|               <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;js</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ij</code>                | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                                Встроить JS-скрипты в HTML                                                                 |
-|         <code encoded-by-transform-md="true">&#8209;M</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;mobile&#8209;first</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;mf</code>         | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          | Переключить сборочный пайплайн на mobile‑first: сортировка медиа‑запросов PostCSS по возрастанию, атрибуты <code encoded-by-transform-md="true">&lt;picture&gt;</code> как <code encoded-by-transform-md="true">min&#8209;width</code> вместо <code encoded-by-transform-md="true">max&#8209;width</code> |
-|  <code encoded-by-transform-md="true">&#8209;d</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;domain</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;url</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;url</code>   | <code encoded-by-transform-md="true">string</code>  | <code encoded-by-transform-md="true">http\://localhost:3000</code> |                                                    Базовый URL сайта, например <code encoded-by-transform-md="true">https\://example.com</code>                                                     |
-| <code encoded-by-transform-md="true">&#8209;F</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;folder</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;folder</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;sf</code>  | <code encoded-by-transform-md="true">string</code>  |           <code encoded-by-transform-md="true">/</code>            |                                       Имя папки на хостинге или репозитория GitHub (например, <code encoded-by-transform-md="true">my&#8209;repo</code>, <code encoded-by-transform-md="true">www</code>, …)                                        |
-| <code encoded-by-transform-md="true">&#8209;P</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;prod&#8209;server</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;server</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ps</code>  | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                                      Запустить локальный сервер для продакшен-сборки                                                      |
-| <code encoded-by-transform-md="true">&#8209;H</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;secure</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;use&#8209;https</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;https</code> | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                                 Принудительно использовать HTTPS при генерации путей и для локального сервера разработки                                  |
-|    <code encoded-by-transform-md="true">&#8209;g</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;gh&#8209;pages</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;demo</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;gh</code>    | <code encoded-by-transform-md="true">boolean</code> |         <code encoded-by-transform-md="true">false</code>          |                             Включить сборку под GitHub Pages (использует URL-ы GitHub, см. файл <code encoded-by-transform-md="true">site.config.json</code> в <code encoded-by-transform-md="true">src/</code>)                              |
+|                              Option                              |   Type    |     Allowed Values     |         Default         |                                                                                     Description                                                                                      |
+| :--------------------------------------------------------------: | :-------: | :--------------------: | :---------------------: | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------: |
+|           <code encoded-by-transform-md="true">&#8209;W</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;workspace&#8209;version</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;wv</code>            | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                           Display current project version                                                                            |
+|                        <code encoded-by-transform-md="true">&#8209;i</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;info</code>                        | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                          Display help and available options                                                                          |
+|                      <code encoded-by-transform-md="true">&#8209;V</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;verbose</code>                       | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                    Extended log output during certain gulp tasks                                                                     |
+|                      <code encoded-by-transform-md="true">&#8209;s</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;staging</code>                       | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                      Enable <code encoded-by-transform-md="true">staging</code> environment configuration under <code encoded-by-transform-md="true">production</code> build rules                                                       |
+|                    <code encoded-by-transform-md="true">&#8209;c</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;force&#8209;clean</code>                     | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                               Full cleanup of <code encoded-by-transform-md="true">dist/</code> (or Django static & templates). Enabled automatically in <code encoded-by-transform-md="true">prod</code>                                                |
+|                       <code encoded-by-transform-md="true">&#8209;l</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;local</code>                        | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                       Build with relative paths for <code encoded-by-transform-md="true">file:///</code>                                                                       |
+|                     <code encoded-by-transform-md="true">&#8209;cm</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;css&#8209;mode</code>                      | <code encoded-by-transform-md="true">string</code>  | <code encoded-by-transform-md="true">scss</code><br /><code encoded-by-transform-md="true">tailwind</code> |         <code encoded-by-transform-md="true">scss</code>          |                                                             Style sources: <code encoded-by-transform-md="true">scss</code> (<code encoded-by-transform-md="true">src/scss</code>) or <code encoded-by-transform-md="true">tailwind</code> (<code encoded-by-transform-md="true">src/css</code>)                                                             |
+|                      <code encoded-by-transform-md="true">&#8209;jm</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;js&#8209;mode</code>                      | <code encoded-by-transform-md="true">string</code>  |     <code encoded-by-transform-md="true">ts</code><br /><code encoded-by-transform-md="true">js</code>     |          <code encoded-by-transform-md="true">ts</code>           |                                                                  Script sources: <code encoded-by-transform-md="true">ts</code> (<code encoded-by-transform-md="true">src/ts</code>) or <code encoded-by-transform-md="true">js</code> (<code encoded-by-transform-md="true">src/js</code>)                                                                  |
+|                  <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;sprite</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;is</code>                   | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                          Inline SVG sprite into HTML (enabled automatically with <code encoded-by-transform-md="true">&#8209;&#8209;local</code>)                                                          |
+|                    <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;css</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ic</code>                    | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                             Inline CSS styles into HTML                                                                              |
+|                    <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;js</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ij</code>                     | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                             Inline JS scripts into HTML                                                                              |
+|              <code encoded-by-transform-md="true">&#8209;M</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;mobile&#8209;first</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;mf</code>              | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                    Sort PostCSS media queries in <code encoded-by-transform-md="true">mobile&#8209;first</code> order (<code encoded-by-transform-md="true">postcss&#8209;sort&#8209;media&#8209;queries</code> plugin; disabled in current config, see <code encoded-by-transform-md="true">postcss.config.js</code>)                     |
+|      <code encoded-by-transform-md="true">&#8209;&#8209;django</code><br /><code encoded-by-transform-md="true">&#8209;dj</code><br /><code encoded-by-transform-md="true">&#8209;D</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;django&#8209;build</code>       | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         | Django build: output is written to <code encoded-by-transform-md="true">../backend/apps/MainApp</code> (<code encoded-by-transform-md="true">templates/MainApp</code>, <code encoded-by-transform-md="true">templates/meta</code>, <code encoded-by-transform-md="true">static/MainApp</code>), <code encoded-by-transform-md="true">{% static %}</code> is injected into HTML, revisions are disabled |
+|       <code encoded-by-transform-md="true">&#8209;d</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;domain</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;url</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;url</code>        | <code encoded-by-transform-md="true">string</code>  |           —            | <code encoded-by-transform-md="true">http://localhost:3000</code> |                                                                      Base site URL, e.g. <code encoded-by-transform-md="true">https://example.com</code>                                                                       |
+|      <code encoded-by-transform-md="true">&#8209;F</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;folder</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;folder</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;sf</code>       | <code encoded-by-transform-md="true">string</code>  |           —            |           <code encoded-by-transform-md="true">/</code>           |                                                     Folder name on hosting or GitHub repository name (e.g. <code encoded-by-transform-md="true">my&#8209;repo</code>, <code encoded-by-transform-md="true">www</code>, …)                                                      |
+|      <code encoded-by-transform-md="true">&#8209;P</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;prod&#8209;server</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;server</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;ps</code>       | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                                       Launch local server for production build                                                                       |
+|      <code encoded-by-transform-md="true">&#8209;H</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;secure</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;use&#8209;https</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;https</code>      | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                             Force HTTPS for generated paths and local development server                                                             |
+| <code encoded-by-transform-md="true">&#8209;g</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;gh&#8209;pages</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;demo</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;github</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;gh</code> | <code encoded-by-transform-md="true">boolean</code> |           —            |         <code encoded-by-transform-md="true">false</code>         |                                                    Enable GitHub Pages build (uses GitHub URLs, see <code encoded-by-transform-md="true">site.config.json</code> in <code encoded-by-transform-md="true">src/</code>)                                                    |
 
 </div>
 
-Экспериментальные опции:
+Experimental options:
 
 <div align="center">
 
-|            Опция             |    Тип    | Значение по-умолчанию |                                               Описание                                               |
-| :--------------------------: | :-------: | :-------------------: | :--------------------------------------------------------------------------------------------------: |
-| <code encoded-by-transform-md="true">&#8209;&#8209;obfuscation</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;obf</code> | <code encoded-by-transform-md="true">boolean</code> |        <code encoded-by-transform-md="true">false</code>        | Обфускация структурных селекторов CSS-классов в HTML, CSS и JS. Несовместимо с <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;\*</code> опциями |
+|                 Option                 |   Type    | Allowed Values | Default |                                   Description                                    |
+| :------------------------------------: | :-------: | :------------: | :-----: | :------------------------------------------------------------------------------: |
+| <code encoded-by-transform-md="true">&#8209;o</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;obfuscation</code><br /><code encoded-by-transform-md="true">&#8209;&#8209;obf</code> | <code encoded-by-transform-md="true">boolean</code> |       —        | <code encoded-by-transform-md="true">false</code> | CSS class obfuscation in HTML, CSS, and JS. Incompatible with <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;*</code> flags |
 
 </div>
 
-#### 📖 Примеры переопределения параметров через NPM-скрипты <a id="examples"></a>
+> [!IMPORTANT]
+> The build aborts with an error on the following incompatible flag combinations:
+>
+> - <code encoded-by-transform-md="true">NODE_ENV=production</code> + <code encoded-by-transform-md="true">dev</code> task.
+> - <code encoded-by-transform-md="true">NODE_ENV=development</code> + <code encoded-by-transform-md="true">prod</code> task or <code encoded-by-transform-md="true">&#8209;&#8209;staging</code> flag.
+> - <code encoded-by-transform-md="true">&#8209;&#8209;staging</code> outside production.
+> - <code encoded-by-transform-md="true">&#8209;&#8209;obfuscation</code> together with any <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;*</code>.
 
-Чтобы передать CLI-флаги без прямого вызова Gulp, используйте разделитель <code encoded-by-transform-md="true">&#8209;&#8209;</code> после npm-команды:
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+#### 📖 Examples of Parameter Overrides via NPM Scripts <a id="examples"></a>
+
+To pass CLI flags without invoking Gulp directly, use the <code encoded-by-transform-md="true">&#8209;&#8209;</code> separator after the npm command:
 
 ```sh
-# Пример сборки для production с кастомным доменом и папкой назначения
+# production build with custom domain and target folder
 npm run prod -- --domain https://my-custom-domain.com --site-folder /my-app/
 ```
 
-#### 🏃 NPM скрипты <a id="npm-scripts"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-_Для удобства ниже продублированы основные npm-скрипты, доступные в проекте._
+#### 🏃 NPM Scripts <a id="npm-scripts"></a>
+
+_Below is a list of npm scripts available in the project._
 
 <div align="center">
 
-|    Скрипт (NPM)     |                                       Исполняемая команда                                        |                                                               Описание                                                                |
-| :-----------------: | :----------------------------------------------------------------------------------------------: | :-----------------------------------------------------------------------------------------------------------------------------------: |
-|      <code encoded-by-transform-md="true">prepare</code>      |                                             <code encoded-by-transform-md="true">husky</code>                                              |                                        Автоматическая настройка Git-хуков после <code encoded-by-transform-md="true">npm install</code>                                         |
-|    <code encoded-by-transform-md="true">postinstall</code>    |                                       <code encoded-by-transform-md="true">npm run md:decode</code>                                        |                         Возвращает README в исходный Markdown сразу после <code encoded-by-transform-md="true">npm install</code> для локальной работы                          |
-|     <code encoded-by-transform-md="true">md:encode</code>     | <code encoded-by-transform-md="true">npx prettier &#8209;&#8209;write \"\*_/_.md\" &amp;&amp; npx tsx cli/transform&#8209;md.ts encode README.md README.EN.md</code> | Форматирование Prettier + защита инлайн-кода от разрывов строк через <code encoded-by-transform-md="true">transform&#8209;md.ts</code> (детали: <code encoded-by-transform-md="true">npx tsx cli/transform&#8209;md.ts &#8209;&#8209;help</code>) |
-|     <code encoded-by-transform-md="true">md:decode</code>     | <code encoded-by-transform-md="true">npx tsx cli/transform&#8209;md.ts decode README.md README.EN.md &amp;&amp; npx prettier &#8209;&#8209;write \"\*_/_.md\"</code> |         Откат изменений назад в стандартный Markdown + форматирование Prettier (детали: <code encoded-by-transform-md="true">npx tsx cli/transform&#8209;md.ts &#8209;&#8209;help</code>)         |
-|       <code encoded-by-transform-md="true">clean</code>       |                                    <code encoded-by-transform-md="true">gulp clean &#8209;&#8209;force&#8209;clean</code>                                    |                                                     Полная очистка папки <code encoded-by-transform-md="true">dist/</code>                                                      |
-|        <code encoded-by-transform-md="true">dev</code>        |                           <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=development gulp &#8209;&#8209;i18n</code>                           |                                         Dev-сервер с горячей перезагрузкой и мультиязычностью                                         |
-|      <code encoded-by-transform-md="true">staging</code>      |                    <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;staging &#8209;&#8209;i18n</code>                    |                                        Production-сборка с активированными отладочными флагами                                        |
-|       <code encoded-by-transform-md="true">prod</code>        |                  <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;prod&#8209;server</code>                  |                                       Production-сборка с локальным сервером для предпросмотра                                        |
-|       <code encoded-by-transform-md="true">start</code>       |                                          <code encoded-by-transform-md="true">npm run dev</code>                                           |                                                        Алиас для <code encoded-by-transform-md="true">npm run dev</code>                                                        |
-|       <code encoded-by-transform-md="true">build</code>       |                  <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;force&#8209;clean</code>                  |                                              Полная production-сборка с очисткой <code encoded-by-transform-md="true">dist/</code>                                              |
-|       <code encoded-by-transform-md="true">local</code>       |              <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;local &#8209;&#8209;force&#8209;clean</code>              |                                       Production-сборка с относительными путями для <code encoded-by-transform-md="true">file:///</code>                                        |
-|      <code encoded-by-transform-md="true">secure</code>       |              <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;https &#8209;&#8209;force&#8209;clean</code>              |                                               Production-сборка с принудительным HTTPS                                                |
-|     <code encoded-by-transform-md="true">gh&#8209;pages</code>      |            <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;i18n &#8209;&#8209;gh&#8209;pages &#8209;&#8209;force&#8209;clean</code>             |                                             Production-сборка для выгрузки в GitHub Pages                                             |
-|      <code encoded-by-transform-md="true">archive</code>      |                                   <code encoded-by-transform-md="true">npm run build &amp;&amp; gulp zip</code>                                    |                                                    Сборка и упаковка <code encoded-by-transform-md="true">dist/</code> в ZIP                                                    |
-|      <code encoded-by-transform-md="true">lint:ts</code>      |                                   <code encoded-by-transform-md="true">eslint . &#8209;&#8209;max&#8209;warnings=0</code>                                    |                                                     Линтинг TypeScript/JavaScript                                                     |
-|    <code encoded-by-transform-md="true">lint:ts:fix</code>    |                                <code encoded-by-transform-md="true">eslint . &#8209;&#8209;max&#8209;warnings=0 &#8209;&#8209;fix</code>                                 |                                             Автоисправление ошибок линтера в TS/JS-файлах                                             |
-|     <code encoded-by-transform-md="true">lint:scss</code>     |                           <code encoded-by-transform-md="true">stylelint \"\*_/_.scss\" &#8209;&#8209;max&#8209;warnings=0</code>                            |                                                          Линтинг SCSS-файлов                                                          |
-|   <code encoded-by-transform-md="true">lint:scss:fix</code>   |                        <code encoded-by-transform-md="true">stylelint \"\*_/_.scss\" &#8209;&#8209;max&#8209;warnings=0 &#8209;&#8209;fix</code>                         |                                             Автоисправление ошибок линтера в SCSS-файлах                                              |
-|       <code encoded-by-transform-md="true">lint</code>        |                            <code encoded-by-transform-md="true">npm&#8209;run&#8209;all &#8209;&#8209;parallel lint:ts lint:scss</code>                            |                                                   Параллельный линтинг TS/JS и SCSS                                                   |
-|     <code encoded-by-transform-md="true">lint:fix</code>      |                        <code encoded-by-transform-md="true">npm&#8209;run&#8209;all &#8209;&#8209;parallel lint:ts:fix lint:scss:fix</code>                        |                                              Параллельное автоисправление в TS/JS и SCSS                                              |
-|      <code encoded-by-transform-md="true">format</code>       |                                       <code encoded-by-transform-md="true">prettier . &#8209;&#8209;write</code>                                       |                                               Форматирование всех файлов через Prettier                                               |
-| <code encoded-by-transform-md="true">test:editorconfig</code> |                                      <code encoded-by-transform-md="true">editorconfig&#8209;checker</code>                                      |                                            Проверка соответствия правилам <code encoded-by-transform-md="true">.editorconfig</code>                                             |
+|     NPM Script      |                                                               Command                                                                |                                Description                                 |
+| :-----------------: | :----------------------------------------------------------------------------------------------------------------------------------: | :------------------------------------------------------------------------: |
+|      <code encoded-by-transform-md="true">prepare</code>      |                                                               <code encoded-by-transform-md="true">husky</code>                                                                |                 Set up Husky Git hooks after <code encoded-by-transform-md="true">npm install</code>                 |
+|    <code encoded-by-transform-md="true">postinstall</code>    |                                                         <code encoded-by-transform-md="true">npm run md:decode</code>                                                          |              Run <code encoded-by-transform-md="true">md:decode</code> immediately after <code encoded-by-transform-md="true">npm install</code>               |
+|     <code encoded-by-transform-md="true">md:encode</code>     | <code encoded-by-transform-md="true">npx prettier &#8209;&#8209;write "**/*.md" &#8209;&#8209;no&#8209;error&#8209;on&#8209;unmatched&#8209;pattern &amp;&amp; npx tsx docs/utils/transform&#8209;md.ts encode README.md README.ru.md</code> | Format Markdown via Prettier and encode inline code via <code encoded-by-transform-md="true">transform&#8209;md.ts</code>  |
+|     <code encoded-by-transform-md="true">md:decode</code>     | <code encoded-by-transform-md="true">npx tsx docs/utils/transform&#8209;md.ts decode README.md README.ru.md &amp;&amp; npx prettier &#8209;&#8209;write "**/*.md" &#8209;&#8209;no&#8209;error&#8209;on&#8209;unmatched&#8209;pattern</code> |       Decode Markdown via <code encoded-by-transform-md="true">transform&#8209;md.ts</code> and format via Prettier        |
+|       <code encoded-by-transform-md="true">clean</code>       |                                                      <code encoded-by-transform-md="true">gulp clean &#8209;&#8209;force&#8209;clean</code>                                                      |           Completely wipe <code encoded-by-transform-md="true">dist/</code> folder (including media files)           |
+|        <code encoded-by-transform-md="true">dev</code>        |                                        <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=development gulp &#8209;&#8209;css&#8209;mode=scss</code>                                         |            Launch dev server with file watching and BrowserSync            |
+|      <code encoded-by-transform-md="true">staging</code>      |                                 <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;staging &#8209;&#8209;css&#8209;mode=scss</code>                                  |           Build project in <code encoded-by-transform-md="true">staging</code> mode under production rules           |
+|       <code encoded-by-transform-md="true">prod</code>        |                               <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;prod&#8209;server &#8209;&#8209;css&#8209;mode=scss</code>                                |          Build production version and start local preview server           |
+|       <code encoded-by-transform-md="true">start</code>       |                                                            <code encoded-by-transform-md="true">npm run dev</code>                                                             |                             Run <code encoded-by-transform-md="true">npm run dev</code>                              |
+|       <code encoded-by-transform-md="true">build</code>       |                               <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;css&#8209;mode=scss &#8209;&#8209;force&#8209;clean</code>                                |             Execute full production build with <code encoded-by-transform-md="true">dist/</code> cleanup             |
+|       <code encoded-by-transform-md="true">local</code>       |                           <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;css&#8209;mode=scss &#8209;&#8209;local &#8209;&#8209;force&#8209;clean</code>                            |        Build production version with relative paths for <code encoded-by-transform-md="true">file:///</code>         |
+|      <code encoded-by-transform-md="true">secure</code>       |                           <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;css&#8209;mode=scss &#8209;&#8209;https &#8209;&#8209;force&#8209;clean</code>                            |                 Build production version with forced HTTPS                 |
+|     <code encoded-by-transform-md="true">gh&#8209;pages</code>      |                          <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;css&#8209;mode=scss &#8209;&#8209;gh&#8209;pages &#8209;&#8209;force&#8209;clean</code>                          |              Build production version with GitHub Pages paths              |
+|      <code encoded-by-transform-md="true">django</code>       |                        <code encoded-by-transform-md="true">cross&#8209;env NODE_ENV=production gulp prod &#8209;&#8209;css&#8209;mode=scss &#8209;&#8209;force&#8209;clean &#8209;&#8209;django&#8209;build</code>                        |          Build production version with Django template generation          |
+|      <code encoded-by-transform-md="true">archive</code>      |                                                     <code encoded-by-transform-md="true">npm run build &amp;&amp; gulp zip</code>                                                      |          Build project and pack <code encoded-by-transform-md="true">dist/</code> into ZIP (in <code encoded-by-transform-md="true">archive/</code>)           |
+|   <code encoded-by-transform-md="true">lint:scripts</code>    |                                                     <code encoded-by-transform-md="true">eslint . &#8209;&#8209;max&#8209;warnings=0</code>                                                      |                   Lint JavaScript/TypeScript via ESLint                    |
+| <code encoded-by-transform-md="true">lint:scripts:fix</code>  |                                                  <code encoded-by-transform-md="true">eslint . &#8209;&#8209;max&#8209;warnings=0 &#8209;&#8209;fix</code>                                                   |                     Lint and auto-fix JS/TS via ESLint                     |
+|    <code encoded-by-transform-md="true">lint:styles</code>    |                                     <code encoded-by-transform-md="true">stylelint "src/**/*.scss" "src/**/*.css" &#8209;&#8209;max&#8209;warnings=0</code>                                      |                        Lint SCSS/CSS via Stylelint                         |
+|  <code encoded-by-transform-md="true">lint:styles:fix</code>  |                                  <code encoded-by-transform-md="true">stylelint "src/**/*.scss" "src/**/*.css" &#8209;&#8209;max&#8209;warnings=0 &#8209;&#8209;fix</code>                                   |                  Lint and auto-fix SCSS/CSS via Stylelint                  |
+|       <code encoded-by-transform-md="true">lint</code>        |                                          <code encoded-by-transform-md="true">npm&#8209;run&#8209;all &#8209;&#8209;parallel lint:scripts lint:styles</code>                                           |                    Run ESLint and Stylelint in parallel                    |
+|     <code encoded-by-transform-md="true">lint:fix</code>      |                                      <code encoded-by-transform-md="true">npm&#8209;run&#8209;all &#8209;&#8209;parallel lint:scripts:fix lint:styles:fix</code>                                       |               Run ESLint and Stylelint auto-fix in parallel                |
+|      <code encoded-by-transform-md="true">format</code>       |                                                         <code encoded-by-transform-md="true">prettier . &#8209;&#8209;write</code>                                                         |                   Format all project files via Prettier                    |
+| <code encoded-by-transform-md="true">test:editorconfig</code> |                                                        <code encoded-by-transform-md="true">editorconfig&#8209;checker</code>                                                        |                Verify compliance with <code encoded-by-transform-md="true">.editorconfig</code> rules                |
+| <code encoded-by-transform-md="true">test:pw:chromium</code>  |                        <code encoded-by-transform-md="true">tsx ./tests/playwright/start_manual_website_test_in_playwright_browsers.ts chromium</code>                         |    Open site in Chromium via Playwright for manual layout verification     |
+|  <code encoded-by-transform-md="true">test:pw:firefox</code>  |                         <code encoded-by-transform-md="true">tsx ./tests/playwright/start_manual_website_test_in_playwright_browsers.ts firefox</code>                         | Open site in Gecko (Firefox) via Playwright for manual layout verification |
+|  <code encoded-by-transform-md="true">test:pw:webkit</code>   |                         <code encoded-by-transform-md="true">tsx ./tests/playwright/start_manual_website_test_in_playwright_browsers.ts webkit</code>                          | Open site in WebKit (Safari) via Playwright for manual layout verification |
+|    <code encoded-by-transform-md="true">test:pw:all</code>    |                            <code encoded-by-transform-md="true">npm run test:pw:chromium &amp; npm run test:pw:firefox &amp; npm run test:pw:webkit</code>                             |      Launch manual layout verification across all Playwright engines       |
 
 </div>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-## 🧠 Сложности при разработке <a id="development-challenges"></a>
+<!-- ! --- DEVELOPMENT CHALLENGES --->
+<!-- ! -------------------------- --->
 
-- **Миграция с legacy-структуры на автоматизированный Gulp-воркфлоу:** Исходная кодовая база (v1.0.0) представляла собой обычный набор статичных файлов без сборщика, заточенный исключительно под десктоп. Перенос проекта на рельсы **Gulp 5** потребовал полной перестройки архитектуры: ручная верстка была разбита на модульные шаблоны Nunjucks, стили реструктуризированы под методологию БЭМ + <code encoded-by-transform-md="true">7&#8209;1 Pattern</code>, а сам сайт переписан в отзывчивый fluid-адаптив с нуля и без готовых мобильных макетов.
-- **Анализ и подбор npm/gulp-пакетов:** Многие библиотеки в экосистеме Gulp помечены как <code encoded-by-transform-md="true">deprecated</code>, поэтому часть времени ушла на поиск актуальных аналогов или создание собственных решений для сохранения безопасности и стабильности сборки.
-- **Архитектура инкрементальной проверки ресурсов:** Внедрение системы, отслеживающей актуальность медиафайлов с учётом хешей ревизий. Стандартные плагины (например, <code encoded-by-transform-md="true">gulp&#8209;newer</code>) оказались бесполезны после работы <code encoded-by-transform-md="true">gulp&#8209;rev</code>. Для решения этой проблемы был разработан кастомный подход, сравнивающий файлы по их базовому имени, что позволило избежать избыточных пересборок для ассетов с хэшем в названии.
-- **Интеграция и адаптация ИИ-сгенерированного кода (FFmpeg, ftcli):** Настройка кроссплатформенного управления утилитами FFmpeg и ftcli через асинхронный <code encoded-by-transform-md="true">spawn</code>. Сгенерированные ИИ модули потребовали тщательной верификации, исправления ошибок экранирования путей на Windows и доработки логики инкрементальных проверок.
-- **Разрешение конфликта обфускации и инлайн-режимов:** Встраивание CSS в HTML с последующей обфускацией ломало стили, так как <code encoded-by-transform-md="true">postcss&#8209;obfuscator</code> не обрабатывает инлайн-стили. В связи с этим ограничением флаги <code encoded-by-transform-md="true">&#8209;&#8209;obfuscation</code> и <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;\*</code> были объявлены взаимоисключающими, а в CLI-интерфейс добавлена упреждающая валидация.
-- **Математические вычисления для Fluid Design:** Для каждого адаптивного значения, заданного через <code encoded-by-transform-md="true">clamp()</code>, приходилось вручную или через кастомные SASS-миксины вычислять линейную функцию <code encoded-by-transform-md="true">y = kx + b</code> по двум точкам — минимальному (<code encoded-by-transform-md="true">x_1, y_1</code>) и максимальному (<code encoded-by-transform-md="true">x_2, y_2</code>) состояниям свойства для точного масштабирования между брейкпоинтами.
+## 🧠 Development Challenges <span id="development-challenges"></span>
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+- **Selecting packages for the Gulp ecosystem:** some libraries are marked as <code encoded-by-transform-md="true">deprecated</code> or contain bugs, while aggressive optimizations in certain PostCSS/PostHTML plugins broke code. Considerable time went into filtering viable solutions. No suitable plugins were found for video, audio, and fonts — external FFmpeg and FoundryTools CLI tools had to be invoked.
+- **Evolving the build system for new projects:** the system was designed and refined alongside building multiple sites. When existing plugins were insufficient, functionality was implemented in-house — giving rise to i18n support, Tailwind, Django builds, and a custom PostHTML plugin for processing <code encoded-by-transform-md="true">&lt;img&gt;</code> and associated images: conversion to <code encoded-by-transform-md="true">&lt;picture&gt;</code> and slicing assets with <code encoded-by-transform-md="true">w</code> descriptors. As new sites are built, the feature set may expand.
+- **Environment-specific asset paths:** path prefixes differ across <code encoded-by-transform-md="true">dev</code>, <code encoded-by-transform-md="true">staging</code>, <code encoded-by-transform-md="true">prod</code>, <code encoded-by-transform-md="true">gh&#8209;pages</code>, and <code encoded-by-transform-md="true">django</code> scenarios. To avoid hardcoding them in templates, <code encoded-by-transform-md="true">siteUrl</code> and <code encoded-by-transform-md="true">assetPrefix</code> computation was moved into <code encoded-by-transform-md="true">env.js</code> (supporting <code encoded-by-transform-md="true">src/site.config.json</code>, <code encoded-by-transform-md="true">&#8209;&#8209;domain</code> / <code encoded-by-transform-md="true">&#8209;&#8209;site&#8209;folder</code> flags, and slash normalization).
+- **Dual-mode support for styles and scripts:** the build system must work equally well with Sass/SCSS and Tailwind CSS, as well as JavaScript and TypeScript. The <code encoded-by-transform-md="true">&#8209;&#8209;css&#8209;mode</code> and <code encoded-by-transform-md="true">&#8209;&#8209;js&#8209;mode</code> flags switch source paths (<code encoded-by-transform-md="true">src/scss</code> / <code encoded-by-transform-md="true">src/css</code>, <code encoded-by-transform-md="true">src/ts</code> / <code encoded-by-transform-md="true">src/js</code>), watch glob patterns, and PostCSS plugin composition within a unified pipeline.
+- **Replacing Penthouse with Beasties for Critical CSS:** originally, Critical CSS was extracted via Penthouse and Puppeteer, but this approach launched a heavy headless browser on every build and failed with Tailwind CSS (<code encoded-by-transform-md="true">@layer</code>). The solution was replaced with Beasties: it runs without launching a browser, is faster, extracts styles from explicitly marked containers (<code encoded-by-transform-md="true">data&#8209;beasties&#8209;container</code>) along with their descendants, and automatically injects <code encoded-by-transform-md="true">preload</code> tags for fonts.
+- **Conflict between <code encoded-by-transform-md="true">&#8209;&#8209;obfuscation</code> and <code encoded-by-transform-md="true">&#8209;&#8209;inline&#8209;*</code>:** selector obfuscation runs as a separate task over final output files and does not process CSS inlined into HTML. Therefore, the flags are declared mutually exclusive, and their combination is validated via <code encoded-by-transform-md="true">yargs</code> before the build starts.
 
-## 📈 Полученные навыки <a id="key-skills"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-- **Реализация методологии Fluid Design:** Практическое освоение механики «текучей» вёрстки с использованием математических функций <code encoded-by-transform-md="true">clamp()</code>, <code encoded-by-transform-md="true">min()</code> и <code encoded-by-transform-md="true">max()</code> в сочетании с минимальным количеством медиа-запросов для создания бесшовной адаптивности.
-- **Интернационализация (i18n) и локализация:** Построение отказоустойчивой системы локализации веб-сайта на базе шаблонизатора Nunjucks и динамического рендеринга JSON-словарей для поддержки мультиязычности.
-- **Архитектура Gulp 5:** Проектирование сложных систем автоматизации потоков данных с использованием последовательной и параллельной синхронизации задач (<code encoded-by-transform-md="true">gulp.series</code>/<code encoded-by-transform-md="true">gulp.parallel</code>), а также разработка кастомных стрим-процессоров на базе пакета <code encoded-by-transform-md="true">through2</code> при поддержке ИИ.
-- **Инженерия веб-производительности (Web Performance):** Внедрение полного цикла оптимизации: автоматическая генерация и инъекция Critical CSS, адаптивная подгрузка современных форматов изображений (AVIF/WebP), тонкая настройка <code encoded-by-transform-md="true">fetch priority</code>, инлайнинг критических ресурсов и кэширование через генерацию хешей ревизий.
-- **Декларативное проектирование CLI-интерфейсов:** Создание гибкого интерфейса управления сборкой с помощью <code encoded-by-transform-md="true">yargs</code>, разработка логики упреждающей валидации конфликтующих параметров и кастомная обработка асинхронных исключений во время рантайма.
-- **Эффективный синергизм с ИИ-инструментами:** Практический опыт глубокой интеграции генеративного ИИ для ускорения разработки комплексных Gulp-сценариев: от проектирования промпт-схем до верификации, отладки и кастомизации кода под строгие требования production-окружения.
+<!-- ! --- KEY SKILLS --->
+<!-- ! -------------- --->
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+## 📈 Key Skills <span id="key-skills"></span>
 
-<!-- ROADMAP -->
+- **Gulp 5:** building sequential and parallel pipelines (<code encoded-by-transform-md="true">series</code>/<code encoded-by-transform-md="true">parallel</code>), stream processing of various file types, and developing custom PostHTML plugins.
+- **Internationalization (i18n):** multilingual builds based on Nunjucks and JSON dictionaries: generating separate page versions with configured URL prefixes, <code encoded-by-transform-md="true">hreflang</code>, and <code encoded-by-transform-md="true">og:locale</code> meta tags.
+- **CLI with <code encoded-by-transform-md="true">yargs</code>:** describing command-line flags and defaults, validating incompatible combinations, and error output to console.
+- **Load optimization and cross-browser support:** Critical CSS extraction via Beasties, responsive AVIF/WebP images with <code encoded-by-transform-md="true">w</code> descriptors, <code encoded-by-transform-md="true">preload</code>, filename hashing (<code encoded-by-transform-md="true">gulp&#8209;rev</code>), SVG sprites, minification and purging (<code encoded-by-transform-md="true">html&#8209;minifier&#8209;terser</code>, <code encoded-by-transform-md="true">cssnano</code>, PurgeCSS), and PostCSS fallbacks (including <code encoded-by-transform-md="true">.browserslistrc</code>-driven support).
+- **Code quality automation:** configuring ESLint, Stylelint, Prettier, EditorConfig, Husky, <code encoded-by-transform-md="true">lint&#8209;staged</code>, and Commitlint for consistent style, pre-commit checks, and fewer errors.
 
-## 🗺️ Дорожная карта <a id="roadmap"></a>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### 🏁 Фаза 1 – Статическая вёрстка ([v1.0.0](https://github.com/aLeeTheY/Wishbone-plus-Partners/releases/tag/1.0.0))
+<!-- ! --- LICENSE --->
+<!-- ! ----------- --->
 
-- [x] Реализация десктопного макета из Figma
-  - [x] Разработка семантической HTML-структуры
-  - [x] Создание базовой архитектуры стилей на SCSS по методологии BEM
-- [x] Интеграция динамических UI-компонентов и анимаций на базе AOS.js и Alpine.js
+## 📄 License <span id="license"></span>
 
-### 🚀 Фаза 2 – Gulp-интеграция и Fluid-адаптив ([v2.0.0](https://github.com/aLeeTheY/Wishbone-plus-Partners/releases/tag/2.0.0))
+Copyright © 2025–2026 [aLeeTheY](https://github.com/aLeeTheY)
 
-- [x] Создание современной сборки **Gulp 5**
-  - [x] Настройка автоматического линтинга коммитов и staged-файлов (Husky, lint-staged, commitlint)
-  - [x] Интеграция экосистемы проверки кода (Stylelint, ESLint, Prettier)
-  - [x] Связка Stylelint с [Browserslist][Browserslist-url] для валидации CSS-свойств под целевые браузеры
-  - [x] Внедрение модульного шаблонизатора Nunjucks и интернационализации (i18n)
-  - [x] Оптимизация статики: шрифты (WOFF2), изображения (AVIF/WebP/SVG-спрайты) и медиа (FFmpeg)
-  - [x] Настройка минификации, кеширования (<code encoded-by-transform-md="true">gulp&#8209;rev</code>), обфускации, критического CSS и очистки неиспользуемого кода (Purge)
-  - [x] Разработка кастомных стрим-хелперов (инлайнинг ресурсов, <code encoded-by-transform-md="true">&lt;picture&gt;</code>-трансформер)
-  - [x] Интеграция CLI-управления сборкой через <code encoded-by-transform-md="true">yargs</code>
-- [x] Переход на Fluid Design с использованием <code encoded-by-transform-md="true">clamp()</code>, <code encoded-by-transform-md="true">min()</code>, <code encoded-by-transform-md="true">max()</code>
-  - [x] Адаптивная оптимизация под Laptop, Tablet и Mobile вьюпорты
-  - [x] Локализационная адаптация (устранение багов отображения в русскоязычной версии сайта)
-- [x] Развёртывание живого демо на GitHub Pages
-- [x] Подготовка технической документации и написание <code encoded-by-transform-md="true">README.md</code>
+The project is distributed under the [**MIT**](https://mit-license.org/) license.<br />See the [<code encoded-by-transform-md="true">LICENSE</code>][license-url] file for more information.
 
-### 🔮 Планы на будущее
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-- [ ] **Интеграция с бэкенд-шаблонами (Django/Jinja2):** Разработать пайплайн, позволяющий верстать изолированно от бэкенд-разработки, но генерировать на выходе шаблоны, полностью совместимые с архитектурой [Django][Django-url] (Jinja2/Nunjucks), автоматизируя подстановку статики.
-- [ ] **Кастомный Gulp-плагин для FFmpeg:** Разработать современный плагин для медиа-конвейера (конвертация и сжатие аудио/видео), так как существующий <code encoded-by-transform-md="true">gulp&#8209;fluent&#8209;ffmpeg</code> устарел (<code encoded-by-transform-md="true">deprecated</code>).
-- [ ] **Обновление пайплайна шрифтов:** Создать Gulp-плагин для интеграции с актуальным [ftcli][FoundryToolsCLI-url] (замена устаревшим пакетам <code encoded-by-transform-md="true">gulp&#8209;ttf2woff</code>, <code encoded-by-transform-md="true">gulp&#8209;ttf2woff2</code> и <code encoded-by-transform-md="true">gulp&#8209;fonter</code>).
-- [ ] **Кастомный Gulp-плагин для адаптивной графики:** Разработать новый плагин для сборки адаптивных картинок (автоматическая трансформация <code encoded-by-transform-md="true">&lt;img&gt;</code> в <code encoded-by-transform-md="true">&lt;picture&gt;</code> с поддержкой брейкпоинтов и расчетом пропорций), так как существующий <code encoded-by-transform-md="true">gulp&#8209;responsive</code> устарел (<code encoded-by-transform-md="true">deprecated</code>).
-- [ ] **Универсальный HTML-медиа-трансформер:** Создать комплексный Gulp-плагин для автоматического преобразования стандартных медиа-тегов в оптимизированные адаптивные структуры. Он должен на лету переносить обычные <code encoded-by-transform-md="true">&lt;img&gt;</code> в <code encoded-by-transform-md="true">&lt;picture&gt;</code> (с <code encoded-by-transform-md="true">srcset</code>), а базовые <code encoded-by-transform-md="true">&lt;video&gt;</code> и <code encoded-by-transform-md="true">&lt;audio&gt;</code> — в развернутые конструкции с вложенными тегами <code encoded-by-transform-md="true">&lt;source&gt;</code>, генерируя медиа-запросы с учетом подходов <code encoded-by-transform-md="true">mobile&#8209;first</code> или <code encoded-by-transform-md="true">desktop&#8209;first</code>.
-- [ ] **CMS Интеграция:** Добавить готовые пресеты для развертывания и посадки верстки на WordPress и другие популярные CMS.
-- [ ] **Поддержка React и аналогов:** Исследовать возможность использования текущей Gulp-сборки в связке с Vite/Webpack для полноценной поддержки React/Vue/Angular.
+<!-- ! --- CONTACT --->
+<!-- ! ----------- --->
 
-> 💡 Полный список планируемых функций и известных проблем доступен в разделе [Issues][issues-url].
-
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
-
-<!-- LICENSE -->
-
-## 📄 Лицензия <a id="license"></a>
-
-Copyright © 2025 [aLeeTheY](https://github.com/aLeeTheY) <br/> Проект распространяется по лицензии [MIT][license-url]. Смотрите файл <code encoded-by-transform-md="true">LICENSE</code> для получения подробной информации.
-
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
-
-<!-- CONTACT -->
-
-## 🤝 Контакты <a id="contact"></a>
+## 🤝 Contact <span id="contact"></span>
 
 <!-- [![GitHub][GitHub-logo]](https://github.com/aLeeTheY)
 [![Telegram][Telegram-logo]](https://t.me/aLeeTheY)
 [![Gmail][Gmail-logo]](mailto:aleethey@gmail.com) -->
 
-GitHub: [aLeeTheY](https://github.com/aLeeTheY)
-<br/>
-Telegram: [@aLeeTheY](https://t.me/aLeeTheY)
-<br/>
-Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
+GitHub: [aLeeTheY](https://github.com/aLeeTheY) <br/> Telegram: [@aLeeTheY](https://t.me/aLeeTheY) <br/> Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-<!-- ACKNOWLEDGMENTS -->
+<!-- ! --- ACKNOWLEDGMENTS --->
+<!-- ! ------------------- --->
 
-## 💖 Благодарности <a id="acknowledgments"></a>
+## 💖 Acknowledgments <span id="acknowledgments"></span>
 
-[aLeeTheY](https://github.com/aLeeTheY) выражает благодарность разработчикам и сообществам нижеперечисленных проектов.
+[aLeeTheY](https://github.com/aLeeTheY) thanks the developers and communities behind the following projects:
 
-### 🏛️ Ключевые технологии и окружение
+- [verstaem.online](https://verstaem.online/) (for the **[Wishbone](https://verstaem.online/layouts/wishbone)** design layout)
+- [Figma](https://www.figma.com/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Node.js](https://nodejs.org/)
+- [npm](https://www.npmjs.com/)
+- [Python](https://www.python.org/)
+- [Chocolatey](https://chocolatey.org/)
+- [Gulp](https://gulpjs.com/)
+- [Browsersync](https://browsersync.io/)
+- [cross-env](https://github.com/kentcdodds/cross-env)
+- [yargs](https://yargs.js.org/)
+- [Nunjucks](https://mozilla.github.io/nunjucks/)
+- [Sass](https://sass-lang.com/)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [TypeScript](https://www.typescriptlang.org/)
+- [esbuild](https://esbuild.github.io/)
+- [PostHTML](https://github.com/posthtml/posthtml)
+- [PostCSS](https://postcss.org/)
+- [Sharp](https://sharp.pixelplumbing.com/)
+- [eleventy-img](https://www.npmjs.com/package/@11ty/eleventy-img)
+- [SVGO](https://github.com/svg/svgo)
+- [Beasties](https://github.com/made-in-common/beasties)
+- [FFmpeg](https://www.ffmpeg.org/)
+- [FoundryTools CLI](https://github.com/ftCLI/FoundryTools-CLI)
+- [gifsicle](https://github.com/kohler/gifsicle)
+- [ezgif.com](https://ezgif.com/)
+- [ESLint](https://eslint.org/)
+- [Stylelint](https://stylelint.io/)
+- [Prettier](https://prettier.io/)
+- [EditorConfig](https://editorconfig.org/)
+- [Browserslist](https://github.com/browserslist/browserslist)
+- [Husky](https://typicode.github.io/husky/)
+- [lint-staged](https://github.com/lint-staged/lint-staged)
+- [Commitlint](https://commitlint.js.org/)
+- [Playwright](https://playwright.dev/)
+- [Chrome DevTools](https://developer.chrome.com/docs/devtools)
+- [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview)
+- [Git](https://git-scm.com/)
+- [GitHub](https://github.com/)
+- [Shields.io](https://shields.io/)
+- [Custom Icon Badges](https://github.com/DenverCoder1/custom-icon-badges)
 
-- [Figma](https://www.figma.com/), [Visual Studio Code](https://code.visualstudio.com/) — за удобную среду для работы с макетами и редактор кода.
-- [Node.js](https://nodejs.org/), [Npm](https://www.npmjs.com/), [Git](https://git-scm.com/), [GitHub](https://github.com/) — за фундамент: среду выполнения, управление пакетами и контроль версий.
-- [Gulp](https://gulpjs.com/), [Browsersync](https://browsersync.io/) — за экосистему автоматизации и мгновенный Live Reload.
-- [Nunjucks](https://mozilla.github.io/nunjucks/), [Esbuild](https://esbuild.github.io/), [Sass](https://sass-lang.com/), [PostCSS](https://postcss.org/) — за модульную шаблонизацию, сверхбыструю компиляцию скриптов и продвинутую обработку стилей.
-- [Alpine.js](https://alpinejs.dev/), [AOS](https://michalsnik.github.io/aos/) — за легковесную реактивность интерфейса и анимации.
-- [Chocolatey](https://chocolatey.org/) — за легкую установку Command Line Tools.
-- [Python](https://www.python.org/) — за базу для работы CLI-инструментов компиляции шрифтов.
+Without these tools, the development of this project would have been **impossible**.
 
-### ⚡ Оптимизация медиа, графики и шрифтов
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-- [FFmpeg](https://www.ffmpeg.org/) — за обработку видео и аудио.
-- [Sharp](https://sharp.pixelplumbing.com/), [SVGO](https://github.com/svg/svgo), [gifsicle](https://github.com/kohler/gifsicle) — за сжатие и оптимизацию растровой и векторной графики.
-- [FoundryTools-CLI](https://github.com/ftCLI/FoundryTools-CLI) — за конвертацию шрифтов в веб-форматы.
+<!-- ! --- MARKDOWN LINKS --->
+<!-- ! ------------------ --->
 
-### 🛠️ Качество кода, линтинг и аудит
-
-- [ESLint](https://eslint.org/), [Stylelint](https://stylelint.io/), [Prettier](https://prettier.io/), [EditorConfig](https://editorconfig.org/) — за контроль качества и единообразие кодовой базы.
-- [Husky](https://typicode.github.io/husky/), [Lint-staged](https://github.com/lint-staged/lint-staged), [Commitlint](https://github.com/conventional-changelog/commitlint) — за автоматизированные проверки перед коммитами.
-- [Browserslist](https://github.com/browserslist/browserslist), [Chrome DevTools](https://developer.chrome.com/docs/devtools), [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview) — за конфигурацию кроссбраузерности, отладку и аудит производительности.
-
-### 🔌 Ключевые экосистемные плагины и расширения
-
-<details>
-<summary>📋 Показать список плагинов, решивших специфичные задачи проекта</summary>
-
-- **Системные зависимости и CLI:** [cross-env](https://github.com/kentcdodds/cross-env), [yargs](https://yargs.js.org/), [through2](https://github.com/rvagg/through2), [htmlparser2](https://github.com/fb55/htmlparser2), [domutils](https://github.com/fb55/domutils), [domhandler](https://github.com/fb55/domhandler).
-- **Critical CSS:** [penthouse](https://github.com/pocketjoso/penthouse), [puppeteer](https://github.com/puppeteer/puppeteer).
-- **Оптимизация и минификация CSS:** [cssnano](https://cssnano.github.io/cssnano/), [PurgeCSS](https://purgecss.com/), [postcss-preset-env](https://github.com/csstools/postcss-plugins/tree/main/plugin-packs/postcss-preset-env), [postcss-sort-media-queries](https://github.com/yunusga/postcss-sort-media-queries), [postcss-clamp](https://github.com/polemius/postcss-clamp), [postcss-combine-duplicated-selectors](https://github.com/ChristianMurphy/postcss-combine-duplicated-selectors), [postcss-will-change](https://github.com/postcss/postcss-will-change), [postcss-font-display](https://github.com/dkrnl/postcss-font-display), [postcss-font-variant](https://github.com/postcss/postcss-font-variant), [postcss-round-subpixels](https://github.com/himynameisdave/postcss-round-subpixels), [postcss-obfuscator](https://n4j1Br4ch1D/postcss-obfuscator), [postcss-rename](https://github.com/google/postcss-rename).
-- **Кэширование, версионирование и деплой:** [gulp-rev](https://github.com/sindresorhus/gulp-rev), [gulp-rev-rewrite](https://github.com/thomasvantuycom/gulp-rev-rewrite), [gulp-rev-delete-original](https://github.com/nib-health-funds/gulp-rev-delete-original), [vinyl-ftp](https://github.com/morris/vinyl-ftp), [gulp-zip](https://github.com/sindresorhus/gulp-zip).
-- **Интеграция компиляторов и линтеров в Gulp:** [gulp-esbuild](https://github.com/ym-project/gulp-esbuild), [gulp-sass](https://github.com/dlmanning/gulp-sass), [gulp-postcss](https://github.com/postcss/gulp-postcss), [gulp-prettier](https://github.com/thomasvantuycom/gulp-prettier), [gulp-nunjucks-render](https://github.com/carlitoplatanito/gulp-nunjucks-render), [stylelint-no-unsupported-browser-features](https://github.com/RJWadley/stylelint-no-unsupported-browser-features), [prettier-plugin-jinja-template](https://github.com/davidodenwald/prettier-plugin-jinja-template).
-- **Трансформация HTML и оптимизация сборки:** [gulp-web-images-css](https://github.com/GreyAdmiral/gulp-web-images-css), [gulp-svg-sprite](https://github.com/svg-sprite/gulp-svg-sprite), [gulp-html-minifier-terser](https://github.com/pioug/gulp-html-minifier-terser).
-- **Вспомогательные Gulp-утилиты:** [gulp-if](https://github.com/robrich/gulp-if), [gulp-plumber](https://github.com/floatdrop/gulp-plumber), [gulp-rename](https://github.com/hparra/gulp-rename), [gulp-replace](https://github.com/lazd/gulp-replace).
-
-</details>
-
-> [!NOTE]
-> Без этих инструментов разработка данного проекта была бы **невозможна**.
-
-<p align="right">(<a href="#readme-top">наверх</a>)</p>
-
-<!-- MARKDOWN LINKS & IMAGES -->
-<!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-
-<!-- git repo --->
+<!-- * shields --->
 
 [contributors-shield]: https://img.shields.io/github/contributors/aLeeTheY/Wishbone-plus-Partners.svg?style=for-the-badge
 [contributors-url]: https://github.com/aLeeTheY/Wishbone-plus-Partners/graphs/contributors
@@ -774,78 +882,103 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [stars-url]: https://github.com/aLeeTheY/Wishbone-plus-Partners/stargazers
 [issues-shield]: https://img.shields.io/github/issues/aLeeTheY/Wishbone-plus-Partners.svg?style=for-the-badge
 [issues-url]: https://github.com/aLeeTheY/Wishbone-plus-Partners/issues
-[license-shield]: https://img.shields.io/github/license/aLeeTheY/Wishbone-plus-Partners.svg?style=for-the-badge
-[license-url]: https://github.com/aLeeTheY/Wishbone-plus-Partners/blob/master/LICENSE
 [last-commit-shield]: https://img.shields.io/github/last-commit/aLeeTheY/Wishbone-plus-Partners?style=for-the-badge
 [repo-size-shield]: https://img.shields.io/github/repo-size/aLeeTheY/Wishbone-plus-Partners?style=for-the-badge
+[license-shield]: https://img.shields.io/github/license/aLeeTheY/Wishbone-plus-Partners.svg?style=for-the-badge
+[license-url]: https://github.com/aLeeTheY/Wishbone-plus-Partners/blob/master/LICENSE
 
-<!-- technologies --->
+<!-- * technologies | main --->
 
-[Gulp-logo]: https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white
-[Gulp-url]: https://gulpjs.com/
-[Esbuild-logo]: https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black
-[Esbuild-url]: https://esbuild.github.io/
-[HTML-logo]: https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white
-[HTML-url]: https://html.spec.whatwg.org/
 [Nunjucks-logo]: https://custom-icon-badges.demolab.com/badge/Nunjucks-3d8137?logo=nunjucks&style=for-the-badge
 [Nunjucks-url]: https://mozilla.github.io/nunjucks/
-[Sass-logo]: https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white
+[Sass-logo]: https://img.shields.io/badge/Sass-C69?logo=sass&logoColor=fff&style=for-the-badge
 [Sass-url]: https://sass-lang.com/
-[Git-logo]: https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff&style=for-the-badge
-[Git-url]: https://git-scm.com/
+
+<!-- [TailwindCSS-logo]: https://img.shields.io/badge/tailwindcss-38B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white
+[TailwindCSS-url]: https://tailwindcss.com/ -->
+
+[TypeScript-logo]: https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=fff&style=for-the-badge
+[TypeScript-url]: https://www.typescriptlang.org/
+
+<!-- * technologies | build --->
+
 [NodeJS-logo]: https://img.shields.io/badge/Node.js-6DA55F?logo=node.js&logoColor=white&style=for-the-badge
 [NodeJS-url]: https://nodejs.org/
-[Npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
-[Npm-url]: https://www.npmjs.com/
-[TypeScript-logo]: https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white
-[TypeScript-url]: https://www.typescriptlang.org/
-[JavaScript-logo]: https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E
-[JavaScript-url]: https://ecma-international.org/publications-and-standards/standards/ecma-262/
-[GithubPages-logo]: https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white
-[GithubPages-url]: https://pages.github.com/
+[npm-logo]: https://img.shields.io/badge/npm-CB3837?logo=npm&logoColor=fff&style=for-the-badge
+[npm-url]: https://www.npmjs.com/
+[Gulp-logo]: https://img.shields.io/badge/GULP-%23CF4647.svg?style=for-the-badge&logo=gulp&logoColor=white
+[Gulp-url]: https://gulpjs.com/
 [PostCSS-logo]: https://img.shields.io/badge/PostCSS-%23DD3A0A.svg?style=for-the-badge&logo=postcss&logoColor=white
 [PostCSS-url]: https://postcss.org/
+[PostHTML-logo]: https://custom-icon-badges.demolab.com/badge/PostHTML-ffffff?logo=posthtml&style=for-the-badge
+[PostHTML-url]: https://github.com/posthtml/posthtml
 [SVGO-logo]: https://custom-icon-badges.demolab.com/badge/SVGO-12222b?logo=svgo&style=for-the-badge
 [SVGO-url]: https://svgo.dev/
 [Browserslist-logo]: https://custom-icon-badges.demolab.com/badge/browserslist-1d1d1d?logo=browserslist&style=for-the-badge
 [Browserslist-url]: https://github.com/browserslist/browserslist
-[Sharp-logo]: https://custom-icon-badges.demolab.com/badge/Sharp-1f2a1c?logo=sharp&style=for-the-badge
-[Sharp-url]: https://sharp.pixelplumbing.com/
+[sharp-logo]: https://custom-icon-badges.demolab.com/badge/Sharp-1f2a1c?logo=sharp&style=for-the-badge
+[sharp-url]: https://sharp.pixelplumbing.com/
+[eleventy-img-logo]: https://custom-icon-badges.demolab.com/badge/Eleventy%20Img-0c0c0c?logo=11ty&style=for-the-badge
+[eleventy-img-url]: https://www.npmjs.com/package/@11ty/eleventy-img
+[esbuild-logo]: https://img.shields.io/badge/esbuild-%23FFCF00.svg?style=for-the-badge&logo=esbuild&logoColor=black
+[esbuild-url]: https://esbuild.github.io/
+[Beasties-logo]: https://custom-icon-badges.demolab.com/badge/Beasties-161b23?logo=beasties__alt&style=for-the-badge
+[Beasties-url]: https://github.com/made-in-common/beasties
+
+<!-- * technologies | url only --->
+
 [Python-url]: https://www.python.org/
-[Django-url]: https://www.djangoproject.com/
 
-<!-- linters & code format --->
+<!-- * architecture & patterns --->
 
+<!-- [MVVM-logo]: https://custom-icon-badges.demolab.com/badge/MVVM-1f1f1f?&style=for-the-badge&logoColor=white
+[MVVM-url]: https://learn.microsoft.com/en-us/dotnet/architecture/maui/mvvm
+[MVVMCommandPattern-logo]: https://custom-icon-badges.demolab.com/badge/MVVM%20Command%20Pattern-1f1f1f?&style=for-the-badge&logoColor=white
+[MVVMCommandPattern-url]: https://learn.microsoft.com/en-us/archive/msdn-magazine/2013/may/mvvm-commands-relaycommands-and-eventtocommand -->
+
+<!-- * linters & code format --->
+
+[EditorConfig-logo]: https://custom-icon-badges.demolab.com/badge/EditorConfig-010101?logo=editorconfig&style=for-the-badge
+[EditorConfig-url]: https://editorconfig.org/
 [ESLint-logo]: https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white
 [ESLint-url]: https://eslint.org/
 [Stylelint-logo]: https://custom-icon-badges.demolab.com/badge/Stylelint-1b1b1d?logo=stylelint&style=for-the-badge
 [Stylelint-url]: https://stylelint.io/
-[Prettier-logo]: https://img.shields.io/badge/prettier-%23192a32?style=for-the-badge&logo=prettier&logoColor=dc524a
+[Prettier-logo]: https://img.shields.io/badge/prettier-F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black
 [Prettier-url]: https://prettier.io/
-[EditorConfig-logo]: https://custom-icon-badges.demolab.com/badge/EditorConfig-010101?logo=editorconfig&style=for-the-badge
-[EditorConfig-url]: https://editorconfig.org/
 [Commitlint-logo]: https://custom-icon-badges.demolab.com/badge/Commitlint-1b1b1f?logo=commitlint&style=for-the-badge
 [Commitlint-url]: https://commitlint.js.org/
 [LintStaged-logo]: https://custom-icon-badges.demolab.com/badge/Lint--Staged-ffffff?logo=lintstaged&style=for-the-badge
 [LintStaged-url]: https://github.com/lint-staged/lint-staged
 [Husky-logo]: https://custom-icon-badges.demolab.com/badge/Husky-607d8b?logo=husky-vscode&style=for-the-badge
 [Husky-url]: https://typicode.github.io/husky/
+[Playwright-logo]: https://custom-icon-badges.demolab.com/badge/Playwright-242526?logo=playwright&style=for-the-badge
+[Playwright-url]: https://playwright.dev/
 
-<!-- cli tools --->
+<!-- * cli tools --->
 
 [ffmpeg-logo]: https://shields.io/badge/FFmpeg-%23171717.svg?logo=ffmpeg&style=for-the-badge&labelColor=171717&logoColor=5cb85c
 [ffmpeg-url]: https://ffmpeg.org/
 [FoundryToolsCLI-logo]: https://custom-icon-badges.demolab.com/badge/Foundry%20Tools%20CLI-000000?logo=foundry-tools-cli&style=for-the-badge
 [FoundryToolsCLI-url]: https://github.com/ftCLI/FoundryTools-CLI
 
-<!-- ide & workspace --->
+<!-- * ide & workspace --->
 
-[VisualStudioCode-logo]: https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=for-the-badge&logo=visual-studio-code&logoColor=white
-[VisualStudioCode-url]: https://code.visualstudio.com/
+[VSCode-logo]: https://custom-icon-badges.demolab.com/badge/Visual%20Studio%20Code-0d1014?logo=vscode&logoColor=white&style=for-the-badge
+[VSCode-url]: https://code.visualstudio.com/
 [Figma-logo]: https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white
 [Figma-url]: https://www.figma.com/
 
-<!-- browsers --->
+<!-- * version control --->
+
+[Git-logo]: https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white
+[Git-url]: https://git-scm.com/
+[GitHub-logo]: https://img.shields.io/badge/github-121011?style=for-the-badge&logo=github&logoColor=white
+[GitHub-url]: https://github.com/
+[GithubPages-logo]: https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white
+[GithubPages-url]: https://pages.github.com/
+
+<!-- * browsers --->
 
 [Opera-logo]: https://img.shields.io/badge/Opera-FF1B2D?logo=Opera&logoColor=white&style=for-the-badge
 [Opera-url]: https://www.opera.com/
@@ -858,32 +991,15 @@ Email: [aleethey@gmail.com](mailto:aleethey@gmail.com)
 [Yandex-logo]: https://custom-icon-badges.demolab.com/badge/Yandex%20Browser-F03911?logo=yandex-browser&style=for-the-badge
 [Yandex-url]: https://browser.yandex.com/
 
-<!-- contacts --->
+<!-- * contacts --->
 
 <!-- [GitHub-logo]: https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white
 [Telegram-logo]: https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white
 [Gmail-logo]: https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white -->
 
-<!-- preview --->
+<!-- ! --- MARKDOWN ASSETS --->
+<!-- ! ------------------- --->
 
-[interface-preview-gif]: docs/preview/preview__interface.gif
-[fluid-preview-gif]: docs/preview/preview__fluid_design.gif
-
-<!-- ! 🚀 ┌──────────────────────────────────────┐ -->
-<!-- ! 🚀 │       GIF MERGE & OPTIMIZATION       │ -->
-<!-- ! 🚀 └──────────────────────────────────────┘ -->
-<!-- ! ⚠️ WARNING: Input GIFs must have the EXACT SAME HEIGHT, or FFmpeg will fail! -->
-
-<!-- * 🛠️ STEP 1: HORIZONTAL MERGE (FFmpeg) -->
-<!-- * ffmpeg -i desktop.gif -i mobile.gif -filter_complex "[0]pad=iw+12:ih:0:0:color=0x00000000[left];[left][1]hstack,fps=20,split[x][z];[x]palettegen=stats_mode=diff[p];[z][p]paletteuse=dither=bayer:bayer_scale=3" combined.gif -->
-
-<!-- * Under the hood: -->
-<!-- * 💡 [0]pad=iw+12 -> adds a 12px transparent gap between GIFs -->
-<!-- * 💡 hstack       -> stacks horizontally (use vstack for vertical) -->
-<!-- * 💡 fps=20       -> caps the framerate -->
-
-<!-- ? ⚡ STEP 2: COMPRESSION (Gifsicle) -->
-<!-- ? gifsicle -O3 combined.gif -o combined_optimized.gif -->
-
-<!-- ? Under the hood: -->
-<!-- ? 💡 -O3 -> enables maximum optimization level (drastically drops file size) -->
+[01-website-walkthrough]: docs/assets/01__website_walkthrough.gif
+[02-fluid-design-demo]: docs/assets/02__fluid_design_demo.gif
+[03-i18n-demo]: docs/assets/03__i18n_demo.gif

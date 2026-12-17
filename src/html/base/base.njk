@@ -1,14 +1,15 @@
 <!-- Built with love by aLeeTheY | https://github.com/aLeeTheY -->
 <!doctype html>
 
+<!-- ! DO NOT REMOVE | REQUIRED FOR NUNJUCKS !!! --->
 <!-- ? Django load static & widget_tweaks --->
-<!-- ! STRONGLY AFTER <!doctype html> !!! --->
 {% if is_django_build %}
     {% raw %}
         {% load static %}
         {% load widget_tweaks %}
     {% endraw %}
 {% endif %}
+<!-- ! ----------------------------------------- --->
 
 <html class="nojs" lang="{{ i18n.current.htmlLang }}">
     {% include "service/head.njk" %}

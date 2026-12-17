@@ -1,9 +1,10 @@
-<!-- ! DO NOT REMOVE THIS NUNJUCKS IMPORTS | PART OF GULP BUILD !!! --->
+<!-- ! DO NOT REMOVE | REQUIRED FOR NUNJUCKS !!! --->
 {% from "macros/macro__current_page__get_full_url.njk" import current_page__get_full_url with context %}
 {% from "macros/macro__hreflang_meta_tags.njk" import hreflang_meta_tags with context %}
 {% from "macros/macro__inline_script.njk" import inline_script %}
 
 {% set current_page__full_url = current_page__get_full_url(current_page__page_name) %}
+<!-- ! ----------------------------------------- --->
 
 <head>
     <meta charset="UTF-8" />
@@ -89,9 +90,9 @@
     <!-- * BLOCK PHONE NUMBER, DATE, ADDRESS & EMAIL AS LINK DETECTION --->
     <meta name="format-detection" content="telephone=no, date=no, address=no, email=no" />
 
-    <!-- ! DO NOT REMOVE THIS NUNJUCKS BLOCK !!! | PAGE LOCALE TAGS --->
+    <!-- ! DO NOT REMOVE | REQUIRED FOR NUNJUCKS !!! --->
     {{ hreflang_meta_tags(current_page__page_name) }}
-    <!-- ! -------------------------------------------------------- --->
+    <!-- ! ----------------------------------------- --->
 
     <!-- * Page title --->
     <title>{{ common.head.title }}</title>

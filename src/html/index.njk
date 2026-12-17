@@ -1,3 +1,4 @@
+<!-- ! DO NOT REMOVE | REQUIRED FOR NUNJUCKS !!! --->
 {% extends "base/base.njk" %}
 
 <!-- ? название текущей страницы в домене --->
@@ -5,6 +6,7 @@
 
 <!-- ? передаем текстовые данные из файла переводов *.json для 'head' этой страницы -->
 {% set current_page__head_content = index.head %}
+<!-- ! ----------------------------------------- --->
 
 {% block content %}
     <section id="hero" class="hero" data-beasties-container>

@@ -171,6 +171,7 @@ src/backend/apps/MainApp/templates/meta/**
 
 # ! --- 5. Файлы под запретом
 # ! -------------------------
+old.README*
 out.txt
 
 # * PYTHON / DJANGO TEMP & DB FILES

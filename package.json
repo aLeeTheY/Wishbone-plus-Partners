@@ -138,12 +138,12 @@
         "django": "cross-env NODE_ENV=production gulp prod --css-mode=scss --force-clean --django-build",
         "archive": "npm run build && gulp zip",
         "__LINT__": "",
-        "lint:ts": "eslint . --max-warnings=0",
-        "lint:ts:fix": "eslint . --max-warnings=0 --fix",
-        "lint:scss": "stylelint \"**/*.scss\" --max-warnings=0",
-        "lint:scss:fix": "stylelint \"**/*.scss\" --max-warnings=0 --fix",
-        "lint": "npm-run-all --parallel lint:ts lint:scss",
-        "lint:fix": "npm-run-all --parallel lint:ts:fix lint:scss:fix",
+        "lint:scripts": "eslint . --max-warnings=0",
+        "lint:scripts:fix": "eslint . --max-warnings=0 --fix",
+        "lint:styles": "stylelint \"src/**/*.scss\" \"src/**/*.css\" --max-warnings=0",
+        "lint:styles:fix": "stylelint \"src/**/*.scss\" \"src/**/*.css\" --max-warnings=0 --fix",
+        "lint": "npm-run-all --parallel lint:scripts lint:styles",
+        "lint:fix": "npm-run-all --parallel lint:scripts:fix lint:styles:fix",
         "format": "prettier . --write",
         "__TEST__": "",
         "test:editorconfig": "editorconfig-checker",
@@ -165,7 +165,6 @@
     },
     "dependencies": {
         "@callbacksystems/focus-trap": "^3.0.0",
-        "aos": "^2.3.4",
-        "pure-snow.js": "^2.1.0"
+        "aos": "^2.3.4"
     }
 }
