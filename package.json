@@ -153,7 +153,7 @@
         "test:pw:all": "npm run test:pw:chromium & npm run test:pw:firefox & npm run test:pw:webkit",
         "__MARKDOWN__": "",
         "md:encode": "npx prettier --write \"**/*.md\" --no-error-on-unmatched-pattern && npx tsx docs/utils/transform-md.ts encode README.md README.ru.md",
-        "md:decode": "npx tsx docs/utils/transform-md.ts decode README.md README.ru.md && npx prettier --write \"**/*.md\" --no-error-on-unmatched-pattern",
+        "md:decode": "npx tsx docs/utils/transform-md.ts decode README.md README.ru.md old.README.md old.README.ru.md && npx prettier --write \"**/*.md\" --no-error-on-unmatched-pattern",
         "__POST_INSTALL__": "",
         "prepare": "husky",
         "postinstall": "npm run md:decode"
