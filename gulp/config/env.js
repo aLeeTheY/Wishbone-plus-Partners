@@ -111,7 +111,7 @@ const argv = yargs(hideBin(process.argv))
         type: 'boolean',
         default: false,
         description:
-            'Toggles the build layout pipeline. Sets PostCSS media query sorting to `mobile-first` and configures the HTML picture transformer to generate `min-width` source tags instead of `max-width`',
+            'Sets PostCSS media query sorting to `mobile-first` order (`postcss-sort-media-queries` plugin)',
     })
     // * Флаг django-build
     .option('django-build', {
@@ -229,19 +229,19 @@ const sitePaths = (() => {
         return { siteUrl: '', assetPrefix: '' }
     }
 
-    // 2. Вытягиваем домен сайта по окружению (если в JSON пусто — берем дефолт 'https://localhost:3000')
+    // 2. Вытягиваем домен сайта по окружению (если в JSON пусто — берем дефолт 'http://localhost:3000')
     let domain
     if (argv.domain !== undefined) {
         domain = argv.domain
     } else if (argv.staging || argv.prodServer) {
         // Если тестируем стейджинг или запускаем локальный прод-сервер — строго localhost
-        domain = siteConfig.domain || 'https://localhost:3000'
+        domain = siteConfig.domain || 'http://localhost:3000'
     } else if (isGitHubPages) {
         domain = siteConfig.domainGitHubPages || ''
     } else if (NODE_ENV === 'production') {
         domain = siteConfig.domainProduction || ''
     } else {
-        domain = siteConfig.domain || 'https://localhost:3000'
+        domain = siteConfig.domain || 'http://localhost:3000'
     }
 
     // 3. Вытягиваем папку сайта по окружению (если в JSON пусто — берем дефолт '/')
