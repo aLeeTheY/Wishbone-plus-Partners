@@ -725,7 +725,7 @@ npm run prod -- --domain https://my-custom-domain.com --site-folder /my-app/
 
 #### 🏃 NPM Scripts <a id="npm-scripts"></a>
 
-_Below is a list of npm scripts available in the project._
+Below is a list of npm scripts available in the project:
 
 <div align="center">
 
